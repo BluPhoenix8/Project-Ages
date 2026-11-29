@@ -19,7 +19,7 @@ const $PaTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
 ServerEvents.recipes(event => {
   // Plank recipes for every wood type (modded woods included) move to the "paplanks"
   // namespace, which AStages locks until Age 1 (stages/mod_gates.js). From Age 1 one log
-  // makes two planks; in the Stone Age planks only come from the chopping block.
+  // makes two planks; in the Stone Age planks only come from the chopping block (four per log).
   const plankRecipes = []
   event.forEachRecipe({ type: 'minecraft:crafting_shapeless', output: '#minecraft:planks' }, recipe => {
     const ingredients = recipe.getOriginalRecipeIngredients()
@@ -142,7 +142,7 @@ function needsAxe(player, block) {
 
 BlockEvents.leftClicked(event => {
   if (needsAxe(event.player, event.block)) {
-    event.player.setStatusMessage(Text.red('You need a hatchet to chop wood.'))
+    event.player.setStatusMessage(Text.red(event.player.mainHandItem.isEmpty() ? "You can't chop wood by hand." : 'You need an axe to chop wood.'))
   }
 })
 
@@ -216,6 +216,11 @@ BlockEvents.broken(event => {
       event.cancel() // cancel() ends the handler
     }
     if (needsAxe(player, block)) event.cancel()
+    // A locked mod's machine or storage can't be broken yet (stages/world_reveal.js).
+    if (paLockedMachine(player, block)) {
+      player.setStatusMessage(Text.red("You can't break this yet."))
+      event.cancel()
+    }
     if (!player.isCreative() && player.mainHandItem.id == 'kubejs:flint_knife' && PA_GRASSES.indexOf(String(block.id)) >= 0) {
       player.damageHeldItem($PaHand.MAIN_HAND, 1)
     }

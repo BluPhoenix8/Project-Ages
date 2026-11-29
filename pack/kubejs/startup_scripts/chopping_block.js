@@ -1,6 +1,6 @@
 // The chopping block (the blocks themselves are in age0_items.js): hold left-click on it with
 // an axe and it takes the next log the player carries (the off-hand first, then the inventory),
-// sets it on the block and splits it into two planks, log after log while they hold on.
+// sets it on the block and splits it into four planks (SevTech's count, 0.8.0), log after log while they hold on.
 // Right-clicking a log (in either hand) onto it sets it there too; an empty hand takes it back.
 // A log is never placed on or against the block by a right-click.
 //
@@ -108,7 +108,7 @@ function paChopLoad(player, level, pos, stack) {
   return true
 }
 
-// Server side: the log is split. Two planks into the inventory, the axe wears.
+// Server side: the log is split. Four planks into the inventory, the axe wears.
 function paChopFinish(player, level, pos) {
   var block = level.getBlock(pos)
   if (!String(block.id).startsWith('kubejs:chopping_block_')) return
@@ -118,7 +118,7 @@ function paChopFinish(player, level, pos) {
   logs.remove(key)
   var logBlock = $PaChopRegistry.BLOCK.get($PaChopRL.parse(log))
   block.set('kubejs:chopping_block')
-  player.give(Item.of(paChopPlanks(level, log) || 'minecraft:oak_planks', 2))
+  player.give(Item.of(paChopPlanks(level, log) || 'minecraft:oak_planks', 4))
   player.damageHeldItem($PaChopHand.MAIN_HAND, 1)
   level.levelEvent(2001, pos, $PaChopBlock.getId(logBlock.defaultBlockState())) // the log's break sound and chips
 }
@@ -236,7 +236,7 @@ NativeEvents.onEvent($PaChopLeftClick, event => {
   if (id == 'kubejs:chopping_block' && axe && !paChopNextLog(player, event.getLevel())) {
     player.setStatusMessage(Text.gold('You need logs to chop.'))
   } else if (id != 'kubejs:chopping_block' && !axe) {
-    player.setStatusMessage(Text.red('You need a hatchet to chop wood.'))
+    player.setStatusMessage(Text.red(player.getMainHandItem().isEmpty() ? "You can't chop wood by hand." : 'You need an axe to chop wood.'))
   }
 })
 

@@ -2,8 +2,8 @@
 
 ItemEvents.modifyTooltips(event => {
   // Stone Age
-  event.add('kubejs:chopping_block', [Text.gray('Hold left-click on it with your hatchet:'), Text.gray('the logs you carry split into planks, two each.'), Text.gray('Break it by hand to move it.')])
-  event.add('kubejs:flint_knife', Text.gray('Cut grass with it for plant fibre.'))
+  event.add('kubejs:chopping_block', [Text.gray('Hold left-click on it with your hatchet:'), Text.gray('the logs you carry split into planks, four each.'), Text.gray('Break it by hand to move it.')])
+  event.add('kubejs:flint_knife', Text.gray('Cut grass with it for plant fiber.'))
   // Trophies
   event.add('kubejs:stone_age_trophy', Text.gold('Awarded for completing the Stone Age.'))
   event.add('kubejs:bronze_age_trophy', Text.gold('Awarded for completing Age I: Bronze.'))

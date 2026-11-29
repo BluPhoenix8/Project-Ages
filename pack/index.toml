@@ -30,7 +30,7 @@ hash = "64f00d04a9eea7f38f375f81eb2dbf9422f57468928c37e0c13f439cd0a12904"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "ec5d8806d3cce82a3e8a4db911fc30647a5b2b05af73ad6bc6461673cc930a12"
+hash = "18ee310ecd9f4f4bd38660265c3be95aaa3175f04e6852e6f931dee39f4c2da3"
 
 [[files]]
 file = "config/cwb.json"
@@ -54,7 +54,7 @@ hash = "0ccacb6a9de33b51454015371377190502ae3a6063e18632e39f0025ef391095"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "837af11c68ba039596cd89c91aa09573cf96dfc0058cf06e60e42ddc6ca7029a"
+hash = "6fb223575e7b4ca6a165b8fe588039f163c9e01ca732c249bea60105afb47237"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -130,7 +130,7 @@ hash = "0785b4c1904bd9f31f38b2545094c89a215345a227886a07644b67536a709fe7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_kitchen.snbt"
-hash = "e1fcf185d6ee6b8364ad70fdf2cb775a39fb106cfeaeeefcbba1dd3d2ebb31a9"
+hash = "df826994ccc9cf83e13d3445ce211b81a62e4935b7fbfa4ca0a5d9985c68c955"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_magic.snbt"
@@ -138,7 +138,7 @@ hash = "4f8cd6bcf5712ed3fbbed8fa0d9844e984cb0c571596399dcb36159bdb98ad89"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_survival.snbt"
-hash = "4f745e92d7c7b841b347a1764a76853a1e67c0e7c830e4779b9cb3fe75d753de"
+hash = "fd4355b17b0f63ccff4f2662223cb41679a3d5979d2aa3e700a13c0051bf163b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_workshop.snbt"
@@ -154,7 +154,7 @@ hash = "de71df2bd6386ce6a9100cd6aaea1f3c2e0c7d4610d5d522e2a58029d667c3b1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7c3c636bf641b1f871ce6538410803fa27eaf80a1c1d975b815ed5bcb88f666f"
+hash = "72d8b8389981aa3437dfe2363b9b7f3c8ae1a582ee3f35a35693625d7577d538"
 
 [[files]]
 file = "config/immersivepetroleum-server.toml"
@@ -162,7 +162,7 @@ hash = "5c3bf9ddd83d8a8ac27b87a2050eba366cb4e73908cdf9c434ef01cbfbf20526"
 
 [[files]]
 file = "config/ingamebugreports-client.toml"
-hash = "6a5eb383b9b9e8a4a83f85d8021b643aa8b9cb18582c0e973686c8788352051a"
+hash = "9f3d677c4a88023e63af87515526a95132d8d4626278ddcc05980ac3e9c7a700"
 
 [[files]]
 file = "config/jei/jei-client.ini"
@@ -211,6 +211,14 @@ hash = "36c94511610f762d3c221add9bfcd398e8b8960ab9fb8cbafa6970a641fa5acf"
 [[files]]
 file = "config/simplebackups-common.toml"
 hash = "b709580faf943f59760dc464f3d836e81893a839946eeb22cb9d01723db702f0"
+
+[[files]]
+file = "config/solonion-client.json"
+hash = "f75a44813c8bf0fa217540e9d62fe67c0aede6c842b66dce36da021c3355b62d"
+
+[[files]]
+file = "config/solonion.json"
+hash = "6b6ba9dedee80a74199aa42702b2de1e8c0e4ac352f0e9513fe604ccd74dc28e"
 
 [[files]]
 file = "config/terralith.json"
@@ -518,7 +526,7 @@ hash = "bd7339da60c7b4d6285cba6b662e41ac458bfca4b98e372237cd91ded645265a"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "dd88dd8dca92fdf53d507a759558ce6ca70b9ae50a72e241980218e101838c3c"
+hash = "e8f8615a499fed65f88aa6e5ce047b79230bf3a865ba2a2ba09ad7339e8afa77"
 
 [[files]]
 file = "kubejs/client_scripts/webdisplays_keyboard.js"
@@ -942,7 +950,7 @@ hash = "bf09adf5eba7e8dfb0c480d933d05d72352f0e703e925b0439e2fd518c7fbd0d"
 
 [[files]]
 file = "kubejs/server_scripts/age0.js"
-hash = "e6bb50248691d11bf6d21c63c7ed909cd11edfe1f405901f99c73deaa23fc512"
+hash = "0842b2c772c25694a32a9633cd84e1dd83b637c5ed6c5cb4269ad87feac3f32f"
 
 [[files]]
 file = "kubejs/server_scripts/age1.js"
@@ -997,6 +1005,10 @@ file = "kubejs/server_scripts/heart_creative.js"
 hash = "d25f2270afd4f3f75c33eff12c109205317fcd91b7f761f7fdbbca79e57178fb"
 
 [[files]]
+file = "kubejs/server_scripts/incendium_idle.js"
+hash = "bbea30fc2d0b718efb7780456d8902b5e965400caa3824ef00d06dd89ac6c888"
+
+[[files]]
 file = "kubejs/server_scripts/network_codecs.js"
 hash = "650ccb7a04635125a42d343fb38e2f09bda51f007e2116e1c54c8320d3e3fb53"
 
@@ -1018,7 +1030,7 @@ hash = "970573e8643db3b800f413c060097a18653f707236cf4c0cb5ad10caf304cc87"
 
 [[files]]
 file = "kubejs/server_scripts/quest_tag_items.js"
-hash = "0c1476a57732bbc09df8e9bbd2fbdd8fa3232c353a30bf7575e8c98e5eab6110"
+hash = "7aff7272e689e2754e2617fdf1a16468b99f6d475a0cad97b19c1ffc2e654ed4"
 
 [[files]]
 file = "kubejs/server_scripts/quest_tags.js"
@@ -1037,12 +1049,20 @@ file = "kubejs/server_scripts/stages/age_mirror.js"
 hash = "e2b377f7901cface4251d2b2db6ae31d37f5312683b577669bfd43dc88904ee9"
 
 [[files]]
+file = "kubejs/server_scripts/stages/age_up.js"
+hash = "6939236e89ff4d7d25cfc46eb16aa9ec28774d7fca5bcafc4ee39dd36071a6ce"
+
+[[files]]
+file = "kubejs/server_scripts/stages/loot_ages.js"
+hash = "b9262b0922683d8e7c5d6596792bd508f46e125d15d0681fb2e5b49c7b9229ca"
+
+[[files]]
 file = "kubejs/server_scripts/stages/mod_gates.js"
-hash = "14fc3ebc30b67fd10452f50db018c784f03fbb9a6e72ed0f3bca5ecd3764df28"
+hash = "a6b940e470879d151b69b655268b96108fcae60adde0d09e452e516222cc5cbf"
 
 [[files]]
 file = "kubejs/server_scripts/stages/polymorph_guard.js"
-hash = "cfe9fe2474512f498feba20d0b56cbeb206adb708e59b4c747ca074b9f90114a"
+hash = "81b492d49c656e2b057448ddf386b2004c445579a4ea006052d726cf9cc902a2"
 
 [[files]]
 file = "kubejs/server_scripts/stages/recipe_locks.js"
@@ -1050,7 +1070,11 @@ hash = "45abc89585ad229932005f55cdb1e01d8d3245d909406583e06e3691c9f63af0"
 
 [[files]]
 file = "kubejs/server_scripts/stages/unfamiliar_items.js"
-hash = "b07ba903ef756e0d934ea7bc89df8a2cf2da7153d3d38f0c9f5691e8d71b583c"
+hash = "69e0cd3ed7ee5973e11daf1a51193b96915785267716e66e79c83f26b5671095"
+
+[[files]]
+file = "kubejs/server_scripts/stages/world_reveal.js"
+hash = "c1c896274785c7b7fc6720a5634ed0543ec9fc9cac1bddcd6422692416a5c271"
 
 [[files]]
 file = "kubejs/server_scripts/testing/tester_commands.js"
@@ -1061,16 +1085,20 @@ file = "kubejs/server_scripts/unlock_notices.js"
 hash = "6c9af51a841a31f0b3457433db8ffff352e6ce065cabaa3a2841dccb2b08b827"
 
 [[files]]
+file = "kubejs/server_scripts/visual_workbench_sync.js"
+hash = "ec1c8bb825dcb3dd72945deb24438642d0a5230619fdc27290f316138ace9824"
+
+[[files]]
 file = "kubejs/server_scripts/webdisplays_keyboard.js"
 hash = "be71bee640112a7c1f27c4a902a7fa1f4afd6ad2be5a17a2970ae0797b2347f8"
 
 [[files]]
 file = "kubejs/startup_scripts/00_pack_settings.js"
-hash = "ec0238ff86bd39afa965631b3481912b90815204401d53ffb69bc3cf9063cf57"
+hash = "9fa4def8f40cffe4513109e5426f9ce5099072e9f27da54076b90f97dac577ee"
 
 [[files]]
 file = "kubejs/startup_scripts/01_progression.js"
-hash = "75d56eb4f9714426dd3fac1ec20124626e971c50e4e9b23ca42b31ae841650a3"
+hash = "d4a253cca33f21b468ca3ced1b7e77489877a79b5062ed7eb7cfcb2fc5da1b0c"
 
 [[files]]
 file = "kubejs/startup_scripts/02_quest_ids.js"
@@ -1086,7 +1114,7 @@ hash = "02b42cb9d29c551856fe21e609185b465e46ceedfded8b5c16a8857688df6bbf"
 
 [[files]]
 file = "kubejs/startup_scripts/age0_items.js"
-hash = "b98854a1a6bd7960c34e599a0a5608a57379a0efd0a9a250e422109d9c8e13f7"
+hash = "9309e7342d35c623b70183de891afc61dc41556da0a813b8e3329dc78f8a1a7b"
 
 [[files]]
 file = "kubejs/startup_scripts/age0_logs.js"
@@ -1110,7 +1138,7 @@ hash = "b54af7523ec89983320491001e1b0d46c3a3bb28dabaa95acfd4aa68f6818802"
 
 [[files]]
 file = "kubejs/startup_scripts/chopping_block.js"
-hash = "cca8b720c77efb5376b04d8ae13418468b4523ad6146c88d1a0256a77ec14e5e"
+hash = "01e3e01669a7c0052395d6ddb6de8bd3fc8018fc49bb4bde41ecab3fdcab0b80"
 
 [[files]]
 file = "kubejs/startup_scripts/join_gifts.js"
@@ -1135,6 +1163,10 @@ hash = "a21a320925659c342dfd9fc611e062d8ba1ce7fe88d1e874a85dc6bf5ef7234b"
 [[files]]
 file = "kubejs/startup_scripts/ultimine_gate.js"
 hash = "25cda0b3d2fb71a1bb34f5b6d935de5d707f05b934567c4b7935c4753da9415e"
+
+[[files]]
+file = "kubejs/startup_scripts/world_reveal_blocks.js"
+hash = "2f43b79e7c4c741aad8bcad72fc08fb78285428c13052a4d551fa9d7dfecda8b"
 
 [[files]]
 file = "mods/ad-astra-more-structures.pw.toml"
@@ -1394,6 +1426,11 @@ metafile = true
 [[files]]
 file = "mods/crafting-on-a-stick.pw.toml"
 hash = "9e1fd510d8a87878dd151638ca19474493c814e3576ad3900006b265c28a02df"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "9942062b933fc042f551ff9539c81ca37ef8e97eec7d35f7800805a9d285b956"
 metafile = true
 
 [[files]]
@@ -2113,7 +2150,7 @@ metafile = true
 
 [[files]]
 file = "mods/project-ages-crafting-age-locks.pw.toml"
-hash = "a78481012265483628424fea4f14b02d3d1b681e4a71edd677dfadde0146a06c"
+hash = "ff0a32c243da5d68df768e1dd66de5783f2ac40616cb74d923c22b148442ed2a"
 metafile = true
 
 [[files]]
@@ -2304,6 +2341,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "6d9eaf43c14c66465e87bf03cc5cb5ecef57b3f2e8063c52f6332d33689d30be"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-onion.pw.toml"
+hash = "afffc859e06a4e478f1eaec078aeb3ba57328491720343cc906ba6bf686f7928"
 metafile = true
 
 [[files]]
@@ -2538,11 +2580,11 @@ hash = "6bc559009d518ba400523fa9e6240aa22be1ea41993a4f7b8d496538eb9e1935"
 
 [[files]]
 file = "patchouli_books/chronicle/en_us/entries/age_0/chronicle.json"
-hash = "f15f9795cc8951f041b99a57f4e74a3375a8eeaa47e224a97997166b9908dab8"
+hash = "ab34f1a2ab538c2d39c927f81694bf2badd7aae7a1d8b776f6a2e5757a66d29e"
 
 [[files]]
 file = "patchouli_books/chronicle/en_us/entries/age_0/notes.json"
-hash = "fd7616debf3c0857babde50fa05108a3b9d0cb4da0ee95ad2b65540e36b76ee6"
+hash = "17e7bed8fe633743c8d2727164da5b85a075c24665f9c0ad0347c7b67b709fbd"
 
 [[files]]
 file = "patchouli_books/chronicle/en_us/entries/age_1/chronicle.json"
@@ -2554,7 +2596,7 @@ hash = "f7b65d23d0da0b665a2884f79e248a7c03cb466fdb4a5f1bfcf248fcb17f7a38"
 
 [[files]]
 file = "patchouli_books/chronicle/en_us/entries/age_2/chronicle.json"
-hash = "669cc1299ee6f546b71016dc974b3316212e0ce281d58362b0a4955c1629fb9b"
+hash = "4f426dfa8c7f6a302903536b4bab047a4b8449c5e8818ae386e4b08e56edc9de"
 
 [[files]]
 file = "patchouli_books/chronicle/en_us/entries/age_2/notes.json"

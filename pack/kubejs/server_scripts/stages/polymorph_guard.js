@@ -28,7 +28,7 @@ function paPolymorphGuard(player) {
   var locked = false
   var used = rc.getRecipeUsed()
   if (used) locked = $PgLocks.RECIPE_INSTANCE.getRestriction(holder, new $PgRecipe(used.value().getType(), used.id())) != null
-  if (!locked) locked = !!$PgLocks.ITEM_INSTANCE.getInventoryRestriction(holder, stack)
+  if (!locked) locked = !!$PgLocks.ITEM_INSTANCE.getRestriction(holder, stack)
   if (!locked) return false
   rc.clearContent()
   menu.broadcastChanges()

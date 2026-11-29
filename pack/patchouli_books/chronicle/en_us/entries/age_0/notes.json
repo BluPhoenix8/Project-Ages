@@ -16,12 +16,12 @@
     {
       "type": "patchouli:spotlight",
       "item": "kubejs:flint_knife",
-      "text": "Two shards stacked make a $(item)blade$(); a blade on a stick, a $(item)knife$(). Grass drops $(item)plant fibre$() only when the knife cuts it."
+      "text": "Two shards stacked make a $(item)blade$(); a blade on a stick, a $(item)knife$(). Grass drops $(item)plant fiber$() only when the knife cuts it."
     },
     {
       "type": "patchouli:spotlight",
       "item": "kubejs:chopping_block",
-      "text": "Shard, stick and string: a $(item)hatchet$(). Two logs and the hatchet: a $(item)chopping block$(). Chop your logs on it: two planks each."
+      "text": "Shard, stick and string: a $(item)hatchet$(). Two logs and the hatchet: a $(item)chopping block$(). Chop your logs on it: four planks each."
     },
     {
       "type": "patchouli:text",

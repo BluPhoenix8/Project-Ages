@@ -1,13 +1,13 @@
 name = "Project Ages: Crafting Age Locks"
-filename = "projectages-craft-locks-1.2.2.jar"
+filename = "projectages-craft-locks-1.6.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ef97b5413dd9cc5597db3c802924087b2c9304fc"
+hash = "b8f97ad06b26fb85c9e7f1265ac6715941e96bbb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9725891
+file-id = 9917996
 project-id = 1792911

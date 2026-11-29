@@ -201,6 +201,62 @@ global.EARLY_ITEMS = {
   age_5: paMetal('mekanism', ['uranium_ore', 'deepslate_uranium_ore', 'raw_uranium', 'block_raw_uranium', 'ingot_uranium', 'nugget_uranium', 'block_uranium'])
 }
 
+// Found too early (0.7.4). The owner's reports from live 0.7.3: "how am i holding a bucket in age 1???", coal from a
+// chest at Age I, and a Stone Age friend with a stone sword and axe, all out of village chests. Chests now roll for
+// the opener's age (server_scripts/stages/loot_ages.js), and these wait for the age that can make them (the owner
+// picked each group after a scan of every chest's loot): wooden and stone tools need a crafting table (Age I); iron
+// buckets of every kind, ender pearls and obsidian, and what's made of iron, gold or redstone wait for Age II. The
+// early buckets are the clay Ceramic Bucket and Meadow's wooden ones.
+function paIds(mod, names, suffix) {
+  return names.map(function (n) { return mod + ':' + n + (suffix || '') })
+}
+var PA_EARLY_TOOLS = paIds('minecraft', ['wooden', 'stone'].reduce(function (all, m) {
+  return all.concat(['sword', 'pickaxe', 'axe', 'shovel', 'hoe'].map(function (t) { return m + '_' + t }))
+}, []))
+var PA_IRON_BUCKETS = paIds('minecraft', ['bucket', 'water_bucket', 'lava_bucket', 'milk_bucket', 'powder_snow_bucket',
+  'cod_bucket', 'salmon_bucket', 'pufferfish_bucket', 'tropical_fish_bucket', 'axolotl_bucket', 'tadpole_bucket']).concat(
+  // Creatures and fluids caught in an iron bucket, from mods that open earlier.
+  paIds('alexsmobs', [
+    'blobfish', 'comb_jelly', 'cosmic_cod', 'devils_hole_pupfish', 'flying_fish', 'frilled_shark',
+    'large_catfish', 'lobster', 'medium_catfish', 'mimic_octopus', 'mudskipper', 'platypus', 'small_catfish',
+    'stradpole', 'terrapin', 'triops'
+  ], '_bucket'),
+  paIds('aquaculture', [
+    'arapaima', 'atlantic_cod', 'atlantic_halibut', 'atlantic_herring', 'bayad', 'blackfish', 'bluegill',
+    'boulti', 'brown_shrooma', 'brown_trout', 'capitaine', 'carp', 'catfish', 'gar', 'jellyfish', 'minnow',
+    'muskellunge', 'pacific_halibut', 'perch', 'pink_salmon', 'piranha', 'pollock', 'rainbow_trout',
+    'red_grouper', 'red_shrooma', 'smallmouth_bass', 'synodontis', 'tambaqui', 'tuna'
+  ], '_bucket'),
+  paIds('crittersandcompanions', [
+    'dumbo_octopus', 'koi_fish', 'sea_bunny'
+  ], '_bucket'),
+  paIds('netherdepthsupgrade', [
+    'blazefish', 'bonefish', 'eyeball_fish', 'fortress_grouper', 'glowdine', 'lava_pufferfish',
+    'magmacubefish', 'obsidianfish', 'searing_cod', 'soulsucker', 'wither_bonefish'
+  ], '_bucket'),
+  ['supplementaries:lumisene_bucket', 'the_beyond:gellid_void_bucket', 'the_beyond:trinket_bucket', 'sophisticatedcore:xp_bucket'])
+var PA_METAL_THINGS = paIds('minecraft', [
+  // Tools, travel and redstone.
+  'shears', 'flint_and_steel', 'compass', 'recovery_compass', 'map', 'clock', 'crossbow', 'tripwire_hook', 'trapped_chest',
+  'rail', 'powered_rail', 'detector_rail', 'activator_rail',
+  'minecart', 'chest_minecart', 'furnace_minecart', 'hopper_minecart', 'tnt_minecart',
+  'lantern', 'soul_lantern', 'chain', 'iron_bars', 'iron_door', 'iron_trapdoor',
+  'anvil', 'chipped_anvil', 'damaged_anvil', 'heavy_weighted_pressure_plate', 'light_weighted_pressure_plate',
+  'redstone_torch', 'repeater', 'comparator', 'piston', 'sticky_piston', 'observer', 'dispenser', 'dropper', 'hopper',
+  'daylight_detector', 'redstone_lamp', 'note_block', 'jukebox', 'target', 'crafter',
+  // Golden food and horse armour.
+  'golden_apple', 'enchanted_golden_apple', 'golden_carrot', 'glistering_melon_slice',
+  'iron_horse_armor', 'golden_horse_armor', 'diamond_horse_armor'
+]).concat([
+  // Metal kitchen tools and the like from mods that open in Age I.
+  'farmersdelight:iron_knife', 'farmersdelight:golden_knife', 'farmersdelight:diamond_knife',
+  'farmersdelight:cooking_pot', 'farmersdelight:skillet',
+  'kaleidoscope_cookery:iron_kitchen_knife', 'kaleidoscope_cookery:gold_kitchen_knife', 'kaleidoscope_cookery:diamond_kitchen_knife',
+  'supplementaries:bomb', 'silentgear:blaze_gold_ingot', 'silentgear:blaze_gold_nugget', 'silentgear:golden_nether_banana'
+])
+// Endermen and diamond pickaxes come with Age II; waystones are made of both, so new ones wait too (found ones still work).
+var PA_PEARLS = ['minecraft:ender_pearl', 'minecraft:ender_eye', 'minecraft:obsidian', 'minecraft:crying_obsidian', 'minecraft:ender_chest']
+
 // Vanilla items held back until a later age (the opposite of EARLY_ITEMS).
 global.LATE_ITEMS = {
   // Clay work waits for Age I, the age of clay and firing (owner, 2026-11-08: "flower pots should not be able
@@ -213,7 +269,7 @@ global.LATE_ITEMS = {
   ].concat(['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan',
     'purple', 'blue', 'brown', 'green', 'red', 'black'].reduce(function (all, c) {
     return all.concat(['minecraft:' + c + '_terracotta', 'minecraft:' + c + '_glazed_terracotta'])
-  }, [])),
+  }, [])).concat(PA_EARLY_TOOLS),
   // Critters and Companions (0.6.0, Age I) crafts a silk grappling hook from jumping spider silk:
   // grappling hooks wait for Age III (Grappling Hook mod), so this one waits too.
   age_3: ['crittersandcompanions:grappling_hook'],
@@ -226,7 +282,9 @@ global.LATE_ITEMS = {
     'simplemagnets:advancedmagnet', 'simplemagnets:advanced_demagnetization_coil',
     'minecraft:ancient_debris', 'minecraft:netherite_scrap', 'minecraft:netherite_ingot', 'minecraft:netherite_block',
     'minecraft:netherite_pickaxe', 'minecraft:netherite_axe', 'minecraft:netherite_shovel', 'minecraft:netherite_hoe', 'minecraft:netherite_sword',
-    'minecraft:netherite_helmet', 'minecraft:netherite_chestplate', 'minecraft:netherite_leggings', 'minecraft:netherite_boots'
+    'minecraft:netherite_helmet', 'minecraft:netherite_chestplate', 'minecraft:netherite_leggings', 'minecraft:netherite_boots',
+    // Netherite things found in chests (0.7.4): the lodestone and the netherite kitchen knives.
+    'minecraft:lodestone', 'farmersdelight:netherite_knife', 'kaleidoscope_cookery:netherite_kitchen_knife'
   ],
   // The finale (age7_items.js): boss sigils, planet cores, the Emblem and the Heart of the Ages.
   age_7: [
@@ -276,7 +334,7 @@ global.LATE_ITEMS = {
     'silentgear:azure_silver_ore', 'silentgear:raw_azure_silver', 'silentgear:raw_azure_silver_block',
     'silentgear:azure_silver_ingot', 'silentgear:azure_silver_nugget', 'silentgear:azure_silver_block', 'silentgear:azure_silver_dust',
     'silentgear:azure_electrum_ingot', 'silentgear:azure_electrum_nugget', 'silentgear:azure_electrum_block', 'silentgear:azure_electrum_dust'
-  ]
+ ].concat(PA_IRON_BUCKETS, PA_METAL_THINGS, PA_PEARLS)
 }
 
 // Single recipes held back until an age, by recipe id, when what they make is open earlier

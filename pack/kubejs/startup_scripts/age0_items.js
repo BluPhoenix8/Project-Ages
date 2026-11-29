@@ -28,7 +28,7 @@ ItemEvents.toolTierRegistry(event => {
 global.PA_CHOP_WOODS = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'crimson', 'warped', 'other']
 
 StartupEvents.registry('item', event => {
-  event.create('plant_fibre').displayName('Plant Fibre')
+  event.create('plant_fibre').displayName('Plant Fiber')
   event.create('plant_string').displayName('Plant String')
   // RLCraft-style start: knap flint on stone into shards, which make every flint tool.
   event.create('flint_shard').displayName('Flint Shard')

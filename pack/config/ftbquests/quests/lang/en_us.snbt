@@ -74,7 +74,7 @@
 	chapter_group.28A71FCDDD170189.title: "Side Paths"
 	quest.00290FCD9C3AD19F.quest_desc: [
 		"Built from magebloom, it's the ritual workbench. Set it on an &5Arcane Core&r, surround it with &5Arcane Pedestals&r, and it combines what's on the pedestals with the item in its hands."
-		"Ars path, last step: on the Apparatus, a &5source gem&r in its hands with &6three magebloom fibre&r and &6three bronze ingots&r on the pedestals makes the Twilight Key (it draws 2,000 source)."
+		"Ars path, last step: on the Apparatus, a &5source gem&r in its hands with &6three magebloom fiber&r and &6three bronze ingots&r on the pedestals makes the Twilight Key (it draws 2,000 source)."
 	]
 	quest.00290FCD9C3AD19F.title: "The Enchanting Apparatus"
 	quest.00CD799A2EF4BDAB.quest_desc: [
@@ -1101,7 +1101,7 @@
 	]
 	quest.53F5163F7C0560D1.title: "Wireless Power"
 	quest.542D26F6792CB64B.quest_desc: [
-		"A flint blade on a stick: a &6Flint Knife&r. Grass only gives plant fibre when you cut it with the knife."
+		"A flint blade on a stick: a &6Flint Knife&r. Grass only gives plant fiber when you cut it with the knife."
 	]
 	quest.542D26F6792CB64B.title: "Flint Knife"
 	quest.5462634B12CD81D7.quest_desc: [
@@ -1122,7 +1122,7 @@
 	]
 	quest.5533F87A1B8D2200.title: "Blueprints"
 	quest.554F5680D8397707.quest_desc: [
-		"Twist three Plant Fibre together in your inventory grid. You'll need several over time:"
+		"Twist three Plant Fiber together in your inventory grid. You'll need several over time:"
 		"one for the hatchet, two for the lashed frame."
 	]
 	quest.554F5680D8397707.title: "Plant String"
@@ -1174,9 +1174,9 @@
 	]
 	quest.56CF6DEC8E195DF1.title: "Age IV: Steam"
 	quest.56F1DF252B80CE11.quest_desc: [
-		"Cut grass or ferns with the &6Flint Knife&r to gather &aPlant Fibre&r. Without the knife you get none."
+		"Cut grass or ferns with the &6Flint Knife&r to gather &aPlant Fiber&r. Without the knife you get none."
 	]
-	quest.56F1DF252B80CE11.title: "Plant Fibre"
+	quest.56F1DF252B80CE11.title: "Plant Fiber"
 	quest.5736CB7D72B01738.quest_desc: [
 		"Steam 'n' Rails adds &6semaphores&r, new track types and train parts for your railway."
 	]
@@ -1439,7 +1439,7 @@
 	]
 	quest.6DDDAA99605A3B92.title: "Hypertubes"
 	quest.6E29A846AE9AFEC7.quest_desc: [
-		"Planks can't be made in your inventory in the Stone Age. &eHold left-click&r on the chopping block with the hatchet: each log you carry splits into &6two planks&r."
+		"Planks can't be made in your inventory in the Stone Age. &eHold left-click&r on the chopping block with the hatchet: each log you carry splits into &6four planks&r."
 	]
 	quest.6E29A846AE9AFEC7.title: "Hard-won Planks"
 	quest.6F5E85AEED0EBB89.quest_desc: [
@@ -1537,9 +1537,9 @@
 	]
 	quest.78B3FFB280118321.title: "Turn It Yourself"
 	quest.7A1355ADB514C085.quest_desc: [
-		"Harvested magebloom spins into fibre. You'll need a lot of it."
+		"Harvested magebloom spins into fiber. You'll need a lot of it."
 	]
-	quest.7A1355ADB514C085.title: "Magebloom Fibre"
+	quest.7A1355ADB514C085.title: "Magebloom Fiber"
 	quest.7AD37039C40626F8.quest_desc: [
 		"An &5Imbuement Chamber&r infuses lapis or amethyst with source to make source gems."
 		"Sourcestone and every ritual block needs them."

@@ -1,15 +1,17 @@
 // priority: 900
 // Turns the progression plan (startup_scripts/01_progression.js) into AStages locks.
 
-// Every item lock goes through paItemLock. AStages only puts a lock on its "can't carry" and
-// "can't wear" lists once the lock is changed after it's made (otherwise locked items just
-// show as "Unfamiliar Item" and stay in your hands), so each one is changed here: locked
-// items may stay in chests (opening loot doesn't throw them on the ground), and that change
-// puts the lock on the lists. server_scripts/stages/unfamiliar_items.js is a backstop.
+// Every item lock goes through paItemLock. AStages only puts a lock on its "can't wear" list once
+// the lock is changed after it's made, so each one is changed here. SevTech's rule (0.8.0, owner):
+// a locked item may be picked up, carried and kept in chests, but can't be worn (AStages drops it
+// from armour slots) or held (server_scripts/stages/unfamiliar_items.js drops it from the hands).
 // Locked blocks can always be broken (a Stone Age player couldn't mine framed planks in a
-// structure, owner 0.4.41); what they drop still can't be picked up.
+// structure, owner 0.4.41). Scripts that ask "is this item locked?" use ITEM_INSTANCE.getRestriction:
+// the carry list no longer says (Crafting Age Locks 1.6.0 too).
 function paItemLock(restriction) {
   restriction.allowContainerStorage()
+  restriction.allowInventoryStorage()
+  restriction.allowPickup()
   restriction.allowMining()
   restriction.setChanged()
   return restriction
