@@ -209,7 +209,9 @@ function paLockedMachine(player, block) {
 
 function paMachineLockedFor(player, block) {
   if (!block.entity) return false
-  var stack = Item.of(String(block.id))
+  // The block's own item: some blocks have none by their id (Visual Workbench's tables are
+  // visualworkbench:minecraft/crafting_table, and Item.of failed on every right-click, 0.8.0 live).
+  var stack = block.blockState.block.asItem().getDefaultInstance()
   if (stack.isEmpty()) return false
   return !!$PaRevealLocks.ITEM_INSTANCE.getRestriction($PaRevealHolder.serverAndPlayer(player), stack)
 }

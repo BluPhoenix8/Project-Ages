@@ -162,7 +162,7 @@ hash = "5c3bf9ddd83d8a8ac27b87a2050eba366cb4e73908cdf9c434ef01cbfbf20526"
 
 [[files]]
 file = "config/ingamebugreports-client.toml"
-hash = "9f3d677c4a88023e63af87515526a95132d8d4626278ddcc05980ac3e9c7a700"
+hash = "044620367abec9cc3b69aeac551abf1a36647fbb0ae10cae089bda9020c57e46"
 
 [[files]]
 file = "config/jei/jei-client.ini"
@@ -534,7 +534,7 @@ hash = "3fe14013573c03996e9e71f51cc6ca77db4ec7aa96e7035860a53a919a32d0ad"
 
 [[files]]
 file = "kubejs/data/ars_nouveau/worldgen/placed_feature/placed_mixed_archwoods.json"
-hash = "850b027a2402c0810832caf5519d76a1e9cc60e4aa0fb45493d3776a44ac14e4"
+hash = "22afe1c5e891d16c89cc46c8a01fd3ef9f35a8d45a0676b85ff398881ca449b1"
 
 [[files]]
 file = "kubejs/data/compactmachines/advancement/recipes/misc/new_machine_colossal.json"
@@ -1009,6 +1009,10 @@ file = "kubejs/server_scripts/incendium_idle.js"
 hash = "bbea30fc2d0b718efb7780456d8902b5e965400caa3824ef00d06dd89ac6c888"
 
 [[files]]
+file = "kubejs/server_scripts/jei_info.js"
+hash = "ba441d366dd765152d509311a5068c5ceadb46a9aaf42f1b66f398e4eda535a8"
+
+[[files]]
 file = "kubejs/server_scripts/network_codecs.js"
 hash = "650ccb7a04635125a42d343fb38e2f09bda51f007e2116e1c54c8320d3e3fb53"
 
@@ -1074,7 +1078,7 @@ hash = "69e0cd3ed7ee5973e11daf1a51193b96915785267716e66e79c83f26b5671095"
 
 [[files]]
 file = "kubejs/server_scripts/stages/world_reveal.js"
-hash = "c1c896274785c7b7fc6720a5634ed0543ec9fc9cac1bddcd6422692416a5c271"
+hash = "2260b5bd13fb1306a48fc2dca4847af067873c66a8084b588d7e463a00e0abac"
 
 [[files]]
 file = "kubejs/server_scripts/testing/tester_commands.js"
@@ -1086,7 +1090,7 @@ hash = "6c9af51a841a31f0b3457433db8ffff352e6ce065cabaa3a2841dccb2b08b827"
 
 [[files]]
 file = "kubejs/server_scripts/visual_workbench_sync.js"
-hash = "ec1c8bb825dcb3dd72945deb24438642d0a5230619fdc27290f316138ace9824"
+hash = "37f899363c9e3766ada23f377d95262924e45c3e8e7009a170016f49d7db548b"
 
 [[files]]
 file = "kubejs/server_scripts/webdisplays_keyboard.js"
@@ -1094,7 +1098,7 @@ hash = "be71bee640112a7c1f27c4a902a7fa1f4afd6ad2be5a17a2970ae0797b2347f8"
 
 [[files]]
 file = "kubejs/startup_scripts/00_pack_settings.js"
-hash = "9fa4def8f40cffe4513109e5426f9ce5099072e9f27da54076b90f97dac577ee"
+hash = "35e81a4e49f022a95297fa68f13b1c45f34aafbecf77bb0bbf3df5f91d558260"
 
 [[files]]
 file = "kubejs/startup_scripts/01_progression.js"
@@ -1176,6 +1180,11 @@ metafile = true
 [[files]]
 file = "mods/ad-astra.pw.toml"
 hash = "b8e2705fef6e92a224508cd09a5e77f5600937e8f519d229bc7437156128faf3"
+metafile = true
+
+[[files]]
+file = "mods/ae2-jei-integration.pw.toml"
+hash = "491974dc6adba0e893fb755f55dfe833a1076ba49fdf9e4f92b8b9fa069ce9b5"
 metafile = true
 
 [[files]]
