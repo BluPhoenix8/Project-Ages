@@ -1,0 +1,627 @@
+{
+	id: "686A6550752A6C07"
+	group: "28A71FCDDD170189"
+	order_index: 0
+	filename: "side_staying_alive"
+	icon: { id: "toughasnails:leather_water_canteen" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5AAD19894BE4B57F"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "54B07BA9E78D218A"
+					type: "gamestage"
+					stage: "pa_has_thirst"
+					icon: { id: "toughasnails:leather_water_canteen" }
+				}
+			]
+			rewards: [ ]
+			invisible: true
+			disable_toast: true
+			tags: [
+				"pa_row_thirst"
+			]
+		}
+		{
+			id: "504686482AAC384C"
+			x: 1.5d
+			y: -1.5d
+			dependencies: [
+				"5AAD19894BE4B57F"
+				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "3B9A93C01C71D082"
+					type: "item"
+					item: { count: 1, id: "toughasnails:rain_collector" }
+				}
+			]
+			rewards: [
+				{
+					id: "5D8F31C7EC9BF8B8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_thirst"
+			]
+		}
+		{
+			id: "0AE3E371D3C64E69"
+			x: 3.0d
+			y: -1.5d
+			dependencies: [
+				"504686482AAC384C"
+				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "7FBFB47F1E925DC4"
+					type: "item"
+					item: { count: 1, id: "toughasnails:water_purifier" }
+				}
+			]
+			rewards: [
+				{
+					id: "6DD22C9FFEF7B6A8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "430B1D9CCAD759B4"
+					type: "item"
+					item: { count: 4, id: "minecraft:charcoal" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_thirst"
+			]
+		}
+		{
+			id: "6871DB177FD04B10"
+			x: 1.5d
+			y: 0.0d
+			dependencies: [
+				"5AAD19894BE4B57F"
+				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "0C0307D16D979D24"
+					type: "item"
+					item: { count: 1, id: "toughasnails:empty_leather_canteen" }
+				}
+			]
+			rewards: [
+				{
+					id: "44EAE8D80C6ED6F0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5D7F805BF7407824"
+					type: "item"
+					item: { count: 4, id: "toughasnails:purified_water_bottle" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_thirst"
+			]
+		}
+		{
+			id: "40D7F1858228153E"
+			x: 3.0d
+			y: 0.0d
+			dependencies: [
+				"6871DB177FD04B10"
+				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "491D06EFCC463B90"
+					type: "item"
+					item: { count: 1, id: "toughasnails:empty_copper_canteen" }
+				}
+			]
+			rewards: [
+				{
+					id: "2A715D9FB8BFD3EF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_thirst"
+			]
+		}
+		{
+			id: "5C66EFD861152929"
+			x: 4.5d
+			y: 0.0d
+			dependencies: [
+				"40D7F1858228153E"
+				"12A9639E703E4913"
+			]
+			tasks: [
+				{
+					id: "4A69846F0C70E411"
+					type: "item"
+					item: { count: 1, id: "toughasnails:empty_iron_canteen" }
+				}
+			]
+			rewards: [
+				{
+					id: "26A234C79BDD46A9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_thirst"
+			]
+		}
+		{
+			id: "1B431F335F066FA2"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"5C66EFD861152929"
+				"12A9639E703E4913"
+			]
+			tasks: [
+				{
+					id: "18FCD28F90E8F9C9"
+					type: "item"
+					item: { count: 1, id: "toughasnails:empty_diamond_canteen" }
+				}
+			]
+			rewards: [
+				{
+					id: "35F2C8FB886D3846"
+					type: "xp"
+					xp: 50
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_thirst"
+			]
+		}
+		{
+			id: "72FA20166A8CA474"
+			x: 7.5d
+			y: 0.0d
+			dependencies: [
+				"1B431F335F066FA2"
+				"1AE31C4C068B627B"
+			]
+			tasks: [
+				{
+					id: "44B3F96B9A634E7B"
+					type: "item"
+					item: { count: 1, id: "toughasnails:empty_netherite_canteen" }
+				}
+			]
+			rewards: [
+				{
+					id: "0278A632A09C1AFC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_thirst"
+			]
+		}
+		{
+			id: "1EF35E10000B41F4"
+			x: 0.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "72705B70077AC5A1"
+					type: "gamestage"
+					stage: "pa_has_temperature"
+					icon: { id: "toughasnails:thermometer" }
+				}
+			]
+			rewards: [ ]
+			invisible: true
+			disable_toast: true
+			tags: [
+				"pa_row_temperature"
+			]
+		}
+		{
+			id: "2B103D2F30AAA817"
+			x: 1.5d
+			y: 2.0d
+			dependencies: [
+				"1EF35E10000B41F4"
+				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "79F698CABF4F0F1A"
+					type: "item"
+					item: { count: 1, id: "toughasnails:wool_helmet" }
+				}
+				{
+					id: "3D8B25D938CB0369"
+					type: "item"
+					item: { count: 1, id: "toughasnails:wool_chestplate" }
+				}
+				{
+					id: "311E15D0A597C9CD"
+					type: "item"
+					item: { count: 1, id: "toughasnails:wool_leggings" }
+				}
+				{
+					id: "4DBF8D5483943EE0"
+					type: "item"
+					item: { count: 1, id: "toughasnails:wool_boots" }
+				}
+			]
+			rewards: [
+				{
+					id: "2A40F3592921CE46"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "3F2794B9EC59C3DB"
+					type: "item"
+					item: { count: 4, id: "toughasnails:charc_os" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_temperature"
+			]
+		}
+		{
+			id: "4A69135D7D6130BA"
+			x: 3.0d
+			y: 2.0d
+			dependencies: [
+				"2B103D2F30AAA817"
+				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "5D45CFBF784D52F6"
+					type: "item"
+					item: { count: 1, id: "toughasnails:leaf_helmet" }
+				}
+				{
+					id: "4119B9D0A2BE3384"
+					type: "item"
+					item: { count: 1, id: "toughasnails:leaf_chestplate" }
+				}
+				{
+					id: "21E2E2688F126C8E"
+					type: "item"
+					item: { count: 1, id: "toughasnails:leaf_leggings" }
+				}
+				{
+					id: "212F06FEA3328956"
+					type: "item"
+					item: { count: 1, id: "toughasnails:leaf_boots" }
+				}
+			]
+			rewards: [
+				{
+					id: "414E461FB9F1FDA0"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "525599EC483A90F2"
+					type: "item"
+					item: { count: 4, id: "toughasnails:ice_cream" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_temperature"
+			]
+		}
+		{
+			id: "2FED92BD4B400689"
+			x: 4.5d
+			y: 2.0d
+			dependencies: [
+				"4A69135D7D6130BA"
+				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "162DA54563FC9607"
+					type: "item"
+					item: { count: 1, id: "toughasnails:ice_cream" }
+				}
+				{
+					id: "33F78FF9C4CFC106"
+					type: "item"
+					item: { count: 1, id: "toughasnails:charc_os" }
+				}
+			]
+			rewards: [
+				{
+					id: "6D00971FDA9F213C"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "1E54CBC3B5FCE93F"
+					type: "item"
+					item: { count: 8, id: "minecraft:charcoal" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_temperature"
+			]
+		}
+		{
+			id: "28B31E6A7C3A5E27"
+			x: 6.0d
+			y: 2.0d
+			dependencies: [
+				"2FED92BD4B400689"
+				"12A9639E703E4913"
+			]
+			tasks: [
+				{
+					id: "3B976D2728B8F7B1"
+					type: "item"
+					item: { count: 1, id: "toughasnails:thermometer" }
+				}
+			]
+			rewards: [
+				{
+					id: "0F83DE5A96FB76B4"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "03D45304366334E3"
+					type: "item"
+					item: { count: 1, id: "minecraft:golden_apple" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_temperature"
+			]
+		}
+		{
+			id: "705AB8A75FC9CE94"
+			x: 7.5d
+			y: 2.0d
+			dependencies: [
+				"28B31E6A7C3A5E27"
+				"12A9639E703E4913"
+			]
+			tasks: [
+				{
+					id: "301F619738359D90"
+					type: "item"
+					item: { count: 1, id: "toughasnails:thermoregulator" }
+				}
+			]
+			rewards: [
+				{
+					id: "5624B43BC7B5C11C"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "41AF2BFF01768265"
+					type: "item"
+					item: { count: 16, id: "minecraft:snowball" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_temperature"
+			]
+		}
+		{
+			id: "023B8BB2638323BC"
+			x: 0.0d
+			y: 4.0d
+			tasks: [
+				{
+					id: "3FA14161B39E8F1A"
+					type: "gamestage"
+					stage: "pa_has_injuries"
+					icon: { id: "firstaid:bandage" }
+				}
+			]
+			rewards: [ ]
+			invisible: true
+			disable_toast: true
+			tags: [
+				"pa_row_injuries"
+			]
+		}
+		{
+			id: "1DECB3EE5B0331F4"
+			x: 1.5d
+			y: 4.0d
+			dependencies: [
+				"023B8BB2638323BC"
+				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "467AD2474E3446A5"
+					type: "item"
+					item: { count: 1, id: "firstaid:plaster" }
+				}
+				{
+					id: "3F7DC6DB8BE467BC"
+					type: "item"
+					item: { count: 1, id: "firstaid:bandage" }
+				}
+			]
+			rewards: [
+				{
+					id: "2114B9140BCD9745"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2C02457724DE1778"
+					type: "item"
+					item: { count: 4, id: "firstaid:bandage" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_injuries"
+			]
+		}
+		{
+			id: "769D6F4ADDF15166"
+			x: 3.0d
+			y: 4.0d
+			dependencies: [
+				"1DECB3EE5B0331F4"
+			]
+			tasks: [
+				{
+					id: "57C91CD1863F33C5"
+					type: "item"
+					item: { count: 1, id: "firstaid:painkillers" }
+				}
+				{
+					id: "5CAA29476CA9634D"
+					type: "item"
+					item: { count: 1, id: "firstaid:morphine" }
+				}
+			]
+			rewards: [
+				{
+					id: "3CC069F8AED0FCC2"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "032F516ACDFF1250"
+					type: "item"
+					item: { count: 2, id: "firstaid:morphine" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_injuries"
+			]
+		}
+		{
+			id: "7166D2BD5C97E731"
+			x: 4.5d
+			y: 4.0d
+			dependencies: [
+				"769D6F4ADDF15166"
+				"12A9639E703E4913"
+			]
+			tasks: [
+				{
+					id: "4386B6A6C7B27B28"
+					type: "item"
+					item: { count: 1, id: "firstaid:defibrillator" }
+				}
+			]
+			rewards: [
+				{
+					id: "289D0C3B68DDD57B"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4542701E992D08E1"
+					type: "item"
+					item: { count: 1, id: "firstaid:adrenaline_injector" }
+				}
+			]
+			hide_until_deps_visible: true
+			tags: [
+				"pa_row_injuries"
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [
+		{
+			id: "1539DB84D403AE9E"
+			x: -1.75d
+			y: 0.0d
+			width: 2.1d
+			height: 0.32d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			dependency: "5AAD19894BE4B57F"
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "end"
+			text_v_align: "middle"
+		}
+		{
+			id: "4968D80B7EA44B55"
+			x: -1.75d
+			y: 2.0d
+			width: 2.1d
+			height: 0.32d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			dependency: "1EF35E10000B41F4"
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "end"
+			text_v_align: "middle"
+		}
+		{
+			id: "46E963BD65FA071C"
+			x: -1.75d
+			y: 4.0d
+			width: 2.1d
+			height: 0.32d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			dependency: "023B8BB2638323BC"
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "end"
+			text_v_align: "middle"
+		}
+	]
+}

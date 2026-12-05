@@ -1,0 +1,13 @@
+name = "Horse Powered"
+filename = "horsepowered-2.7.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b5a02974d91eacea60c2bd38fbeb8f148aa6e278"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9506072
+project-id = 1408330

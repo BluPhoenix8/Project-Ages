@@ -35,3 +35,7 @@
 				# Off in orbit (owner test 2026-11-04: glitches around a Northstar rocket). Orbits are empty
 				# space with nothing far off to draw; the planets keep it.
 				ignoredDimensionCsv = "ad_astra:earth_orbit,ad_astra:moon_orbit,ad_astra:mars_orbit,ad_astra:venus_orbit,ad_astra:mercury_orbit,ad_astra:glacio_orbit"
+		[client.advanced.autoUpdater]
+			# No "New update available!" screen when the game starts (owner, 0.9.0 test 7: DH offered 3.4.0). The pack
+			# picks DH's version; a player who updates it alone runs a different DH from the server and other players.
+			enableAutoUpdater = false

@@ -1,0 +1,60 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "minecraft:block/stone",
+    "stone": "minecraft:block/stone",
+    "andesite": "minecraft:block/andesite",
+    "cobble": "minecraft:block/cobblestone"
+  },
+  "elements": [
+    {
+      "from": [5, 0, 6],
+      "to": [9, 3, 10],
+      "faces": {
+        "up": {"uv": [3, 5, 7, 9], "texture": "#andesite"},
+        "north": {"uv": [2, 9, 6, 12], "texture": "#andesite"},
+        "south": {"uv": [8, 6, 12, 9], "texture": "#andesite"},
+        "west": {"uv": [11, 3, 15, 6], "texture": "#andesite"},
+        "east": {"uv": [6, 11, 10, 14], "texture": "#andesite"},
+        "down": {"uv": [3, 5, 7, 9], "texture": "#andesite", "cullface": "down"}
+      }
+    },
+    {
+      "from": [6, 3, 7],
+      "to": [8, 4, 9],
+      "faces": {
+        "up": {"uv": [9, 2, 11, 4], "texture": "#andesite"},
+        "north": {"uv": [4, 2, 6, 3], "texture": "#andesite"},
+        "south": {"uv": [12, 7, 14, 8], "texture": "#andesite"},
+        "west": {"uv": [1, 12, 3, 13], "texture": "#andesite"},
+        "east": {"uv": [7, 0, 9, 1], "texture": "#andesite"},
+        "down": {"uv": [9, 2, 11, 4], "texture": "#andesite", "cullface": "down"}
+      }
+    },
+    {
+      "from": [8, 0, 5],
+      "to": [11, 2, 8],
+      "faces": {
+        "up": {"uv": [6, 6, 9, 9], "texture": "#stone"},
+        "north": {"uv": [1, 3, 4, 5], "texture": "#stone"},
+        "south": {"uv": [10, 10, 13, 12], "texture": "#stone"},
+        "west": {"uv": [4, 12, 7, 14], "texture": "#stone"},
+        "east": {"uv": [12, 1, 15, 3], "texture": "#stone"},
+        "down": {"uv": [6, 6, 9, 9], "texture": "#stone", "cullface": "down"}
+      }
+    },
+    {
+      "from": [4, 0, 9],
+      "to": [6, 1, 11],
+      "faces": {
+        "up": {"uv": [7, 8, 9, 10], "texture": "#cobble"},
+        "north": {"uv": [5, 4, 7, 5], "texture": "#cobble"},
+        "south": {"uv": [2, 11, 4, 12], "texture": "#cobble"},
+        "west": {"uv": [9, 13, 11, 14], "texture": "#cobble"},
+        "east": {"uv": [12, 6, 14, 7], "texture": "#cobble"},
+        "down": {"uv": [7, 8, 9, 10], "texture": "#cobble", "cullface": "down"}
+      }
+    }
+  ]
+}

@@ -55,6 +55,9 @@ StartupEvents.registry('block', event => {
     .soundType('wood')
     .hardness(1.5)
     .box(0, 0, 0, 16, 8, 16)
+    // Round, so its corners are open: not solid, or the grass under it isn't drawn and the corners show
+    // through the world (owner, 0.9.0 test 1).
+    .notSolid()
     .modelGenerator(m => m.parent('kubejs:block/pa_chopping_block')) // assets/.../pa_chopping_block.json
     .tagBlock('minecraft:mineable/axe')
   global.PA_CHOP_WOODS.forEach(wood => {
@@ -64,7 +67,8 @@ StartupEvents.registry('block', event => {
       .soundType('wood')
       .hardness(4) // about three seconds with a flint hatchet
       .box(0, 0, 0, 16, 8, 16)
-      .box(1, 8, 1, 15, 16, 15)
+      .box(3, 8, 3, 13, 16, 13) // the log standing on it (models: pa_chopping_block_<wood>)
+      .notSolid()
       .modelGenerator(m => m.parent(`kubejs:block/pa_chopping_block_${wood}`))
       .tagBlock('minecraft:mineable/axe')
   })

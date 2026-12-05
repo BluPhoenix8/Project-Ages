@@ -5,16 +5,36 @@
 global.QUEST_KITS = {
   "age_0": [
     "1x minecraft:flint",
-    "1x minecraft:stick",
     "2x kubejs:flint_shard",
+    "1x kubejs:flint_blade",
+    "1x minecraft:stick",
+    "1x kubejs:flint_knife",
     "3x kubejs:plant_fibre",
-    "2x minecraft:oak_planks"
+    "1x kubejs:plant_string",
+    "1x kubejs:flint_hatchet",
+    "1x kubejs:rock",
+    "1x kubejs:chopping_block",
+    "1x projectages_core:crafting_stump",
+    "4x minecraft:oak_planks",
+    "2x kubejs:fire_stick",
+    "1x projectages_core:fibre_torch",
+    "1x minecraft:campfire",
+    "10x minecraft:clay_ball",
+    "1x projectages_core:clay_kiln",
+    "3x minecraft:bone",
+    "1x kubejs:bone_pickaxe",
+    "1x kubejs:bone_axe",
+    "1x kubejs:bone_shovel",
+    "1x kubejs:bone_club",
+    "1x kubejs:bone_spear",
+    "4x minecraft:brick",
+    "1x minecraft:blast_furnace"
   ],
   "age_1": [
+    "1x minecraft:crafting_table",
     "16x minecraft:clay_ball",
     "1x ceramicbucket:ceramic_bucket",
     "1x minecraft:stone_pickaxe",
-    "1x minecraft:blast_furnace",
     "8x minecraft:charcoal",
     "8x minecraft:copper_ingot",
     "8x mekanism:ingot_tin",
@@ -24,7 +44,8 @@ global.QUEST_KITS = {
     "1x handcrafted:oak_table",
     "1x handcrafted:oak_chair",
     "1x minecolonies:supplycampdeployer",
-    "1x structurize:sceptergold"
+    "1x structurize:sceptergold",
+    "1x minecraft:spyglass"
   ],
   "age_2": [
     "1x farmersdelight:cooking_pot",
@@ -62,6 +83,8 @@ global.QUEST_KITS = {
     "4x twilightforest:ironwood_ingot",
     "1x kubejs:steam_core",
     "visit:Enter the Aether@aether:the_aether",
+    "1x storagenetwork:master",
+    "1x storagenetwork:request",
     "1x grapplemod:grapplinghook",
     "1x securitycraft:sc_manual",
     "2x securitycraft:mine",
@@ -88,7 +111,13 @@ global.QUEST_KITS = {
     "1x productivebees:advanced_oak_beehive",
     "1x create:track_station",
     "1x create:blaze_burner",
-    "8x create_hypertube:hypertube"
+    "8x create_hypertube:hypertube",
+    "1x exposure:camera",
+    "1x exposure:black_and_white_film",
+    "1x exposure:developed_black_and_white_film",
+    "1x exposure:lightroom",
+    "1x exposure:photograph",
+    "1x exposure:photograph_frame"
   ],
   "age_5": [
     "1x immersiveengineering:hammer",
@@ -117,7 +146,9 @@ global.QUEST_KITS = {
     "1x computercraft:computer_normal",
     "1x computercraft:turtle_normal",
     "8x webdisplays:screen",
-    "1x webdisplays:keyboard"
+    "1x webdisplays:keyboard",
+    "1x exposure:color_film",
+    "1x exposure:developed_color_film"
   ],
   "age_6": [
     "1x mekanism:metallurgic_infuser",
@@ -220,6 +251,32 @@ global.QUEST_KITS = {
     "visit:Find a garden in the End@structure:the_beyond:garden",
     "visit:Find an Incendium structure@structure:#projectages:incendium",
     "1x netherdepthsupgrade:lava_fishing_rod"
+  ],
+  "side_staying_alive": [
+    "1x toughasnails:rain_collector",
+    "1x toughasnails:water_purifier",
+    "1x toughasnails:empty_leather_canteen",
+    "1x toughasnails:empty_copper_canteen",
+    "1x toughasnails:empty_iron_canteen",
+    "1x toughasnails:empty_diamond_canteen",
+    "1x toughasnails:empty_netherite_canteen",
+    "1x toughasnails:wool_helmet",
+    "1x toughasnails:wool_chestplate",
+    "1x toughasnails:wool_leggings",
+    "1x toughasnails:wool_boots",
+    "1x toughasnails:leaf_helmet",
+    "1x toughasnails:leaf_chestplate",
+    "1x toughasnails:leaf_leggings",
+    "1x toughasnails:leaf_boots",
+    "1x toughasnails:ice_cream",
+    "1x toughasnails:charc_os",
+    "1x toughasnails:thermometer",
+    "1x toughasnails:thermoregulator",
+    "1x firstaid:plaster",
+    "1x firstaid:bandage",
+    "1x firstaid:painkillers",
+    "1x firstaid:morphine",
+    "1x firstaid:defibrillator"
   ],
   "side_kitchen": [
     "1x farmersdelight:flint_knife",

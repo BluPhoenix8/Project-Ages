@@ -116,7 +116,7 @@ ServerEvents.recipes(event => {
   })
   // One piece of every age, around a nether star.
   event.shaped('kubejs:emblem_of_the_ages', ['TBK', 'SNP', 'CUE'], {
-    T: 'minecraft:crafting_table',          // Age 0: the first table
+    T: 'minecraft:blast_furnace',           // Age 0: the Bloomery, the Stone Age's end (0.9.0)
     B: 'mekanism:block_bronze',             // Age 1: bronze
     K: 'kubejs:twilight_key',               // Age 2: the key to the Twilight
     S: 'kubejs:steam_core',                 // Age 3: the Steam Core
@@ -164,12 +164,14 @@ BlockEvents.placed(event => {
   const part = BASE_PARTS.find(p => p[2](event.block))
   if (!part) return
 
+  // Teams (teams.js): the base counts every teammate's parts on that planet, kept on the server by player. Worlds
+  // from before 0.9.0 kept each player's own list on the player: it moves over here.
   const data = player.persistentData
   const key = `project_ages_space_base/${dim}`
-  const done = String(data.getString(key)).split(',').filter(s => s)
-  if (done.indexOf(part[0]) >= 0) return
-  done.push(part[0])
-  data.putString(key, done.join(','))
+  const uuid = String(player.uuid)
+  String(data.getString(key)).split(',').filter(s => s).forEach(s => paMarkDone(player.server, key, uuid, s))
+  if (!paMarkDone(player.server, key, uuid, part[0])) return
+  const done = paTeamDone(player.server, key, paTeamUuids(player)).filter(s => BASE_PARTS.some(p => p[0] == s))
 
   const missing = BASE_PARTS.filter(p => done.indexOf(p[0]) < 0).map(p => p[1])
   if (missing.length) {

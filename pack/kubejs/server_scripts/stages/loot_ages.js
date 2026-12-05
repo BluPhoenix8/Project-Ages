@@ -26,7 +26,7 @@ function paLootAge(player) {
 // item the opener may carry wins, from their age down.
 var PA_LOOT_SWAPS = [
   ['minecraft:flint', 'minecraft:stick', 'kubejs:plant_fibre', 'minecraft:bone', 'minecraft:leather', 'minecraft:bread',
-    'minecraft:apple', 'minecraft:cooked_beef', 'minecraft:clay_ball', 'minecraft:wheat_seeds', 'minecraft:string'],
+    'minecraft:apple', 'minecraft:cooked_beef', 'minecraft:clay_ball', 'minecraft:string'],
   ['minecraft:copper_ingot', 'mekanism:ingot_tin', 'mekanism:nugget_bronze', 'minecraft:brick', 'minecraft:charcoal',
     'minecraft:leather', 'minecraft:cooked_porkchop', 'minecraft:clay_ball'],
   ['minecraft:iron_ingot', 'minecraft:gold_nugget', 'minecraft:coal', 'minecraft:redstone', 'minecraft:lapis_lazuli',

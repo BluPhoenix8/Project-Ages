@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "facing=east,lit=false": {"model": "minecraft:block/campfire_off", "y": 270},
+    "dying=0,facing=east,lit=true": {"model": "minecraft:block/campfire", "y": 270},
+    "dying=1,facing=east,lit=true": {"model": "projectages_core:block/campfire_dying_1", "y": 270},
+    "dying=2,facing=east,lit=true": {"model": "projectages_core:block/campfire_dying_2", "y": 270},
+    "dying=3,facing=east,lit=true": {"model": "projectages_core:block/campfire_dying_3", "y": 270},
+    "facing=north,lit=false": {"model": "minecraft:block/campfire_off", "y": 180},
+    "dying=0,facing=north,lit=true": {"model": "minecraft:block/campfire", "y": 180},
+    "dying=1,facing=north,lit=true": {"model": "projectages_core:block/campfire_dying_1", "y": 180},
+    "dying=2,facing=north,lit=true": {"model": "projectages_core:block/campfire_dying_2", "y": 180},
+    "dying=3,facing=north,lit=true": {"model": "projectages_core:block/campfire_dying_3", "y": 180},
+    "facing=south,lit=false": {"model": "minecraft:block/campfire_off"},
+    "dying=0,facing=south,lit=true": {"model": "minecraft:block/campfire"},
+    "dying=1,facing=south,lit=true": {"model": "projectages_core:block/campfire_dying_1"},
+    "dying=2,facing=south,lit=true": {"model": "projectages_core:block/campfire_dying_2"},
+    "dying=3,facing=south,lit=true": {"model": "projectages_core:block/campfire_dying_3"},
+    "facing=west,lit=false": {"model": "minecraft:block/campfire_off", "y": 90},
+    "dying=0,facing=west,lit=true": {"model": "minecraft:block/campfire", "y": 90},
+    "dying=1,facing=west,lit=true": {"model": "projectages_core:block/campfire_dying_1", "y": 90},
+    "dying=2,facing=west,lit=true": {"model": "projectages_core:block/campfire_dying_2", "y": 90},
+    "dying=3,facing=west,lit=true": {"model": "projectages_core:block/campfire_dying_3", "y": 90}
+  }
+}

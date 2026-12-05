@@ -1,6 +1,7 @@
 // The chopping block (the blocks themselves are in age0_items.js): hold left-click on it with
-// an axe and it takes the next log the player carries (the off-hand first, then the inventory),
-// sets it on the block and splits it into four planks (SevTech's count, 0.8.0), log after log while they hold on.
+// an axe and it takes the next log from the player's off-hand (0.9.0 test 3, owner: only the off-hand, never the
+// rest of the inventory), sets it on the block and splits it into four planks (SevTech's count, 0.8.0), log after
+// log while they hold on.
 // Right-clicking a log (in either hand) onto it sets it there too; an empty hand takes it back.
 // A log is never placed on or against the block by a right-click.
 //
@@ -79,11 +80,6 @@ function paChopPlanks(level, logId) {
 function paChopNextLog(player, level) {
   var off = player.getOffhandItem()
   if (off.hasTag('minecraft:logs') && paChopPlanks(level, off.id)) return off
-  var inv = player.getInventory()
-  for (var i = 0; i < 36; i++) {
-    var stack = inv.getItem(i)
-    if (stack.hasTag('minecraft:logs') && paChopPlanks(level, stack.id)) return stack
-  }
   return null
 }
 
@@ -182,7 +178,7 @@ NativeEvents.onEvent($PaChopBreakSpeed, event => {
   if (id == 'kubejs:chopping_block') {
     if (!axe) return
     event.setNewSpeed(0)
-    // Set the next log the player carries on the block (the server only).
+    // Set the next log from the player's off-hand on the block (the server only).
     var at = event.getPosition()
     if (!player.getServer() || !at.isPresent()) return
     var log = paChopNextLog(player, player.level)

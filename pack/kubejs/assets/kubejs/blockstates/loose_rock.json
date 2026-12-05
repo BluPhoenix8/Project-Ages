@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": [
+      {"model": "kubejs:block/pa_loose_rock"},
+      {"model": "kubejs:block/pa_loose_rock", "y": 90},
+      {"model": "kubejs:block/pa_loose_rock", "y": 180},
+      {"model": "kubejs:block/pa_loose_rock", "y": 270}
+    ]
+  }
+}

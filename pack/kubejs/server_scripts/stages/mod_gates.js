@@ -7,7 +7,7 @@
 // from armour slots) or held (server_scripts/stages/unfamiliar_items.js drops it from the hands).
 // Locked blocks can always be broken (a Stone Age player couldn't mine framed planks in a
 // structure, owner 0.4.41). Scripts that ask "is this item locked?" use ITEM_INSTANCE.getRestriction:
-// the carry list no longer says (Crafting Age Locks 1.6.0 too).
+// the carry list no longer says (Crafting Age Locks 1.6.0 and later too).
 function paItemLock(restriction) {
   restriction.allowContainerStorage()
   restriction.allowInventoryStorage()
@@ -79,13 +79,21 @@ AStages.addRestrictionForScreen('gate/age_1/screen/crafting', 'age_1', 'minecraf
 // Planks: only the chopping block makes them in the Stone Age (server_scripts/age0.js puts
 // every plank recipe in the "paplanks" namespace).
 AStages.addRestrictionForModRecipe('gate/age_1/recipe/planks', 'age_1', 'paplanks')
-// More crafting tables from four planks, once you've made your first (server_scripts/age0.js).
-AStages.addRestrictionForModRecipe('gate/first_table/recipe/table', 'first_table', 'patable')
+// Crafting tables from four planks, from Age I (0.8.0: the Stone Age has the crafting stump instead).
+AStages.addRestrictionForModRecipe('gate/age_1/recipe/table', 'age_1', 'patable')
+// Sticks from planks, wooden buttons and pressure plates wait for Age I too: in the Stone Age the 2x2 grid only
+// makes flint tools, string, the chopping block and the stump (server_scripts/age0.js moves them to 'pahand').
+AStages.addRestrictionForModRecipe('gate/age_1/recipe/hand', 'age_1', 'pahand')
+// The kiln's Age I recipes: charcoal, terracotta and the clay bucket (server_scripts/age0_stump.js).
+AStages.addRestrictionForModRecipe('gate/age_1/recipe/kiln', 'age_1', 'pakiln')
 // More Mechanical Presses without a Steam Core, once you've made your first (age_links.js).
 AStages.addRestrictionForModRecipe('gate/first_press/recipe/press', 'first_press', 'papress')
 AStages.addRestrictionForScreen('gate/age_1/screen/furnace', 'age_1', 'minecraft:furnace')
 AStages.addRestrictionForScreen('gate/age_1/screen/smoker', 'age_1', 'minecraft:smoker')
 AStages.addRestrictionForScreen('gate/age_1/screen/blast_furnace', 'age_1', 'minecraft:blast_furnace')
+// The stonecutter and the grindstone are Age I stations (owner, 0.9.0 test 5): a village one won't open in the Stone Age.
+AStages.addRestrictionForScreen('gate/age_1/screen/stonecutter', 'age_1', 'minecraft:stonecutter')
+AStages.addRestrictionForScreen('gate/age_1/screen/grindstone', 'age_1', 'minecraft:grindstone')
 
 // Titles shown when a player enters a new age, or reaches an unlock inside one.
 Object.keys(global.SUB_STAGES).forEach(age => {

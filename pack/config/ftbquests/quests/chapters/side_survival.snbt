@@ -27,11 +27,6 @@
 					type: "xp"
 					xp: 50
 				}
-				{
-					id: "520E660686883878"
-					type: "item"
-					item: { count: 1, id: "minecraft:spyglass" }
-				}
 			]
 			hide_until_deps_complete: true
 		}
@@ -70,7 +65,7 @@
 			y: 2.4d
 			dependencies: [
 				"4CE6B6172A4042B2"
-				"17865E960A543903"
+				"6EA32BC5D85CF210"
 				"12A9639E703E4913"
 			]
 			tasks: [
@@ -105,7 +100,7 @@
 			y: 2.4d
 			dependencies: [
 				"4CE6B6172A4042B2"
-				"17865E960A543903"
+				"6EA32BC5D85CF210"
 			]
 			tasks: [
 				{
@@ -149,7 +144,7 @@
 			y: 2.4d
 			dependencies: [
 				"4CE6B6172A4042B2"
-				"17865E960A543903"
+				"6EA32BC5D85CF210"
 			]
 			tasks: [
 				{
@@ -664,7 +659,7 @@
 			y: 7.8d
 			dependencies: [
 				"09E19362C528F7FD"
-				"17865E960A543903"
+				"6EA32BC5D85CF210"
 				"1AE31C4C068B627B"
 			]
 			tasks: [

@@ -1,13 +1,13 @@
 name = "Continuity: NeoForged"
-filename = "ContinuityNeoForge-3.0.12-1.21.1.jar"
+filename = "ContinuityNeoForge-3.0.13-1.21.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "ff259fb9872de53f5965ea37cb0323bb7dc2dffe"
+hash = "bfd80e81efe1b0acb81a386ccbf1725e4dd78353"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9682048
+file-id = 10023443
 project-id = 1679396

@@ -2,7 +2,7 @@
 
 ItemEvents.modifyTooltips(event => {
   // Stone Age
-  event.add('kubejs:chopping_block', [Text.gray('Hold left-click on it with your hatchet:'), Text.gray('the logs you carry split into planks, four each.'), Text.gray('Break it by hand to move it.')])
+  event.add('kubejs:chopping_block', [Text.gray('Right-click a log onto it, then hold'), Text.gray('left-click with your hatchet: four planks.'), Text.gray('Logs in your off-hand load by themselves.'), Text.gray('Break it by hand to move it.')])
   event.add('kubejs:flint_knife', Text.gray('Cut grass with it for plant fiber.'))
   // Trophies
   event.add('kubejs:stone_age_trophy', Text.gold('Awarded for completing the Stone Age.'))
@@ -75,7 +75,7 @@ ItemEvents.modifyTooltips(event => {
   event.add('kubejs:plant_fibre', Text.gray('Cut grass or ferns with a Flint Knife to gather.'))
   event.add('kubejs:flint_hatchet', Text.gray('Chops logs. Fragile: carry spare flint.'))
   event.add('minecraft:gravel', Text.gray('Dig it by hand: sometimes it gives flint.'))
-  event.add('minecraft:campfire', Text.gray('Fire pit: cooks food.'))
+  event.add('minecraft:campfire', Text.gray('Cooks food. Fire sticks light it.'))
   event.add('fairylights:skull_light', Text.gray('Craft it with a dye to colour it.'))
   // Ballistix can't launch from an assembled airship (the missile stays in the ship's own space).
   ;['ballistix:launcherplatformtier1', 'ballistix:launcherplatformtier2', 'ballistix:launcherplatformtier3', 'ballistix:vls']

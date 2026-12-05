@@ -1,6 +1,7 @@
-# Project Ages: Carry On only moves chests and barrels with their contents (owner, 0.8.0, brought to 0.7.4: "only used for chests...
+# Project Ages: Carry On only moves chests and barrels with their contents (owner, 0.8.0: "only used for chests...
 # any stored items. Obviously not loot chests"). Whitelist mode: the blocks below and nothing else, so no loot
-# chests (Lootr), machines, workbenches, furnaces or spawners, and no animals, villagers or players. NeoForge fills in the rest of the file. The blacklist below is kept for reference (Carry On's
+# chests (Lootr), machines, workbenches, furnaces, spawners, the crafting stump or the kiln, and no animals,
+# villagers or players. NeoForge fills in the rest of the file. The blacklist below is kept for reference (Carry On's
 # defaults plus the walker and airship mods: picking up part of one tore it apart, owner's test 2026-11-05); in
 # whitelist mode it isn't used.
 [blacklist]

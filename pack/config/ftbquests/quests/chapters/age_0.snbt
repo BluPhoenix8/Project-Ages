@@ -33,7 +33,7 @@
 		}
 		{
 			id: "2DC1C7E5DF030772"
-			x: -0.9d
+			x: -1.8d
 			y: 1.8d
 			dependencies: [
 				"4B9C17D372833886"
@@ -59,36 +59,9 @@
 			]
 		}
 		{
-			id: "2BA1C3EB8DCABE7E"
-			x: 0.9d
-			y: 1.8d
-			dependencies: [
-				"4B9C17D372833886"
-			]
-			tasks: [
-				{
-					id: "25E9984A86BCF0AF"
-					type: "item"
-					item: { count: 1, id: "minecraft:stick" }
-				}
-			]
-			rewards: [
-				{
-					id: "5D2A27427ADC15F2"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "32CA0E5F80465BFE"
-					type: "item"
-					item: { count: 4, id: "minecraft:oak_sapling" }
-				}
-			]
-		}
-		{
 			id: "06B5182BA8ADB216"
-			x: -0.57d
-			y: 3.6d
+			x: 0.0d
+			y: 1.8d
 			dependencies: [
 				"2DC1C7E5DF030772"
 			]
@@ -114,11 +87,65 @@
 			]
 		}
 		{
-			id: "542D26F6792CB64B"
-			x: -0.23d
-			y: 7.2d
+			id: "56708E868D0689D5"
+			x: 1.8d
+			y: 1.8d
+			dependencies: [
+				"06B5182BA8ADB216"
+			]
+			tasks: [
+				{
+					id: "457F835B3A19E12F"
+					type: "item"
+					item: { count: 1, id: "kubejs:flint_blade" }
+					only_from_crafting: true
+				}
+			]
+			rewards: [
+				{
+					id: "1C05999A48DAAC19"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "469CF941D17BA75F"
+					type: "item"
+					item: { count: 2, id: "minecraft:cooked_mutton" }
+				}
+			]
+		}
+		{
+			id: "2BA1C3EB8DCABE7E"
+			x: 1.8d
+			y: 3.6d
 			dependencies: [
 				"56708E868D0689D5"
+			]
+			tasks: [
+				{
+					id: "25E9984A86BCF0AF"
+					type: "item"
+					item: { count: 1, id: "minecraft:stick" }
+				}
+			]
+			rewards: [
+				{
+					id: "5D2A27427ADC15F2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "32CA0E5F80465BFE"
+					type: "item"
+					item: { count: 4, id: "minecraft:oak_sapling" }
+				}
+			]
+		}
+		{
+			id: "542D26F6792CB64B"
+			x: 0.0d
+			y: 3.6d
+			dependencies: [
 				"2BA1C3EB8DCABE7E"
 			]
 			tasks: [
@@ -144,8 +171,8 @@
 		}
 		{
 			id: "56F1DF252B80CE11"
-			x: -0.23d
-			y: 9.0d
+			x: -1.8d
+			y: 3.6d
 			dependencies: [
 				"542D26F6792CB64B"
 			]
@@ -172,8 +199,8 @@
 		}
 		{
 			id: "554F5680D8397707"
-			x: -0.23d
-			y: 10.8d
+			x: -1.8d
+			y: 5.4d
 			dependencies: [
 				"56F1DF252B80CE11"
 			]
@@ -200,8 +227,8 @@
 		}
 		{
 			id: "1CFD92EF8372D163"
-			x: -0.23d
-			y: 12.6d
+			x: 0.0d
+			y: 5.4d
 			dependencies: [
 				"554F5680D8397707"
 			]
@@ -227,9 +254,31 @@
 			]
 		}
 		{
+			id: "0EF44A76105DF73E"
+			x: 1.8d
+			y: 5.4d
+			dependencies: [
+				"2BA1C3EB8DCABE7E"
+			]
+			tasks: [
+				{
+					id: "5536F826D86760A9"
+					type: "item"
+					item: { count: 1, id: "kubejs:rock" }
+				}
+			]
+			rewards: [
+				{
+					id: "7F205807217352ED"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
 			id: "00E80F8DFD9200CA"
-			x: -2.09d
-			y: 14.4d
+			x: -1.8d
+			y: 7.2d
 			dependencies: [
 				"1CFD92EF8372D163"
 			]
@@ -255,9 +304,38 @@
 			]
 		}
 		{
+			id: "3EDE27D16D4A80EB"
+			x: 0.0d
+			y: 7.2d
+			dependencies: [
+				"00E80F8DFD9200CA"
+				"0EF44A76105DF73E"
+			]
+			tasks: [
+				{
+					id: "24E7CECC021E07D6"
+					type: "item"
+					item: { count: 1, id: "projectages_core:crafting_stump" }
+					only_from_crafting: true
+				}
+			]
+			rewards: [
+				{
+					id: "7B97F6FE9C1236F5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "317E07585AF5F003"
+					type: "item"
+					item: { count: 4, id: "minecraft:beetroot" }
+				}
+			]
+		}
+		{
 			id: "6E29A846AE9AFEC7"
-			x: -1.73d
-			y: 16.2d
+			x: -2.7d
+			y: 10.8d
 			dependencies: [
 				"00E80F8DFD9200CA"
 			]
@@ -266,7 +344,7 @@
 					id: "346F6F8C5AAC7996"
 					type: "item"
 					item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					count: 2L
+					count: 4L
 					icon: { id: "minecraft:oak_planks" }
 				}
 			]
@@ -284,74 +362,66 @@
 			]
 		}
 		{
-			id: "2D0D2812BEDBE4A3"
-			x: -0.29d
-			y: 14.4d
+			id: "1CB0BE113EF1D053"
+			x: 3.6d
+			y: 3.6d
 			dependencies: [
-				"1CFD92EF8372D163"
+				"2BA1C3EB8DCABE7E"
 			]
 			tasks: [
 				{
-					id: "339443A98DBA9C14"
+					id: "084D1EEE2BDDDC71"
 					type: "item"
-					item: { count: 1, id: "kubejs:lashed_frame" }
+					item: { count: 1, id: "kubejs:fire_stick" }
+					count: 2L
 					only_from_crafting: true
 				}
 			]
 			rewards: [
 				{
-					id: "65BB3F64A7E67289"
+					id: "325B22AAA105718C"
 					type: "xp"
 					xp: 50
-				}
-				{
-					id: "30938D411FE5A84F"
-					type: "item"
-					item: { count: 4, id: "minecraft:beetroot" }
 				}
 			]
 		}
 		{
-			id: "56708E868D0689D5"
-			x: -0.87d
+			id: "5338DFB7CFF70C42"
+			x: 3.6d
 			y: 5.4d
 			dependencies: [
-				"06B5182BA8ADB216"
+				"1CB0BE113EF1D053"
 			]
+			optional: true
 			tasks: [
 				{
-					id: "457F835B3A19E12F"
+					id: "6EA9172E71E20828"
 					type: "item"
-					item: { count: 1, id: "kubejs:flint_blade" }
-					only_from_crafting: true
+					item: { count: 1, id: "projectages_core:fibre_torch" }
+					icon: { id: "projectages_core:fibre_torch" }
 				}
 			]
 			rewards: [
 				{
-					id: "1C05999A48DAAC19"
+					id: "76AC07BBA3BECA63"
 					type: "xp"
 					xp: 50
-				}
-				{
-					id: "469CF941D17BA75F"
-					type: "item"
-					item: { count: 2, id: "minecraft:cooked_mutton" }
 				}
 			]
 		}
 		{
 			id: "5F632E941C0027D2"
-			x: 1.68d
-			y: 14.4d
+			x: -0.9d
+			y: 10.8d
 			dependencies: [
-				"1CFD92EF8372D163"
+				"3EDE27D16D4A80EB"
 			]
 			tasks: [
 				{
 					id: "7B908173F9D4CE3F"
 					type: "item"
 					item: { count: 1, id: "minecraft:campfire" }
-					only_from_crafting: true
+					icon: { id: "minecraft:campfire" }
 				}
 			]
 			rewards: [
@@ -368,57 +438,220 @@
 			]
 		}
 		{
-			id: "315F10AF6A0BCA17"
-			x: -1.48d
-			y: 18.54d
+			id: "1F38BDCAFCBAA862"
+			x: 0.9d
+			y: 9.0d
 			dependencies: [
-				"6E29A846AE9AFEC7"
-				"2D0D2812BEDBE4A3"
+				"3EDE27D16D4A80EB"
 			]
-			shape: "gear"
 			tasks: [
 				{
-					id: "1F7915FC3847D1A6"
+					id: "71B1652AC48F748C"
 					type: "item"
-					item: { count: 1, id: "minecraft:crafting_table" }
+					item: { count: 1, id: "minecraft:clay_ball" }
+					count: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1D6DA98D0DC72F17"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "6ADDB3A59A037043"
+			x: 0.9d
+			y: 10.8d
+			dependencies: [
+				"1F38BDCAFCBAA862"
+			]
+			tasks: [
+				{
+					id: "28F7E0A7910D279E"
+					type: "item"
+					item: { count: 1, id: "projectages_core:clay_kiln" }
 					only_from_crafting: true
 				}
 			]
 			rewards: [
 				{
-					id: "00FF503DF41E1F19"
+					id: "0C862ABCD7FA4368"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "38E47E73E132DBE7"
+					type: "item"
+					item: { count: 2, id: "minecraft:cooked_cod" }
+				}
+			]
+		}
+		{
+			id: "52BC9BDEAA4859DB"
+			x: 2.7d
+			y: 9.0d
+			dependencies: [
+				"3EDE27D16D4A80EB"
+			]
+			tasks: [
+				{
+					id: "4F54843ED8239B10"
+					type: "item"
+					item: { count: 1, id: "minecraft:bone" }
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "090B2A37BB90A141"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "6925D31A2FA441C1"
+			x: 2.7d
+			y: 10.8d
+			dependencies: [
+				"52BC9BDEAA4859DB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "7E36F1D1CF70EB1B"
+					type: "item"
+					item: { count: 1, id: "kubejs:bone_pickaxe" }
+					only_from_crafting: true
+				}
+				{
+					id: "44A70912C3AAF784"
+					type: "item"
+					item: { count: 1, id: "kubejs:bone_axe" }
+					only_from_crafting: true
+				}
+				{
+					id: "1004C14F7DF868F9"
+					type: "item"
+					item: { count: 1, id: "kubejs:bone_shovel" }
+					only_from_crafting: true
+				}
+			]
+			rewards: [
+				{
+					id: "0FFDDAE6F0FEFC81"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3C3E90E26F21202A"
+			x: 4.5d
+			y: 10.8d
+			dependencies: [
+				"52BC9BDEAA4859DB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "63DD803AA10AF99C"
+					type: "item"
+					item: { count: 1, id: "kubejs:bone_club" }
+					only_from_crafting: true
+				}
+				{
+					id: "687EC500768DF36E"
+					type: "item"
+					item: { count: 1, id: "kubejs:bone_spear" }
+					only_from_crafting: true
+				}
+			]
+			rewards: [
+				{
+					id: "001ACE1EB650DCE6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "60B2BA9291FC41BB"
+			x: 0.0d
+			y: 12.6d
+			dependencies: [
+				"6E29A846AE9AFEC7"
+				"5F632E941C0027D2"
+				"6ADDB3A59A037043"
+			]
+			tasks: [
+				{
+					id: "101E9CB084C6E77C"
+					type: "item"
+					item: { count: 1, id: "minecraft:brick" }
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "038C934F58F67B04"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "18AE88860BAD28E4"
+			x: 0.0d
+			y: 14.4d
+			dependencies: [
+				"60B2BA9291FC41BB"
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1F5F6E0A96DB7D5A"
+					type: "item"
+					item: { count: 1, id: "minecraft:blast_furnace" }
+				}
+			]
+			rewards: [
+				{
+					id: "23B62553DCD5DB7C"
 					type: "xp"
 					xp: 250
 				}
 				{
-					id: "7E8593DB6F0A0319"
+					id: "16339EC2A128CD17"
 					type: "astages:player"
 					stage: "age_1"
 					remove: false
 					auto: "enabled"
 				}
 				{
-					id: "18E57EEB27AF04BD"
+					id: "771D954C162930C4"
 					type: "item"
 					item: { count: 1, id: "kubejs:stone_age_trophy" }
 				}
 				{
-					id: "577D1A8DE45CBBCA"
+					id: "72DE550EB8358397"
 					type: "item"
 					item: { count: 16, id: "minecraft:cooked_beef" }
 				}
 				{
-					id: "5CDD200D66838C38"
+					id: "7B88D43FD2819116"
 					type: "item"
 					item: { count: 16, id: "minecraft:torch" }
 				}
 				{
-					id: "24536823B0501709"
+					id: "6B91589C9AA7FD3E"
 					type: "item"
 					item: { count: 4, id: "minecraft:raw_copper" }
 				}
 				{
-					id: "413129F60022F34C"
+					id: "478B8D24C8784360"
 					type: "item"
 					item: { count: 4, id: "mekanism:raw_tin" }
 				}

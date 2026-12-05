@@ -1,0 +1,6 @@
+# Project Ages: only the settings we change. Tough As Nails fills in the rest on first start.
+[toggles]
+	# On for the difficulty tiers (0.9.0): Project Ages: Core holds everyone below Hard at a neutral temperature and
+	# hides their thermometer, so only Hard and Hardcore players feel it. (It was off in 0.4.41-0.5.x; a server that
+	# kept that old file had no temperature at all: owner, difficulty test 2, "no temperature gauge on hard".)
+	enable_temperature = true

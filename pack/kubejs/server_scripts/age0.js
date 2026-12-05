@@ -1,8 +1,7 @@
 // Age 0: Stone Age.
-// No crafting table, so everything is made in the 2x2 inventory grid. No smelting.
-// Gate to Age 1: crafting the crafting table itself.
-// (The age itself is opened by the age's gate quest in the quest book, once every main
-// quest of the age is done: SevTech style. See tools/scripts/gen_quests.py GATES.)
+// No crafting table (0.8.0, SevTech feel): the 2x2 grid makes the flint tools, plant string, the chopping block and
+// the crafting stump; everything else is made on the stump (age0_stump.js). No smelting.
+// Gate to Age 1: the Bloomery, built on the stump from kiln-fired bricks (the Stone Age's last quest, gen_quests.py).
 //
 // Chain (0.4.1, RLCraft-style): dig gravel -> flint (no gravel-on-stone knapping since 0.4.41, owner);
 //        knap flint on stone -> flint shards; 2 shards -> flint blade;
@@ -10,7 +9,7 @@
 //        grass cut with the knife -> plant fibre -> plant string;
 //        leaves/saplings -> sticks; shard + string + stick -> flint hatchet;
 //        hatchet chops logs; logs split on a chopping block -> planks (no planks in the
-//        inventory grid until Age 1); lashed frame + flint blade + planks -> crafting table.
+//        inventory grid until Age 1). 0.8.0: then the stump, fire, bones, clay and the kiln (age0_stump.js).
 
 const AGE_1 = 'age_1'
 const $PaHand = Java.loadClass('net.minecraft.world.InteractionHand')
@@ -41,29 +40,27 @@ ServerEvents.recipes(event => {
   event.shaped('kubejs:flint_blade', ['F', 'F'], {
     F: 'kubejs:flint_shard'
   }).id('kubejs:age0/flint_blade')
-  event.shaped('kubejs:lashed_frame', ['ST', 'TS'], {
-    S: 'minecraft:stick',
-    T: 'kubejs:plant_string'
-  }).id('kubejs:age0/lashed_frame')
   // Two logs and a hatchet stroke make the chopping block.
   event.shapeless('kubejs:chopping_block', ['2x #minecraft:logs', 'kubejs:flint_hatchet'])
     .damageIngredient('kubejs:flint_hatchet', 3)
     .id('kubejs:age0/chopping_block')
-  // The crafting table needs everything the Stone Age teaches.
+  // Crafting tables come from four planks, from Age I (the "patable" namespace, stages/mod_gates.js).
   event.remove({ output: 'minecraft:crafting_table' })
-  event.shaped('minecraft:crafting_table', ['PP', 'FB'], {
-    P: '#minecraft:planks',
-    F: 'kubejs:lashed_frame',
-    B: 'kubejs:flint_blade'
-  }).id('kubejs:age0/crafting_table')
-  // After the first one, more tables come from four planks (the "patable" namespace is
-  // locked behind the first_table stage, stages/mod_gates.js).
   event.shaped('minecraft:crafting_table', ['PP', 'PP'], {
     P: '#minecraft:planks'
   }).id('patable:crafting_table')
 
 
   event.shapeless('kubejs:plant_string', ['3x kubejs:plant_fibre']).id('kubejs:age0/plant_string')
+  // Fire sticks: two sticks in any grid, the inventory's too (SevTech's recipe; owner, 0.8.0 test 1). Hold one in
+  // each hand to light a campfire (startup_scripts/age0_fire.js).
+  event.shapeless('kubejs:fire_stick', ['2x minecraft:stick']).id('kubejs:age0/fire_stick')
+  // 0.9.0: the Fiber Torch (Project Ages: Core), plant fibre on a stick, two at a time. Placed unlit; fire sticks light
+  // it; it burns out after 20 minutes (light 10, a torch's 14).
+  event.shaped('2x projectages_core:fibre_torch', ['F', 'S'], {
+    F: 'kubejs:plant_fibre',
+    S: 'minecraft:stick'
+  }).id('kubejs:age0/fibre_torch')
 
   event.shaped('kubejs:flint_hatchet', [
     'FT',
@@ -74,16 +71,21 @@ ServerEvents.recipes(event => {
     S: 'minecraft:stick'
   }).id('kubejs:age0/flint_hatchet')
 
-  // The fire pit: a campfire made in the 2x2 grid. Cooks food and boils water.
-  event.shaped('minecraft:campfire', [
-    'SS',
-    'FL'
-  ], {
-    S: 'minecraft:stick',
-    F: 'minecraft:flint',
-    L: '#minecraft:logs'
-  }).id('kubejs:age0/fire_pit')
-
+  // In the Stone Age the 2x2 grid only makes what's above, fire sticks included (owner's pick, 0.8.0: the stump
+  // does the rest).
+  // Sticks from planks, wooden buttons and pressure plates move to the "pahand" namespace, locked until Age I
+  // (stages/mod_gates.js); the stump makes sticks from planks (age0_stump.js).
+  const handRecipes = []
+  ;['minecraft:stick', '#minecraft:wooden_buttons', '#minecraft:wooden_pressure_plates'].forEach(out => {
+    event.forEachRecipe({ type: 'minecraft:crafting_shaped', output: out }, r => handRecipes.push(r))
+    event.forEachRecipe({ type: 'minecraft:crafting_shapeless', output: out }, r => handRecipes.push(r))
+  })
+  handRecipes.forEach(r => {
+    const id = String(r.getId())
+    if (id.indexOf('pahand:') == 0) return
+    event.custom(r.json).id(`pahand:${id.replace(':', '/')}`)
+    event.remove({ id: id })
+  })
 })
 
 LootJS.modifiers(event => {
@@ -103,6 +105,17 @@ LootJS.modifiers(event => {
     .randomChance(0.5)
     .addLoot('minecraft:stick')
 
+  // No seeds from grass in the Stone Age (0.9.0, like SevTech): you forage first; farming comes with Age I.
+  event.addBlockModifier(['minecraft:short_grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern'])
+    .matchPlayerCustom(player => !AStages.playerHasStage(player, 'age_1'))
+    .removeLoot('#c:seeds')
+
+  // Rocks (startup_scripts/age0_rocks.js): gravel gives the odd one, for land explored before 0.8.0, where
+  // no rocks generate.
+  event.addBlockModifier('minecraft:gravel')
+    .randomChance(0.1)
+    .addLoot('kubejs:rock')
+
   // Gravel gives flint more often than vanilla.
   event.addBlockModifier('minecraft:gravel')
     .randomChance(0.2)
@@ -115,7 +128,7 @@ BlockEvents.rightClicked(event => {
   if (String(event.hand) !== 'MAIN_HAND' || item.id !== 'minecraft:flint') return
   if (!block.hasTag('minecraft:base_stone_overworld') && block.id !== 'minecraft:cobblestone') return
   if (!player.isCreative()) item.shrink(1)
-  if (Math.random() < 0.6) {
+  if (Math.random() < 0.75) { // 75% (0.8.0, owner; was 60%)
     player.give('2x kubejs:flint_shard')
     player.setStatusMessage(Text.gray('You strike two sharp shards off the flint.'))
   } else {
@@ -193,13 +206,6 @@ PlayerEvents.inventoryOpened(event => {
   player.setStatusMessage(Text.red("You don't know how to use this yet. Craft your own crafting table."))
 })
 
-// Players already past the Stone Age (from before the four-plank recipe) get it too.
-PlayerEvents.loggedIn(event => {
-  const player = event.player
-  if (AStages.playerHasStage(player, AGE_1) && !AStages.playerHasStage(player, 'first_table')) {
-    AStages.addStageToPlayer(player, 'first_table', false, false, false)
-  }
-})
 
 // Every block-break rule above, in one handler: each handler is a script call for every block any
 // player, machine or explosion breaks, and a big Ballistix bomb breaks thousands a tick. The rules are
@@ -226,12 +232,4 @@ BlockEvents.broken(event => {
     }
   }
   if (table) paPlacedTables(event.server).remove(paTableKey(block))
-})
-
-// The gate: crafting your own crafting table unlocks Age 1.
-ItemEvents.crafted('minecraft:crafting_table', event => {
-  // The first one also unlocks the four-plank recipe.
-  if (!AStages.playerHasStage(event.player, 'first_table')) AStages.addStageToPlayer(event.player, 'first_table', true, false, false)
-  if (AStages.playerHasStage(event.player, AGE_1)) return
-  event.player.tell(Text.gold('A crafting table! Age I opens once every Stone Age quest is done (check the quest book).'))
 })

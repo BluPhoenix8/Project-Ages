@@ -39,7 +39,7 @@
 		}
 		{
 			id: "2C0B6E233D2E48E1"
-			x: -3.9d
+			x: -5.4d
 			y: 1.8d
 			dependencies: [
 				"1AE31C4C068B627B"
@@ -67,7 +67,7 @@
 		}
 		{
 			id: "1C082D1108F96B7F"
-			x: -6.36d
+			x: -7.26d
 			y: 3.6d
 			dependencies: [
 				"2C0B6E233D2E48E1"
@@ -96,7 +96,7 @@
 		}
 		{
 			id: "181041DF57E95D15"
-			x: -6.36d
+			x: -7.26d
 			y: 5.4d
 			dependencies: [
 				"1C082D1108F96B7F"
@@ -125,7 +125,7 @@
 		}
 		{
 			id: "0F078F20039B5140"
-			x: -3.54d
+			x: -4.44d
 			y: 3.6d
 			dependencies: [
 				"2C0B6E233D2E48E1"
@@ -158,7 +158,7 @@
 		}
 		{
 			id: "301C2D29866BEC58"
-			x: -1.8d
+			x: -2.7d
 			y: 1.8d
 			dependencies: [
 				"1AE31C4C068B627B"
@@ -187,7 +187,7 @@
 		}
 		{
 			id: "5FBD45EDD37645E3"
-			x: -4.56d
+			x: -5.46d
 			y: 5.4d
 			dependencies: [
 				"0F078F20039B5140"
@@ -222,7 +222,7 @@
 		}
 		{
 			id: "50616255945C85E5"
-			x: -5.91d
+			x: -6.81d
 			y: 7.2d
 			dependencies: [
 				"181041DF57E95D15"
@@ -259,7 +259,7 @@
 		}
 		{
 			id: "21F8FE89749C92C7"
-			x: -5.91d
+			x: -6.81d
 			y: 9.0d
 			dependencies: [
 				"50616255945C85E5"
@@ -293,7 +293,7 @@
 		}
 		{
 			id: "1F6D621D7B830D28"
-			x: -5.91d
+			x: -6.81d
 			y: 10.8d
 			dependencies: [
 				"21F8FE89749C92C7"
@@ -321,7 +321,7 @@
 		}
 		{
 			id: "321BCD373DC29C90"
-			x: -5.91d
+			x: -6.81d
 			y: 12.6d
 			dependencies: [
 				"1F6D621D7B830D28"
@@ -367,7 +367,7 @@
 		}
 		{
 			id: "47BB6367D6944EFA"
-			x: -6.81d
+			x: -7.71d
 			y: 14.4d
 			dependencies: [
 				"321BCD373DC29C90"
@@ -396,7 +396,7 @@
 		}
 		{
 			id: "3F9E1D462AE056D8"
-			x: -5.01d
+			x: -5.91d
 			y: 14.4d
 			dependencies: [
 				"321BCD373DC29C90"
@@ -424,7 +424,7 @@
 		}
 		{
 			id: "1C9655E3129A9732"
-			x: -5.01d
+			x: -5.91d
 			y: 16.74d
 			dependencies: [
 				"3F9E1D462AE056D8"
@@ -474,7 +474,7 @@
 		}
 		{
 			id: "73FEC5856BC6CFEC"
-			x: -0.73d
+			x: -1.63d
 			y: 3.6d
 			dependencies: [
 				"2C0B6E233D2E48E1"
@@ -503,7 +503,7 @@
 		}
 		{
 			id: "186152315510D523"
-			x: -0.73d
+			x: -1.63d
 			y: 5.4d
 			dependencies: [
 				"73FEC5856BC6CFEC"
@@ -532,7 +532,7 @@
 		}
 		{
 			id: "1E3CF1A91B0BE20C"
-			x: -0.96d
+			x: -1.86d
 			y: 7.2d
 			dependencies: [
 				"186152315510D523"
@@ -561,7 +561,7 @@
 		}
 		{
 			id: "244C43B2542388FB"
-			x: -4.11d
+			x: -5.01d
 			y: 7.2d
 			dependencies: [
 				"5FBD45EDD37645E3"
@@ -590,7 +590,7 @@
 		}
 		{
 			id: "3ECBA1E5B11EACF1"
-			x: 0.0d
+			x: -0.9d
 			y: 1.8d
 			dependencies: [
 				"1AE31C4C068B627B"
@@ -619,7 +619,7 @@
 		}
 		{
 			id: "487C1FAF57939D1C"
-			x: -2.53d
+			x: -3.43d
 			y: 5.4d
 			dependencies: [
 				"0F078F20039B5140"
@@ -649,7 +649,7 @@
 		}
 		{
 			id: "73EB4C31B41BF3D6"
-			x: 1.8d
+			x: 0.9d
 			y: 1.8d
 			dependencies: [
 				"1AE31C4C068B627B"
@@ -678,7 +678,7 @@
 		}
 		{
 			id: "530DB145753B56A1"
-			x: 1.74d
+			x: 0.84d
 			y: 3.6d
 			dependencies: [
 				"73EB4C31B41BF3D6"
@@ -707,7 +707,7 @@
 		}
 		{
 			id: "03761493974FD316"
-			x: 3.9d
+			x: 2.7d
 			y: 1.8d
 			dependencies: [
 				"1AE31C4C068B627B"
@@ -737,7 +737,7 @@
 		}
 		{
 			id: "3A2BCEE23F1BD001"
-			x: 3.54d
+			x: 2.64d
 			y: 3.6d
 			dependencies: [
 				"03761493974FD316"
@@ -760,6 +760,64 @@
 					id: "09194C10EAF2BF5D"
 					type: "item"
 					item: { count: 1, id: "webdisplays:linker" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0AB5F8492E7D659B"
+			x: 5.4d
+			y: 1.8d
+			dependencies: [
+				"1AE31C4C068B627B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "18DD2AB56EB72549"
+					type: "item"
+					item: { count: 1, id: "exposure:color_film" }
+				}
+			]
+			rewards: [
+				{
+					id: "3E0404AA91B244A6"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1DC983E35A8F2522"
+					type: "item"
+					item: { count: 1, id: "exposure:high_sensitivity_color_film" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "3E18915A38B0245D"
+			x: 4.44d
+			y: 3.6d
+			dependencies: [
+				"0AB5F8492E7D659B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "35B302DCB7A9A3FC"
+					type: "item"
+					item: { count: 1, id: "exposure:developed_color_film" }
+				}
+			]
+			rewards: [
+				{
+					id: "1C7803A4F6668235"
+					type: "xp"
+					xp: 225
+				}
+				{
+					id: "0CAAB2B7B7D716A5"
+					type: "item"
+					item: { count: 2, id: "exposure:color_film" }
 				}
 			]
 			hide_until_deps_visible: true

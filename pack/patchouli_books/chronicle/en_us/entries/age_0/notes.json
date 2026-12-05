@@ -6,26 +6,26 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)Getting started$()$(br)Everything is made in your $(thing)2x2 grid$(). You can't punch trees: logs need a hatchet. Break $(item)leaves$() and $(item)saplings$() by hand for sticks."
+      "text": "$(l)Getting started$()$(br)There is no crafting table yet. Small things are made in your $(thing)2x2 grid$(), everything else on a $(item)crafting stump$(). You can't punch trees: logs need a hatchet. Break $(item)leaves$() and $(item)saplings$() for sticks."
     },
     {
       "type": "patchouli:spotlight",
       "item": "kubejs:flint_shard",
-      "text": "Dig $(item)gravel$() for flint. Hold $(item)flint$() and right-click stone to knap it into $(item)shards$(); it often shatters."
-    },
-    {
-      "type": "patchouli:spotlight",
-      "item": "kubejs:flint_knife",
-      "text": "Two shards stacked make a $(item)blade$(); a blade on a stick, a $(item)knife$(). Grass drops $(item)plant fiber$() only when the knife cuts it."
+      "text": "Dig $(item)gravel$() for flint. Hold $(item)flint$() and right-click stone to knap it into $(item)shards$(); sometimes it shatters. Two shards make a $(item)blade$(), a blade on a stick a $(item)knife$(). Cut grass with the knife for $(item)plant fiber$()."
     },
     {
       "type": "patchouli:spotlight",
       "item": "kubejs:chopping_block",
-      "text": "Shard, stick and string: a $(item)hatchet$(). Two logs and the hatchet: a $(item)chopping block$(). Chop your logs on it: four planks each."
+      "text": "Shard, stick and string: a $(item)hatchet$(). Two logs and the hatchet: a $(item)chopping block$(). Hold left-click on it with the hatchet: four planks per log."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectages_core:crafting_stump",
+      "text": "A chopping block on top of a log makes the $(item)crafting stump$(). Lay one item in each pocket, as in a crafting grid, and strike it five times with a $(item)rock$() (they lie on the ground). Right-click an item to take it back. It lasts 50 crafts."
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Staying alive$()$(br)Eat. A $(item)fire pit$() cooks what you hunt and gather.$(br2)$(l)The goal$()$(br)Two planks, a $(item)lashed frame$() and a blade make the $(item)crafting table$()."
+      "text": "$(l)Fire$()$(br)Two sticks make a $(item)fire stick$(). Hold one in each hand and rub them on a placed campfire. Feed it sticks, planks or logs to keep it burning; rain puts it out.$(br2)$(l)The goal$()$(br)Set an $(item)unfired clay kiln$() on a lit campfire: after 30 seconds it's fired and turns dark. Then fire four $(item)bricks$() in it (it turns gravel into flint, too). Four bricks and four rocks on the stump make the $(item)Bloomery$(): building it opens Age I, and the crafting table with it."
     }
   ]
 }

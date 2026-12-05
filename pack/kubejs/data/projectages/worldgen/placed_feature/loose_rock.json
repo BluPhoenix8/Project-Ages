@@ -1,0 +1,27 @@
+{
+  "feature": "projectages:loose_rock",
+  "placement": [
+    { "type": "minecraft:count", "count": { "type": "minecraft:uniform", "min_inclusive": 0, "max_inclusive": 3 } },
+    { "type": "minecraft:in_square" },
+    { "type": "minecraft:heightmap", "heightmap": "MOTION_BLOCKING_NO_LEAVES" },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          { "type": "minecraft:matching_blocks", "blocks": "minecraft:air" },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [0, -1, 0],
+            "blocks": [
+              "minecraft:grass_block", "minecraft:dirt", "minecraft:coarse_dirt", "minecraft:podzol", "minecraft:rooted_dirt",
+              "minecraft:stone", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:tuff",
+              "minecraft:gravel", "minecraft:sand", "minecraft:red_sand", "minecraft:moss_block", "minecraft:snow_block"
+            ]
+          }
+        ]
+      }
+    },
+    { "type": "minecraft:biome" }
+  ]
+}

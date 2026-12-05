@@ -12,8 +12,21 @@ ServerEvents.recipes(event => {
     event.shaped(out, pattern, key).id('kubejs:clash/' + newId)
   }
 
-  // Tough As Nails is gone since 0.6.0 (owner, 2026-11-07), and with it the thermometer (= Supplementaries'
-  // altimeter) and the leather canteen (= Eidolon's belt, which has its own four leather again).
+  // Tough As Nails is back for the difficulty tiers (0.9.0); its old clashes came back with it.
+  // Thermometer = Supplementaries' altimeter (four copper around redstone). Now a glass bottle at the bottom.
+  swap(['toughasnails:thermometer'], 'toughasnails:thermometer', [' C ', 'CRC', ' B '],
+    { C: 'minecraft:copper_ingot', R: 'minecraft:redstone', B: 'minecraft:glass_bottle' }, 'thermometer')
+
+  // Eidolon's belt = Tough As Nails' leather canteen (four leather). The belt gets a gold buckle.
+  swap(['eidolon_repraised:basic_belt'], 'eidolon_repraised:basic_belt', [' L ', 'LGL', ' L '],
+    { L: 'minecraft:leather', G: 'minecraft:gold_ingot' }, 'basic_belt')
+
+  // Tough As Nails' metal canteens = Industrial Foregoing's gears (four of a metal in a diamond). The canteens hold
+  // a glass bottle in the middle; the gears keep their shape.
+  ;[['copper', 'minecraft:copper_ingot'], ['iron', 'minecraft:iron_ingot'], ['gold', 'minecraft:gold_ingot'], ['diamond', 'minecraft:diamond']].forEach(p => {
+    swap([`toughasnails:empty_${p[0]}_canteen`], `toughasnails:empty_${p[0]}_canteen`, [' # ', '#B#', ' # '],
+      { '#': p[1], B: 'minecraft:glass_bottle' }, `${p[0]}_canteen`)
+  })
 
   // Handcrafted's cupboards = Functional Storage's drawers (eight planks around a chest), every wood.
   // Drawers are in the Age 2 quests; cupboards now go around a barrel.

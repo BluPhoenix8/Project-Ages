@@ -1,0 +1,13 @@
+name = "Power Screenshot"
+filename = "PowerScreenshot-Minecraft1.21.1-NeoForge-1.0.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "2d49297f7ac4290160b290b6da49d41f9bb554a1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8330350
+project-id = 1460055

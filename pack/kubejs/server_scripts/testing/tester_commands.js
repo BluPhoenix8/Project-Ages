@@ -6,7 +6,7 @@
 //   /pa kit <age> [players]     give everything needed to finish that age's quests (also
 //                               raises the player to that age and marks earlier ages done)
 //   /pa sidekit <chapter>       the same for a Side Paths chapter (survival, kitchen, magic,
-//                               workshop, automation, glory), warfare or space
+//                               workshop, automation, glory, alive = Staying Alive), warfare or space
 //   /pa go <place>              teleport to a dimension (twilight, aether, nether, end, moon, mars...),
 //                               for quests that ask you to get there; kits link to it in chat
 //   /pa find <structure>        go to the dimension a quest's structure is in and locate the nearest one
@@ -177,14 +177,22 @@ function setAge(player, age) {
       player.stages.remove(`bronze_${tool}`)
       player.persistentData.remove(`project_ages_bronze_${tool}`)
     })
+    paForgetDone(player.server, PA_BRONZE_DONE, String(player.uuid)) // the team record (teams.js)
   }
+  // Going back to the Stone Age starts its fire quests over (age0_fire.js marks the first campfire and the first
+  // Fiber Torch a player lights; owner, 0.9.0 test 2: Fire Pit ticked after /pa age 0 with no fire lit).
+  if (age < 1) ['first_fire', 'first_torch'].forEach(stage => player.stages.remove(stage))
   // The space base (age7.js) is the end of the pack: setting any age starts it over.
   SPACE_STAGES.forEach(stage => player.stages.remove(stage))
   player.persistentData.remove('pa_heart_forged')
   player.persistentData.remove('pa_heart_serial') // the Heart of the Ages (heart.js) starts over too
   player.server.runCommandSilent(`team leave ${player.username}`)
   paChronicleReset(player, age) // chronicle.js: later chapters of the lore book close again
-  Object.keys(PLANETS).forEach(dim => player.persistentData.remove(`project_ages_space_base/${dim}`))
+  Object.keys(PLANETS).forEach(dim => {
+    player.persistentData.remove(`project_ages_space_base/${dim}`)
+    paForgetDone(player.server, `project_ages_space_base/${dim}`, String(player.uuid)) // the team record (teams.js)
+  })
+  player.persistentData.putInt('pa_age_seen', age) // age_up.js: no 'while you were away' for a tester's jump
   // The quest book shows chapters by quest completion, not by age: complete every
   // earlier age's chapter and reset the rest so the book matches.
   const chapters = global.AGE_CHAPTERS || {}
@@ -206,6 +214,24 @@ function raiseToAge(player, age) {
   Object.keys(chapters).forEach(key => {
     if (parseInt(key.split('_')[1]) < age) setChapterProgress(player, chapters[key], true)
   })
+}
+
+// Ticks the chapter's tasks that count only crafted items (gen_quests.py lists them in testing/crafted_tasks.js), in
+// quest order, so the kit finishes the chapter. Returns how many were ticked.
+function completeCraftedTasks(player, chapterKey) {
+  const list = (typeof PA_CRAFTED_TASKS !== 'undefined' ? PA_CRAFTED_TASKS : {})[chapterKey] || []
+  if (!list.length) return 0
+  $ServerQuestFile.INSTANCE.getTeamData(player).ifPresent(data => list.forEach(t => {
+    const task = findQuestObject(t[0])
+    if (task != null) task.forceProgress(data, new $ProgressChange(task, $JavaUUID.fromString(String(player.uuid))).setReset(false))
+  }))
+  // And tell FTB Quests each item was just crafted, the way crafting it does (forcing the progress alone didn't
+  // always stick, owner, 0.9.0 test 4). Several passes: each finished quest opens the next one in the chain.
+  for (let pass = 0; pass < 12; pass++) {
+    list.forEach(t => $PaQuestInventoryListener.detect(player, Item.of(t[1], t[2]), 0))
+    $PaQuestInventoryListener.detect(player, $PaEmptyStack, 0)
+  }
+  return list.length
 }
 
 // Quests unlock one after another and FTB checks items in a single pass, so check a few
@@ -429,7 +455,14 @@ ServerEvents.commandRegistry(event => {
     // Without the age, its items are locked and get dropped; without the earlier chapters
     // done, its quest chapter stays locked.
     if (global.COMPLETE_KITS[`age_${age}`]) players.forEach(p => raiseToAge(p, age))
-    return giveKits(ctx, age, players, global.COMPLETE_KITS, 'completion kit')
+    const given = giveKits(ctx, age, players, global.COMPLETE_KITS, 'completion kit')
+    // The kit's items aren't crafted, so tasks that count only crafted items are ticked here (owner, 0.9.0 test 3:
+    // "the kit needs to give everything").
+    players.forEach(p => {
+      const ticked = completeCraftedTasks(p, `age_${age}`)
+      if (ticked) recheckQuests(p)
+    })
+    return given
   }
   const doStart = (ctx, age, players) => {
     doAge(ctx, age, players)
@@ -439,7 +472,7 @@ ServerEvents.commandRegistry(event => {
   // Side chapters: which age each needs (its quests wait for that age's mods).
   const SIDE_KITS = { survival: ['side_survival', 1], kitchen: ['side_kitchen', 1], magic: ['side_magic', 5],
     workshop: ['side_workshop', 4], automation: ['side_automation', 5], glory: ['side_glory', 7], warfare: ['age_6_warfare', 6],
-    space: ['age_7_space', 7] }
+    space: ['age_7_space', 7], alive: ['side_staying_alive', 2] }   // alive: only your difficulty's rows tick off
   const doSideKit = (ctx, name) => {
     const side = SIDE_KITS[name]
     if (!side) { reply(ctx, Text.red(`Unknown chapter. Try: ${Object.keys(SIDE_KITS).join(', ')}`)); return 0 }
@@ -448,6 +481,7 @@ ServerEvents.commandRegistry(event => {
     const result = giveKitList(p, mergeKits([global.QUEST_KITS[side[0]]]))
     if (result[0].length) reply(ctx, Text.red(`Unknown items skipped: ${result[0].join(', ')}`))
     paSayVisits(p, result[1])
+    completeCraftedTasks(p, side[0])
     recheckQuests(p)
     reply(ctx, Text.green(`Gave the ${name} kit (and raised you to Age ${side[1]}).`))
     return 1
@@ -499,6 +533,40 @@ ServerEvents.commandRegistry(event => {
         return 1
       }))))
     .then(Commands.literal('age').then(forAge(doAge)))
+    // Tough As Nails' temperature at once, for testing Hard and Hardcore (owner, difficulty test 3: "find a way to force
+    // my temperature to go up and down"). It drifts back toward the surroundings' after a while.
+    .then(Commands.literal('temp').then(Commands.argument('level', Arguments.STRING.create(event))
+      .suggests((ctx, builder) => { ['icy', 'cold', 'neutral', 'warm', 'hot'].forEach(k => builder.suggest(k)); return builder.buildFuture() })
+      .executes(ctx => guarded(ctx, () => {
+        var name = String(Arguments.STRING.getResult(ctx, 'level')).toUpperCase()
+        if (['ICY', 'COLD', 'NEUTRAL', 'WARM', 'HOT'].indexOf(name) < 0) { reply(ctx, Text.red('icy, cold, neutral, warm or hot')); return 0 }
+        var player = ctx.source.player
+        if (!player) return 0
+        var $TH = Java.loadClass('toughasnails.api.temperature.TemperatureHelper')
+        var $TL = Java.loadClass('toughasnails.api.temperature.TemperatureLevel')
+        var data = $TH.getTemperatureData(player)
+        var level = $TL.valueOf(name)
+        data.setLevel(level)
+        data.setTargetLevel(level)
+        data.setChangeDelayTicks(600)
+        reply(ctx, Text.gold(`Temperature: ${name.toLowerCase()}. `).append(Text.gray('Only Hard and Brutal feel it.')))
+        return 1
+      }))))
+    // Difficulty tiers (stages/tiers.js) at once, without the hour's wait or the danger check: for testing.
+    .then(Commands.literal('tier').then(Commands.argument('tier', Arguments.STRING.create(event))
+      .suggests((ctx, builder) => { ['easy', 'normal', 'hard', 'brutal'].forEach(k => builder.suggest(k)); return builder.buildFuture() })
+      .executes(ctx => guarded(ctx, () => {
+        var key = String(Arguments.STRING.getResult(ctx, 'tier'))
+        if (key == 'brutal') key = 'hardcore'
+        if (!(key in PA_TIERS)) { reply(ctx, Text.red('easy, normal, hard or brutal')); return 0 }
+        var player = ctx.source.player
+        if (!player) return 0
+        paSetTier(player, key)
+        player.persistentData.putBoolean('pa_tier_picked', true)
+        player.persistentData.remove('pa_tier_since')
+        player.tell(paTierLine(key))
+        return 1
+      }))))
     .then(Commands.literal('kit').then(forAge(doKit)))
     .then(Commands.literal('start').then(forAge(doStart)))
     .then(Commands.literal('status')

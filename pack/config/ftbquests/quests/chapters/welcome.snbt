@@ -31,6 +31,210 @@
 				}
 			]
 		}
+		{
+			id: "06EA7CFBE3828E05"
+			x: -2.7d
+			y: 2.2d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2FF2BEAF83CBB02C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4B977E40F0B0F0D7"
+					type: "command"
+					command: "/tier easy"
+					elevate_perms: false
+					silent: true
+					auto: "invisible"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			icon: {
+				id: "minecraft:bread"
+			}
+			disable_toast: true
+		}
+		{
+			id: "5EB34E6A592564C4"
+			x: -0.9d
+			y: 2.2d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "27440EE4250F2D95"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7C6EBD6F36911DAC"
+					type: "command"
+					command: "/tier normal"
+					elevate_perms: false
+					silent: true
+					auto: "invisible"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			icon: {
+				id: "toughasnails:leather_water_canteen"
+			}
+			disable_toast: true
+		}
+		{
+			id: "637E4F714C79BB04"
+			x: 0.9d
+			y: 2.2d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "74DAEC95E3FC91E2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "14BAAECE23ED39A2"
+					type: "command"
+					command: "/tier hard"
+					elevate_perms: false
+					silent: true
+					auto: "invisible"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			icon: {
+				id: "toughasnails:thermometer"
+			}
+			disable_toast: true
+		}
+		{
+			id: "5970ACFAE86D7CBC"
+			x: 2.7d
+			y: 2.2d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6BDC68656D0036F4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7300CA4A53F22AE7"
+					type: "command"
+					command: "/tier hardcore"
+					elevate_perms: false
+					silent: true
+					auto: "invisible"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			icon: {
+				id: "firstaid:bandage"
+			}
+			disable_toast: true
+		}
 	]
 	quest_links: [ ]
+	images: [
+		{
+			id: "1566A658E5F4611D"
+			x: 0.0d
+			y: 1.14d
+			width: 3.6d
+			height: 0.6d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "5A22E25E79218139"
+			x: -2.7d
+			y: 2.95d
+			width: 1.7d
+			height: 0.3d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "41F28F8039C12291"
+			x: -0.9d
+			y: 2.95d
+			width: 1.7d
+			height: 0.3d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "2CB0F5F7EA8AF31C"
+			x: 0.9d
+			y: 2.95d
+			width: 1.7d
+			height: 0.3d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "337CB0793171CEC4"
+			x: 2.7d
+			y: 2.95d
+			width: 1.7d
+			height: 0.3d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+	]
 }

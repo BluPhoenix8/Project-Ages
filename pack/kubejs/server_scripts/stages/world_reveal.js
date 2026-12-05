@@ -1,7 +1,7 @@
-// 0.8.0 (SevTech feel, ahead of the 0.9.0 Stone Age): the world reveals itself one age at a time.
+// 0.8.0 (SevTech feel; crafting tables joined in the 0.9.0 Stone Age): the world reveals itself one age at a time.
 //
 // Disguises: until a player's age opens it, a block looks like and mines as a plain stand-in, and takes
-// their clicks as the stand-in too, so a disguised furnace can't be opened. AStages' ore
+// their clicks as the stand-in too, so a disguised crafting table or furnace can't be opened. AStages' ore
 // disguise works on any block (proved in the 0.8.0 step 1 self-test). Disguises go by block type, not by
 // who placed it: a veteran's bookshelf looks like planks to a newcomer (owner accepted that for plain blocks).
 // Machines and blocks with an inventory are not disguised (owner: a newcomer breaking a friend's machine
@@ -18,10 +18,21 @@ const $PaRevealRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
 var PA_TERRACOTTA = ['minecraft:terracotta'].concat(['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink',
   'gray', 'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black'].map(c => `minecraft:${c}_terracotta`))
 
-// [blocks, what they look like until then, the age that opens them]. Crafting tables aren't disguised: the first
-// one is made in the Stone Age (the 0.9.0 Stone Age moves tables to Age I with the crafting stump).
+// Crafting tables (0.9.0: the Stone Age has the crafting stump instead): the vanilla one and Visual Workbench's
+// copies of it (it swaps placed tables for its own).
+var PA_TABLES = []
+$PaRevealBlocks.keySet().forEach(id => {
+  var s = String(id)
+  if ((s.startsWith('minecraft:') || s.startsWith('visualworkbench:')) && s.endsWith('crafting_table')) PA_TABLES.push(s)
+})
+
+// [blocks, what they look like until then, the age that opens them]
 var PA_DISGUISES = [
-  [['minecraft:furnace', 'minecraft:smoker', 'minecraft:blast_furnace'], 'minecraft:cobblestone', 'age_1'],
+  [PA_TABLES, 'minecraft:oak_planks', 'age_1'],
+  // Not the Bloomery (blast furnace): a disguise also changes the item's icon, and the Bloomery is the Stone Age's
+  // goal, so the quest book and JEI show it as itself (owner, 0.9.0 test 3). A village one won't open before Age I
+  // and breaks into cobblestone for a Stone Age player (below), so building your own stays the way in.
+  [['minecraft:furnace', 'minecraft:smoker'], 'minecraft:cobblestone', 'age_1'],
   [PA_TERRACOTTA, 'minecraft:red_sandstone', 'age_1'],
   [['minecraft:bookshelf'], 'minecraft:oak_planks', 'age_2'],
   [['minecraft:coal_block', 'minecraft:iron_block', 'minecraft:gold_block', 'minecraft:redstone_block',
@@ -115,7 +126,7 @@ PA_DISGUISES.forEach(d => {
     paDisguised++
   })
 })
-console.info(`World reveal: ${paDisguised} disguised blocks`)
+console.info(`World reveal: ${paDisguised} disguised blocks (tables: ${PA_TABLES.join(', ')})`)
 
 // Mobs that wait for an age. AStages checks the player nearest to where the mob would appear: next to a
 // Stone Age player no skeleton spawns, next to their Age III friend it can. Spawn eggs and commands still work.
@@ -224,11 +235,20 @@ BlockEvents.rightClicked(event => {
 
 // Chest loot by the opener's age lives in stages/loot_ages.js (0.7.4 brought it to 0.7.x too, with Apotheosis'
 // bonus-stat gear left out below Age VI).
+// Skeletons don't spawn before Age I, so animals drop the odd bone (bone meal; the 0.9.0 bone tools): every wild
+// animal, modded ones too, in Project Ages: Core (AnimalBones, 0.9.0 test 3; this was a vanilla-only list).
+
+// A Bloomery broken by a Stone Age player (a village armorer's) gives cobblestone, not a Bloomery: having one opens
+// Age I, and the Stone Age's way there is building your own on the stump.
 LootJS.modifiers(event => {
-  // Skeletons don't spawn before Age I, so animals drop the odd bone (bone meal; the 0.9.0 bone tools).
-  event.addEntityModifier(['minecraft:cow', 'minecraft:pig', 'minecraft:sheep', 'minecraft:goat', 'minecraft:horse',
-    'minecraft:donkey', 'minecraft:llama', 'minecraft:camel', 'minecraft:rabbit', 'minecraft:fox', 'minecraft:wolf',
-    'minecraft:polar_bear', 'minecraft:panda', 'minecraft:mooshroom'])
-    .randomChance(0.25)
-    .addLoot('minecraft:bone')
+  event.addBlockModifier('minecraft:blast_furnace')
+    .matchPlayerCustom(player => !AStages.playerHasStage(player, 'age_1'))
+    .removeLoot('minecraft:blast_furnace')
+    .addLoot('minecraft:cobblestone')
+})
+
+// The disguise block's item (startup_scripts/world_reveal_blocks.js: it only gives locked metal blocks an icon) stays
+// out of JEI.
+RecipeViewerEvents.removeEntriesCompletely('item', event => {
+  event.remove('kubejs:hidden_stone')
 })

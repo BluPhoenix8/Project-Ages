@@ -12,7 +12,7 @@
 			x: 0.0d
 			y: 0.0d
 			dependencies: [
-				"315F10AF6A0BCA17"
+				"18AE88860BAD28E4"
 			]
 			shape: "gear"
 			tasks: [
@@ -38,11 +38,40 @@
 			hide_until_deps_complete: true
 		}
 		{
-			id: "1884FA4EBD1765BF"
-			x: -2.79d
+			id: "6EA32BC5D85CF210"
+			x: 0.0d
 			y: 1.8d
 			dependencies: [
 				"17865E960A543903"
+			]
+			tasks: [
+				{
+					id: "005AA3D8EBF60632"
+					type: "item"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					only_from_crafting: true
+				}
+			]
+			rewards: [
+				{
+					id: "3B736991261DC841"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0162C812274617CE"
+					type: "item"
+					item: { count: 8, id: "minecraft:charcoal" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1884FA4EBD1765BF"
+			x: -4.77d
+			y: 3.6d
+			dependencies: [
+				"6EA32BC5D85CF210"
 			]
 			tasks: [
 				{
@@ -68,8 +97,8 @@
 		}
 		{
 			id: "3B8991FAC0908683"
-			x: -3.31d
-			y: 3.6d
+			x: -4.47d
+			y: 5.4d
 			dependencies: [
 				"1884FA4EBD1765BF"
 			]
@@ -97,10 +126,10 @@
 		}
 		{
 			id: "683C2E3FBC62C2DC"
-			x: -0.99d
-			y: 1.8d
+			x: -1.88d
+			y: 3.6d
 			dependencies: [
-				"17865E960A543903"
+				"6EA32BC5D85CF210"
 			]
 			tasks: [
 				{
@@ -125,41 +154,11 @@
 			hide_until_deps_visible: true
 		}
 		{
-			id: "78AC367F331A41FD"
-			x: -1.41d
+			id: "73D7F43C7F6D53E4"
+			x: -0.08d
 			y: 3.6d
 			dependencies: [
-				"1884FA4EBD1765BF"
-				"683C2E3FBC62C2DC"
-			]
-			shape: "gear"
-			tasks: [
-				{
-					id: "1D5069A3D2B56A89"
-					type: "item"
-					item: { count: 1, id: "minecraft:blast_furnace" }
-				}
-			]
-			rewards: [
-				{
-					id: "114BCFD415AD9A33"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "028BEFB714161F9B"
-					type: "item"
-					item: { count: 8, id: "minecraft:charcoal" }
-				}
-			]
-			hide_until_deps_visible: true
-		}
-		{
-			id: "73D7F43C7F6D53E4"
-			x: -3.61d
-			y: 5.4d
-			dependencies: [
-				"78AC367F331A41FD"
+				"6EA32BC5D85CF210"
 			]
 			tasks: [
 				{
@@ -185,10 +184,10 @@
 		}
 		{
 			id: "2644B3458F4AA0C2"
-			x: -1.21d
+			x: -2.37d
 			y: 5.4d
 			dependencies: [
-				"78AC367F331A41FD"
+				"683C2E3FBC62C2DC"
 			]
 			tasks: [
 				{
@@ -214,10 +213,10 @@
 		}
 		{
 			id: "08B0FF848F1C5609"
-			x: 0.59d
+			x: -0.57d
 			y: 5.4d
 			dependencies: [
-				"78AC367F331A41FD"
+				"683C2E3FBC62C2DC"
 			]
 			tasks: [
 				{
@@ -244,7 +243,7 @@
 		}
 		{
 			id: "77A3752ACA62E98B"
-			x: -0.31d
+			x: -0.95d
 			y: 7.2d
 			dependencies: [
 				"2644B3458F4AA0C2"
@@ -274,7 +273,7 @@
 		}
 		{
 			id: "1BC9850C248A8FAE"
-			x: -0.31d
+			x: -0.95d
 			y: 9.0d
 			dependencies: [
 				"77A3752ACA62E98B"
@@ -316,10 +315,10 @@
 		}
 		{
 			id: "4A43BE0E959BCE37"
-			x: 0.99d
-			y: 1.8d
+			x: 1.72d
+			y: 3.6d
 			dependencies: [
-				"17865E960A543903"
+				"6EA32BC5D85CF210"
 			]
 			tasks: [
 				{
@@ -350,7 +349,7 @@
 		}
 		{
 			id: "7FDA7FE6E81E2238"
-			x: -5.11d
+			x: -5.75d
 			y: 11.1d
 			dependencies: [
 				"1BC9850C248A8FAE"
@@ -379,7 +378,7 @@
 		}
 		{
 			id: "131D21A9F7A7CB87"
-			x: -2.71d
+			x: -3.35d
 			y: 11.1d
 			dependencies: [
 				"1BC9850C248A8FAE"
@@ -408,7 +407,7 @@
 		}
 		{
 			id: "290AF6947FBE6B5B"
-			x: -0.91d
+			x: -1.55d
 			y: 11.1d
 			dependencies: [
 				"1BC9850C248A8FAE"
@@ -437,7 +436,7 @@
 		}
 		{
 			id: "4B201F8F4349127D"
-			x: 0.89d
+			x: 0.25d
 			y: 11.1d
 			dependencies: [
 				"1BC9850C248A8FAE"
@@ -466,7 +465,7 @@
 		}
 		{
 			id: "6BFBC3D0FB2D1743"
-			x: 2.69d
+			x: 2.05d
 			y: 11.1d
 			dependencies: [
 				"1BC9850C248A8FAE"
@@ -495,7 +494,7 @@
 		}
 		{
 			id: "05A1EA7683D99DBB"
-			x: -1.51d
+			x: -2.15d
 			y: 13.44d
 			dependencies: [
 				"7FDA7FE6E81E2238"
@@ -547,10 +546,10 @@
 		}
 		{
 			id: "6404C0293191BDF8"
-			x: 2.79d
-			y: 1.8d
+			x: 3.82d
+			y: 3.6d
 			dependencies: [
-				"17865E960A543903"
+				"6EA32BC5D85CF210"
 			]
 			optional: true
 			tasks: [
@@ -581,7 +580,7 @@
 		}
 		{
 			id: "15F7BB5D6F975762"
-			x: 6.29d
+			x: 5.65d
 			y: 11.1d
 			dependencies: [
 				"1BC9850C248A8FAE"
@@ -609,6 +608,35 @@
 					id: "49DF437967526BD8"
 					type: "item"
 					item: { count: 1, id: "minecolonies:blockhutbuilder" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6FC1786683ADC20A"
+			x: -3.04d
+			y: 7.2d
+			dependencies: [
+				"2644B3458F4AA0C2"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "6F7387C6CA7F27D2"
+					type: "item"
+					item: { count: 1, id: "minecraft:spyglass" }
+				}
+			]
+			rewards: [
+				{
+					id: "4EE4794A13465850"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "42DAC49C093D33D2"
+					type: "item"
+					item: { count: 1, id: "supplementaries:altimeter" }
 				}
 			]
 			hide_until_deps_visible: true

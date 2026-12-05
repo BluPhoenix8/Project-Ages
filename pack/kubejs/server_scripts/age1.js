@@ -18,6 +18,11 @@ const $PaBloomeryList = Java.loadClass('java.util.ArrayList')
 const $PaBloomeryId = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
 ServerEvents.recipes(event => {
+  // Meadow's woodcutter (a stonecutter for wood) is an Age I station: a bronze ingot instead of its iron axe
+  // (0.9.0 review: it waited for Age II).
+  event.replaceInput({ id: 'meadow:woodcutter' }, 'minecraft:iron_axe', 'mekanism:ingot_bronze')
+  // So is the stonecutter (owner, 0.9.0 test 5): a bronze ingot instead of its iron one (iron opens at Age II).
+  event.replaceInput({ id: 'minecraft:stonecutter' }, 'minecraft:iron_ingot', 'mekanism:ingot_bronze')
   // The Bloomery: one expensive block, built once.
   event.remove({ id: 'minecraft:blast_furnace' })
   event.shaped('minecraft:blast_furnace', [
@@ -113,12 +118,39 @@ ItemEvents.crafted(event => {
 
   const data = player.persistentData
   data.putBoolean(`project_ages_bronze_${tool}`, true)
-  const made = Object.keys(BRONZE_TOOLS).map(k => BRONZE_TOOLS[k]).filter(t => data.getBoolean(`project_ages_bronze_${t}`))
-  if (made.length < Object.keys(BRONZE_TOOLS).length) {
-    player.tell(Text.gold(`Bronze ${tool} forged (${made.length}/5).`))
+  // The whole team's tools count (teams.js): friends can split the five between them.
+  const made = paBronzeTeamMade(player)
+  const all = Object.keys(BRONZE_TOOLS).length
+  if (made.length < all) {
+    player.tell(Text.gold(paInParty(player) ? `Bronze ${tool} forged (${made.length}/${all} for your team).` : `Bronze ${tool} forged (${made.length}/${all}).`))
     return
   }
-  // All five: the gate quest checks this stage (it opens Age 2 once the age's quests are done).
-  player.stages.add('bronze_tools')
-  player.tell(Text.gold('All five bronze tools forged!'))
+  paGiveBronzeTools(player)
 })
+
+// Teams (Waxiss, 2026-12-03): each player's bronze tools are also kept on the server, so a teammate's count while
+// they're offline, and a player's tools come with them into a team. Tools from before 0.9.0 were only on the player.
+const PA_BRONZE_DONE = 'pa_bronze_tools'
+
+function paBronzeTeamMade(player) {
+  const uuid = String(player.uuid)
+  const data = player.persistentData
+  Object.keys(BRONZE_TOOLS).forEach(k => {
+    const t = BRONZE_TOOLS[k]
+    if (data.getBoolean(`project_ages_bronze_${t}`)) paMarkDone(player.server, PA_BRONZE_DONE, uuid, t)
+  })
+  return paTeamDone(player.server, PA_BRONZE_DONE, paTeamUuids(player))
+}
+
+// All five: the gate quest checks this stage (it opens Age 2 once the age's quests are done).
+function paGiveBronzeTools(player) {
+  if (player.stages.has('bronze_tools')) return
+  player.stages.add('bronze_tools')
+  player.tell(Text.gold(paInParty(player) ? 'Your team has forged all five bronze tools!' : 'All five bronze tools forged!'))
+}
+
+// A friend who joins a team whose tools already add up to five (teams.js runs this at login and every 5 seconds).
+function paBronzeTeamCheck(player) {
+  if (!AStages.playerHasStage(player, 'age_1') || AStages.playerHasStage(player, AGE_2) || player.stages.has('bronze_tools')) return
+  if (paBronzeTeamMade(player).length >= Object.keys(BRONZE_TOOLS).length) paGiveBronzeTools(player)
+}

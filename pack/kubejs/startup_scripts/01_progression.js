@@ -12,6 +12,8 @@
 // "(placeholder)" = the plan does not assign an age; chosen to fit, easy to move.
 global.MOD_GATES = {
   age_1: [
+    'connectedglass', // Connected Glass: glass needs a furnace (0.9.0 review: nothing of it is makeable before Age I)
+    'immersive_melodies', // instruments: nothing is makeable before Age I (0.9.0 review)
     'farmersdelight',
     'cookingforblockheads', // kitchen blocks, beside Farmer's Delight
     'kaleidoscope_cookery', // stoves, cookware and extra recipes, beside Farmer's Delight (0.4.24)
@@ -21,7 +23,6 @@ global.MOD_GATES = {
     'aquaculture', // fishing: rods, lures, new fish
     'rechiseled', // chiseled block variants
     'crafting_on_a_stick', // portable crafting table etc.: never in the Stone Age
-    'refurbished_furniture', // MrCrayfish's working furniture
     'mcwbridges', 'mcwstairs', 'mcwfences', 'mcwdoors', 'mcwwindows', 'mcwroofs', 'mcwfurnitures', // Macaw's
     'meadow', // [Let's Do] Meadow: ranch life, cow breeds, milking, cheese (0.6.0)
     'farm_and_charm', // [Let's Do] Farm & Charm: feeding troughs, sprinklers, carts, crops, farmhouse cooking (0.6.0)
@@ -36,7 +37,8 @@ global.MOD_GATES = {
     'ends_delight', // End's Delight: End foods for Farmer's Delight (0.6.0; Incendium and The Beyond are world generation, open)
     'netherdepthsupgrade', // Nether Depths Upgrade: lava fish and lava fishing, with the other fishing (0.6.0)
     'silentgear', // material tiers inside Silent Gear get gated per age later
-    'ceramicbucket' // Ceramic Bucket: the Bronze Age's clay bucket (0.6.1; iron buckets come in Age II)
+    'ceramicbucket', // Ceramic Bucket: the Bronze Age's clay bucket (0.6.1; iron buckets come in Age II)
+    'horsepowered' // Horse Powered: hand and horse grindstone, chopper, press, drying rack (0.9.0, SevTech's animal power)
   ],
   // Age 1's reward near the end: MineColonies once the player makes bronze.
   age_1_colony: [
@@ -45,6 +47,7 @@ global.MOD_GATES = {
     'domum_ornamentum'
   ],
   age_2: [
+    'refurbished_furniture', // MrCrayfish's working furniture: its workbench needs iron and redstone (0.9.0 review: 9 of 460 makeable at Age I)
     'ars_nouveau',
     'astralsorcery', // the other Age 2 path; official 1.21.1 port (Sept 2026)
     'neovitae', // NeoVitae (Blood Magic for 1.21.1; replaced the unofficial port in 0.4.11), SevTech's other Age 2 magic
@@ -80,7 +83,10 @@ global.MOD_GATES = {
     'railways', // unofficial Steam 'n' Rails port
     'productivebees',
     'mob_grinding_utils', // (placeholder)
-    'tentaworks' // Create: Octo Arms: a backtank with four tentacles for climbing (0.6.1)
+    'tentaworks', // Create: Octo Arms: a backtank with four tentacles for climbing (0.6.1)
+    // Exposure (0.9.0, owner 2026-12-03): film cameras, developing, the Lightroom, photographs, frames and albums.
+    // Black and white comes with the steam era; colour film waits for Age V (LATE_ITEMS, owner's pick).
+    'exposure'
   ],
   age_5: [
     'create_new_age', // Create: New Age (electricity, generators, nuclear): rotation becomes power here
@@ -260,12 +266,19 @@ var PA_PEARLS = ['minecraft:ender_pearl', 'minecraft:ender_eye', 'minecraft:obsi
 // Vanilla items held back until a later age (the opposite of EARLY_ITEMS).
 global.LATE_ITEMS = {
   // Clay work waits for Age I, the age of clay and firing (owner, 2026-11-08: "flower pots should not be able
-  // to be here in age 0 because that involves clay work"; the Stone Age has no smelting). Bricks and what's
-  // built from them, pots, and terracotta (fired clay; badlands' coloured terracotta too). Raw clay stays
-  // open: a Stone Age player can dig it and keep it for Age I's Riverbank Clay quest.
+  // to be here in age 0 because that involves clay work"; the Stone Age has no smelting). What's built from
+  // bricks, pots, and terracotta (fired clay; badlands' coloured terracotta too). The brick itself is open: the
+  // Stone Age's clay kiln fires it, and the first one opens Age I (0.8.0 plan).
   age_1: [
-    'minecraft:brick', 'minecraft:bricks', 'minecraft:brick_stairs', 'minecraft:brick_slab', 'minecraft:brick_wall',
-    'minecraft:flower_pot', 'minecraft:decorated_pot', 'minecraft:terracotta'
+    'minecraft:bricks', 'minecraft:brick_stairs', 'minecraft:brick_slab', 'minecraft:brick_wall',
+    'minecraft:flower_pot', 'minecraft:decorated_pot', 'minecraft:terracotta',
+    // Crafting tables and furnaces (0.9.0): their recipes and the placed blocks already wait for Age I; the items wait
+    // too, so one from a chest or a friend is an Unfamiliar Item in the Stone Age (owner, 0.9.0 test 1). Not the
+    // Bloomery (the blast furnace): it's the Stone Age's goal, made on the stump, so the quest book and JEI show it
+    // as itself (owner, 0.9.0 test 2). Village ones still look like cobblestone and won't open until Age I.
+    'minecraft:crafting_table', 'minecraft:furnace', 'minecraft:smoker',
+    // The stonecutter and the grindstone: Age I stations, made on a crafting table (owner, 0.9.0 test 5).
+    'minecraft:stonecutter', 'minecraft:grindstone'
   ].concat(['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan',
     'purple', 'blue', 'brown', 'green', 'red', 'black'].reduce(function (all, c) {
     return all.concat(['minecraft:' + c + '_terracotta', 'minecraft:' + c + '_glazed_terracotta'])
@@ -284,7 +297,12 @@ global.LATE_ITEMS = {
     'minecraft:netherite_pickaxe', 'minecraft:netherite_axe', 'minecraft:netherite_shovel', 'minecraft:netherite_hoe', 'minecraft:netherite_sword',
     'minecraft:netherite_helmet', 'minecraft:netherite_chestplate', 'minecraft:netherite_leggings', 'minecraft:netherite_boots',
     // Netherite things found in chests (0.7.4): the lodestone and the netherite kitchen knives.
-    'minecraft:lodestone', 'farmersdelight:netherite_knife', 'kaleidoscope_cookery:netherite_kitchen_knife'
+    'minecraft:lodestone', 'farmersdelight:netherite_knife', 'kaleidoscope_cookery:netherite_kitchen_knife',
+    // Horse Powered's generator makes Forge Energy, which the pack opens in Age V (0.9.0).
+    'horsepowered:generator',
+    // Exposure's colour film (owner, 2026-12-03: black and white in Age IV, colour in Age V). The chromatic sheet
+    // too: it turns three black-and-white shots taken through coloured filters into one colour photograph.
+    'exposure:color_film', 'exposure:high_sensitivity_color_film', 'exposure:developed_color_film', 'exposure:chromatic_sheet'
   ],
   // The finale (age7_items.js): boss sigils, planet cores, the Emblem and the Heart of the Ages.
   age_7: [
@@ -342,7 +360,8 @@ global.LATE_ITEMS = {
 global.RECIPE_GATES = {
   // TaCZ's gunpowder (flint, two sugar, three charcoal: all Stone Age) would make TNT easy from
   // the start. It opens with the guns it's meant for.
-  age_6: ['tacz:gunpowder']
+  // Horse Powered grinds one flint into gunpowder: the same early TNT, so it waits too (0.9.0).
+  age_6: ['tacz:gunpowder', 'horsepowered:grinding/flint_to_gunpowder']
 }
 
 // Key items that must be obtainable using only what is unlocked at each age.
@@ -352,8 +371,11 @@ global.AGE_TARGETS = {
   age_0: [
     'kubejs:plant_string',
     'kubejs:flint_hatchet',
+    'projectages_core:crafting_stump',
+    'kubejs:fire_stick',
     'minecraft:campfire',
-    'minecraft:crafting_table' // gate to Age 1
+    'projectages_core:clay_kiln',
+    'minecraft:brick' // fired in the clay kiln; bricks build the Bloomery, which opens Age 1 (0.9.0)
   ],
   age_1: [
     'minecraft:blast_furnace', // the Bloomery

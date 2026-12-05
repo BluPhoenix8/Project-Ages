@@ -1,0 +1,7 @@
+# Project Ages: First Aid is for Brutal players only (the difficulty tiers). They keep their hearts, and Project Ages:
+# Core shows the body figure while a body part is hurt, until 5 seconds after the last one heals (owner, difficulty
+# test 6), so First Aid itself never fades it. Everything else is First Aid's default; the game fills in the rest.
+[Overlay]
+	#Specifies how many ticks (20 ticks = 1 second) the overlay should be visible after health changed (healing/damaging)
+	#If set to -1, the HUD is always visible
+	visibleDurationTicks = -1

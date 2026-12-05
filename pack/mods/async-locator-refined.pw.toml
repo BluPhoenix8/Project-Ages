@@ -1,0 +1,13 @@
+name = "Async Locator Refined"
+filename = "async-locator-refined-neoforge-1.21.1-1.6.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "287ec5c76bf9f7f8493e789f70759ab993784f5e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8501111
+project-id = 1331921

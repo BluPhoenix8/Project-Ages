@@ -50,10 +50,24 @@ ServerEvents.recipes(event => {
   }).id('kubejs:links/nasa_workbench')
 })
 
-// Crafting the first Mechanical Press unlocks Create's own recipe for more.
+// Crafting the first Mechanical Press unlocks Create's own recipe for more, for the whole team (teams.js: offline
+// teammates too, by UUID).
 ItemEvents.crafted('create:mechanical_press', event => {
   if (!AStages.playerHasStage(event.player, 'first_press')) AStages.addStageToPlayer(event.player, 'first_press', true, false, false)
+  paShareFirstPress(event.player)
 })
+
+function paShareFirstPress(player) {
+  paTeamUuids(player).slice(1).forEach(u => { if (!paUuidHasStage(u, 'first_press')) paUuidAddStage(u, 'first_press') })
+}
+
+// A friend who joins a team that has built its first press (teams.js runs this at login and every 5 seconds).
+function paFirstPressTeamCheck(player) {
+  if (!AStages.playerHasStage(player, 'age_4') || AStages.playerHasStage(player, 'first_press')) return
+  if (paTeamUuids(player).slice(1).some(u => paUuidHasStage(u, 'first_press'))) {
+    AStages.addStageToPlayer(player, 'first_press', false, false, false)
+  }
+}
 
 // Players already past Age 4 (from before the press needed the Steam Core) get it too.
 PlayerEvents.loggedIn(event => {

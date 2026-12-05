@@ -55,6 +55,10 @@
 		"Flux, data and pressure."
 	]
 	chapter.595FD43328B2DD1A.title: "Age V: Industry"
+	chapter.686A6550752A6C07.chapter_subtitle: [
+		"Quests for your difficulty: water, weather and wounds."
+	]
+	chapter.686A6550752A6C07.title: "Staying Alive"
 	chapter.6E4EFA4950C883AB.chapter_subtitle: [
 		"More Create, and everything built on it."
 	]
@@ -72,6 +76,14 @@
 	]
 	chapter.7AEE4DD9A904D38B.title: "Survival and Exploration"
 	chapter_group.28A71FCDDD170189.title: "Side Paths"
+	image.1539DB84D403AE9E.title: "&eThirst"
+	image.1566A658E5F4611D.title: "&6Difficulty"
+	image.2CB0F5F7EA8AF31C.title: "&cHard"
+	image.337CB0793171CEC4.title: "&5Brutal"
+	image.41F28F8039C12291.title: "&eNormal"
+	image.46E963BD65FA071C.title: "&5Injuries"
+	image.4968D80B7EA44B55.title: "&cTemperature"
+	image.5A22E25E79218139.title: "&aEasy"
 	quest.00290FCD9C3AD19F.quest_desc: [
 		"Built from magebloom, it's the ritual workbench. Set it on an &5Arcane Core&r, surround it with &5Arcane Pedestals&r, and it combines what's on the pedestals with the item in its hands."
 		"Ars path, last step: on the Apparatus, a &5source gem&r in its hands with &6three magebloom fiber&r and &6three bronze ingots&r on the pedestals makes the Twilight Key (it draws 2,000 source)."
@@ -82,8 +94,7 @@
 	]
 	quest.00CD799A2EF4BDAB.title: "Big Cannons"
 	quest.00E80F8DFD9200CA.quest_desc: [
-		"Two logs and a stroke of the hatchet make a &6Chopping Block&r: a low stump."
-		"Place it on the ground. To move it later, break it by hand."
+		"Two logs and a stroke of the hatchet make a &6Chopping Block&r: a low stump for splitting logs into planks."
 	]
 	quest.00E80F8DFD9200CA.title: "Chopping Block"
 	quest.00F0620F17C43775.quest_desc: [
@@ -100,6 +111,11 @@
 		"An arena on &6Mercury&r, ruled by a zombified mogler."
 	]
 	quest.020B74FD3C221422.title: "The Super Mogler"
+	quest.023B8BB2638323BC.quest_desc: [
+		"On &5Brutal&r each part of your body has its own health. &eShift+H&r shows your wounds and treats them."
+		"Badly hurt, you go down: a friend can get you up with a bandage, a plaster or a defibrillator."
+	]
+	quest.023B8BB2638323BC.title: "&5Injuries"
 	quest.0245D6FFE69F7DC8.quest_desc: [
 		"Harvests any farm in its range, automatically."
 	]
@@ -151,9 +167,17 @@
 	quest.060D38B6E73D256D.title: "More Odds and Ends"
 	quest.06B5182BA8ADB216.quest_desc: [
 		"Hold flint and &eright-click a stone block&r to strike off two sharp &6shards&r."
-		"Often the flint just shatters. Every flint tool is made from shards."
+		"Sometimes the flint just shatters. Every flint tool is made from shards."
 	]
 	quest.06B5182BA8ADB216.title: "Flint Shards"
+	quest.06EA7CFBE3828E05.quest_desc: [
+		"No thirst and no temperature. For a relaxed game."
+		"Quests pay &a80%&r of their XP."
+		""
+		"Click the check mark to switch. You can switch once an hour, not in a fight."
+		"A quest pays XP at the difficulty you were on when you finished it."
+	]
+	quest.06EA7CFBE3828E05.title: "&aEasy"
 	quest.08B0FF848F1C5609.quest_desc: [
 		"Tin ore turns up anywhere from deep caves to hillsides; check JEI for how it looks."
 		"Smelt the raw tin in the Bloomery."
@@ -180,6 +204,16 @@
 		"Inscribe new glyphs into your spell book here. New glyphs, new spells."
 	]
 	quest.0AA6D80C30DEFC7D.title: "The Scribe's Table"
+	quest.0AB5F8492E7D659B.quest_desc: [
+		"Colour photography arrives with industry. &6Color Film&r takes gold, lapis lazuli, dried kelp and gunpowder."
+		"It develops with three potions instead of water: an &6awkward&r, a &6thick&r and a &6mundane&r potion."
+	]
+	quest.0AB5F8492E7D659B.title: "In Colour"
+	quest.0AE3E371D3C64E69.quest_desc: [
+		"A &ewater purifier&r cleans river and lake water. Put in a bottle or a canteen of water and a filter:"
+		"grass, paper, gravel, sand or charcoal. Purified water also makes juice."
+	]
+	quest.0AE3E371D3C64E69.title: "&eClean Water"
 	quest.0B488AF2372EEEB2.quest_desc: [
 		"A rocket of either kind, built and fuelled. Tick this off when yours is ready to fly."
 	]
@@ -200,6 +234,11 @@
 		"A &6Tier 2&r Ad Astra rocket, or a Northstar rocket with a navigator, reaches &6Mars&r."
 	]
 	quest.0DA7B43CC8FC8F28.title: "The Red Planet"
+	quest.0EF44A76105DF73E.quest_desc: [
+		"Small rocks lie on the ground: break one to pick it up. Gravel gives the odd one too."
+		"A rock is the crafting stump's hammer, and it never breaks."
+	]
+	quest.0EF44A76105DF73E.title: "Rocks"
 	quest.0F078F20039B5140.quest_desc: [
 		"Put an IE &6Windmill&r on a &6Kinetic Dynamo&r and it makes Flux, IE's electricity."
 		"Higher up and in the open, it spins faster."
@@ -330,10 +369,9 @@
 	]
 	quest.17645DF382E0E73E.title: "Better Enchanting"
 	quest.17865E960A543903.quest_desc: [
-		"You have a crafting table, but metal is not a given. You build what makes it."
+		"Crafting tables open now: four planks make one. Metal is not a given: you build what makes it."
 		""
-		"Build a &6Bloomery&r, make &6bronze&r from copper and tin, and forge the full bronze tool set."
-		"Your ordinary furnace only cooks food and glass until Age II: &6metal needs the Bloomery&r."
+		"Fire up the &6Bloomery&r you built: place it like a furnace and feed it ore and charcoal. Make &6bronze&r from copper and tin, and forge the full bronze tool set. More Bloomeries: four clay blocks and four cobblestone on a crafting table. Your ordinary furnace only cooks food and glass until Age II: &6metal needs the Bloomery&r."
 		"Coal is locked for this age. Burn logs into &6charcoal&r instead."
 		"&6Copper and tin&r now show in the rock. Iron, gold and diamonds stay hidden until Age II."
 	]
@@ -375,6 +413,11 @@
 		"Light up your home and sleep easy."
 	]
 	quest.189EA29469583E80.title: "Safe Haven"
+	quest.18AE88860BAD28E4.quest_desc: [
+		"Four bricks and four rocks on the stump make a &6Bloomery&r: the furnace that melts ore into metal."
+		"&6Building it opens Age I&r: four planks then make a &6crafting table&r, which takes over from the stump, and the world shows more of itself."
+	]
+	quest.18AE88860BAD28E4.title: "The Bloomery"
 	quest.18C2E080FD2D2000.quest_desc: [
 		"Iron seeds grow iron essence. Renewable ore, at last."
 	]
@@ -400,6 +443,10 @@
 		"Their ores now show in the rock, and so does &6ancient debris&r for netherite."
 	]
 	quest.1AE31C4C068B627B.title: "Age V: Industry"
+	quest.1B431F335F066FA2.quest_desc: [
+		"A long way from the nearest river."
+	]
+	quest.1B431F335F066FA2.title: "&eDiamond Canteen"
 	quest.1BC9850C248A8FAE.quest_desc: [
 		"Smelt the blend in the Bloomery. You'll want plenty: five tools take a lot of metal."
 		"&bMaking bronze unlocks MineColonies.&r"
@@ -413,6 +460,11 @@
 		"A &6Coke Oven&r (coke bricks, 3x3x3) bakes coal into coal coke and creosote oil."
 	]
 	quest.1C082D1108F96B7F.title: "Coal Coke"
+	quest.1C5E8B4B352BFA5F.quest_desc: [
+		"A &6Camera&r takes real pictures of what you see. Make one from iron, a glass pane, a button and a lever."
+		"Photography is a side road: take it whenever you like."
+	]
+	quest.1C5E8B4B352BFA5F.title: "Say Cheese"
 	quest.1C9655E3129A9732.quest_desc: [
 		"An &6HV Capacitor&r holds 4,000,000 Flux and keeps its charge when you pick it up."
 		"&6Bring two, fully charged&r, filled by your own generators. That takes real, steady power:"
@@ -421,6 +473,11 @@
 		"&bYou keep them: one goes into the Metallurgic Infuser, Mekanism's first machine.&r"
 	]
 	quest.1C9655E3129A9732.title: "Sustained Power"
+	quest.1CB0BE113EF1D053.quest_desc: [
+		"Two sticks in any grid, your inventory's too, make a &6Fire Stick&r. Make two: one for each hand."
+		"They light your campfire, and torches."
+	]
+	quest.1CB0BE113EF1D053.title: "Fire Sticks"
 	quest.1CC8675046AF5797.quest_desc: [
 		"MI's first multiblock. Its guidebook shows how to build it."
 	]
@@ -450,8 +507,14 @@
 		""
 		"You also carry the &6Chronicle of Ages&r: the story of the ages, from someone who walked them before you."
 		"A new chapter opens each time you reach an age. Lost it? A book and a flint shard make another."
+		""
+		"&ePick a difficulty&r below: click its check mark."
 	]
 	quest.1D5AB9A762B32352.title: "Welcome to Project Ages"
+	quest.1DECB3EE5B0331F4.quest_desc: [
+		"A &5plaster&r fixes a small cut; a &5bandage&r heals a hurt part over time."
+	]
+	quest.1DECB3EE5B0331F4.title: "&5Patch Up"
 	quest.1E089D1758F24DC2.quest_desc: [
 		"Iron infused with redstone. Circuits and machine upgrades are built from it."
 	]
@@ -465,10 +528,19 @@
 		"Diesel runs IE's diesel generator: the quickest way to fill those HV capacitors."
 	]
 	quest.1E3CF1A91B0BE20C.title: "Refined"
+	quest.1EF35E10000B41F4.quest_desc: [
+		"&cHard&r and &5Brutal&r feel the weather. Snow, ice, nights and high places chill you; deserts, the Nether and lava heat you up. Too cold or too hot and you start to hurt."
+		"A fire, a campfire or a lantern warms you. Dress for where you're going."
+	]
+	quest.1EF35E10000B41F4.title: "&cTemperature"
 	quest.1F315BA02428BAD0.quest_desc: [
 		"Compact Machines fit a whole room inside one block. The Personal Shrinking Device takes you in."
 	]
 	quest.1F315BA02428BAD0.title: "Pocket Rooms"
+	quest.1F38BDCAFCBAA862.quest_desc: [
+		"Clay lies in shallow water along rivers and lakes. Dig it up by hand."
+	]
+	quest.1F38BDCAFCBAA862.title: "Riverbank Clay"
 	quest.1F6D621D7B830D28.quest_desc: [
 		"Presses circuits and processors from your quartz, gold and silicon."
 		""
@@ -515,6 +587,10 @@
 		"Smelt binder composite into &6Conduit Binder&r and craft it with alloys into conduits. Several conduit types fit in one block. The Yeta Wrench sets them up."
 	]
 	quest.22ADEBC647A73F63.title: "Conduits"
+	quest.2369E5A4008B28AE.quest_desc: [
+		"Hang your best shots in a &6Photograph Frame&r, or keep them in a &6Photo Album&r."
+	]
+	quest.2369E5A4008B28AE.title: "On the Wall"
 	quest.2370F6F2987D34A9.quest_desc: [
 		"A grid of &6Mechanical Crafters&r crafts automatically, even recipes bigger than 3x3."
 	]
@@ -565,6 +641,10 @@
 		"An &6Oxygen Loader&r fills your suit's tank. Keep an eye on it while you're out there."
 	]
 	quest.2661F4748A0E3594.title: "Oxygen"
+	quest.28B31E6A7C3A5E27.quest_desc: [
+		"Hold it to read the temperature where you stand."
+	]
+	quest.28B31E6A7C3A5E27.title: "&cThermometer"
 	quest.290AF6947FBE6B5B.quest_desc: [
 		"Forge a shovel with a &6bronze head&r. Other materials won't count toward the Bronze Age."
 		"Needs a template for the head (see Tool Templates)."
@@ -608,6 +688,10 @@
 		"&bThe Beyond&r: the End's outer islands hold new lands (the Attracta Expanse, the Fumarole Uplands, the Chestral Hollows, the Lustrous Echoes, the Peer Lands). Find one of its gardens."
 	]
 	quest.2A5465760D16C292.title: "Strange Lands"
+	quest.2B103D2F30AAA817.quest_desc: [
+		"&cWool&r keeps you warm in the cold."
+	]
+	quest.2B103D2F30AAA817.title: "&cWarm Clothes"
 	quest.2B1CB9A0AD98D557.quest_desc: [
 		"Eidolon's &6Codex&r is its guide to rituals, alchemy and research. Start by reading it."
 	]
@@ -617,8 +701,8 @@
 	]
 	quest.2B523F43689F9288.title: "Mob Fan"
 	quest.2BA1C3EB8DCABE7E.quest_desc: [
-		"No axe, no planks. Break leaves or saplings by hand for sticks."
-		"Your knife needs one; you'll want more later for the hatchet, frame and fire pit."
+		"A blade needs a handle. No axe, no planks: break leaves or saplings by hand for sticks."
+		"You'll want plenty: for the knife, the hatchet, fire sticks and the campfire."
 	]
 	quest.2BA1C3EB8DCABE7E.title: "Sticks"
 	quest.2C0B6E233D2E48E1.quest_desc: [
@@ -635,10 +719,6 @@
 		"The Extendo Grip lets you reach blocks far away."
 	]
 	quest.2CA0A84DF4F6191C.title: "Long Reach"
-	quest.2D0D2812BEDBE4A3.quest_desc: [
-		"Two sticks lashed together with two plant string: the &6Lashed Frame&r."
-	]
-	quest.2D0D2812BEDBE4A3.title: "Lashed Frame"
 	quest.2D2D14E9AC219AC3.quest_desc: [
 		"Fresh greens, chopped on the board."
 	]
@@ -653,7 +733,7 @@
 	quest.2DBB582547C4D6D0.title: "Camping"
 	quest.2DC1C7E5DF030772.quest_desc: [
 		"Dig &6gravel&r by hand: now and then it gives flint."
-		"Gravel is stingy. You'll want more later: for more shards and for the fire pit."
+		"Gravel is stingy. You'll want more later: for shards and for the campfire."
 	]
 	quest.2DC1C7E5DF030772.title: "Flint"
 	quest.2E5AA3AD39508207.quest_desc: [
@@ -679,6 +759,10 @@
 		"Hide &6Security Cameras&r around the bunker and watch them all from a &6Camera Monitor&r inside."
 	]
 	quest.2F42C812CC6AA3A8.title: "Eyes Everywhere"
+	quest.2FED92BD4B400689.quest_desc: [
+		"&cIce cream&r cools you down; &cCharc-O's&r warm you up."
+	]
+	quest.2FED92BD4B400689.title: "&cHot and Cold Snacks"
 	quest.301C2D29866BEC58.quest_desc: [
 		"Create Crafts and Additions' &6Alternator&r turns your Create power into Flux, and its &6Electric Motor&r turns Flux back into rotation."
 	]
@@ -691,13 +775,9 @@
 		"&bArtifacts&r: strange relics hide in dungeon and temple chests, and in mimics. Wear them for odd powers."
 	]
 	quest.30D6651897FDBD0D.title: "Relics"
-	quest.315F10AF6A0BCA17.quest_desc: [
-		"Two planks, the lashed frame and a second flint blade make a crafting table."
-		"&6Crafting it yourself opens Age I&r, and planks craft normally again (two per log)."
-	]
-	quest.315F10AF6A0BCA17.title: "The Crafting Table"
 	quest.31FCB6B7B8122153.quest_desc: [
-		"Place an ingredient, then use a knife (or axe, or shovel) on it."
+		"Right-click it to work at it: lay food down, then chop it with your knife (or axe, or shovel)."
+		"Sandwiches, salads and pies are put together on it too."
 	]
 	quest.31FCB6B7B8122153.title: "Cutting Board"
 	quest.321BCD373DC29C90.quest_desc: [
@@ -810,9 +890,13 @@
 	]
 	quest.3A39C8D6CF6869E3.title: "The Worktable"
 	quest.3B8991FAC0908683.quest_desc: [
-		"Three clay make a bucket. Fire it in a furnace: it carries water and milk, but lava cracks it."
+		"Three clay make a bucket. Fire it in your kiln or a furnace: it carries water and milk, but lava cracks it."
 	]
 	quest.3B8991FAC0908683.title: "Clay Bucket"
+	quest.3C3E90E26F21202A.quest_desc: [
+		"A &6Bone Club&r hits hard and slow; a &6Bone Spear&r is quicker. Both are made on the stump."
+	]
+	quest.3C3E90E26F21202A.title: "Bone Weapons"
 	quest.3CFD6FE855C0D2D0.quest_desc: [
 		"Aquamarine soaked in the Infuser becomes a &bresonating gem&r."
 		"Astral path, last step: on the &bResonating table&r at night, a &bresonating gem&r in the middle, &btwo starmetal ingots&r, &6three bronze ingots&r, &btwo rock crystals&r and a bucket's worth of &bliquid starlight&r make the Twilight Key."
@@ -832,10 +916,20 @@
 		"It lives in the Deep Dark and hunts by sound. Fighting it is optional; surviving it isn't."
 	]
 	quest.3DC20D359C5697B8.title: "The Warden"
+	quest.3E18915A38B0245D.quest_desc: [
+		"Develop your colour film, then print it in the Lightroom with paper and &6cyan&r, &6magenta&r, &6yellow&r and &6black&r dye."
+	]
+	quest.3E18915A38B0245D.title: "Colour Prints"
 	quest.3ECBA1E5B11EACF1.quest_desc: [
 		"Occultism opens alongside the machines: summon spirits to work for you. Start with the &6Dictionary of Spirits&r."
 	]
 	quest.3ECBA1E5B11EACF1.title: "A Darker Path"
+	quest.3EDE27D16D4A80EB.quest_desc: [
+		"A chopping block on top of a log, in your inventory grid: a &6Crafting Stump&r."
+		"&eRight-click a square&r of its grid to set one item there, then &ehit it five times with a rock&r to craft. Right-click an item on it to take it back."
+		"It also makes anything your inventory grid can. It wears out after 50 crafts: keep logs for the next one."
+	]
+	quest.3EDE27D16D4A80EB.title: "Crafting Stump"
 	quest.3F9E1D462AE056D8.quest_desc: [
 		"PneumaticCraft runs on compressed air. Make &6compressed iron&r (blow up iron with TNT, or later in a pressure chamber) and build an &6Air Compressor&r."
 	]
@@ -853,6 +947,10 @@
 		"The boss fights are in the Space Exploration chapter too."
 	]
 	quest.406DFD552E342554.title: "Martian Core"
+	quest.40D7F1858228153E.quest_desc: [
+		"Copper holds more drinks than leather."
+	]
+	quest.40D7F1858228153E.title: "&eCopper Canteen"
 	quest.41D473FED057C77B.quest_desc: [
 		"&6SecurityCraft&r adds locks, traps and cameras to guard your base."
 		"Its manual shows every block and how to craft it."
@@ -979,6 +1077,10 @@
 		"&6Tool&r = head + a stick. Or put the template, the bronze and a stick in at once."
 	]
 	quest.4A43BE0E959BCE37.title: "Tool Templates"
+	quest.4A69135D7D6130BA.quest_desc: [
+		"&cLeaves&r keep you cool in the heat."
+	]
+	quest.4A69135D7D6130BA.title: "&cCool Clothes"
 	quest.4A89BD35BD003DB9.quest_desc: [
 		"Find the &6Naga Courtyard&r: a ruined, hedge-walled yard guarded by a giant serpent."
 		"The &6Explorer's Compass&r from the start of this chapter can point you to it, or make a Twilight &6Magic Map&r (look it up in JEI)."
@@ -999,11 +1101,10 @@
 	]
 	quest.4B9A60D1DB01DA74.title: "Potato Cannon"
 	quest.4B9C17D372833886.quest_desc: [
-		"You have no crafting table. Everything is made in the &62x2 grid&r of your inventory."
-		"There is no smelting, you can't punch trees, and planks don't come easily."
+		"No crafting table yet. Small things are made in the &62x2 grid&r of your inventory, everything else on a &6Crafting Stump&r. There is no smelting, and you can't punch trees."
 		"Ore hides in the rock: it looks and mines like plain stone until its age."
 		""
-		"Your goal: craft a &6Crafting Table&r. That opens &6Age I&r."
+		"Your goal: fire your first &6brick&r in a clay kiln. That opens &6Age I&r."
 	]
 	quest.4B9C17D372833886.title: "The Stone Age"
 	quest.4BF89B792DD3FF66.quest_desc: [
@@ -1042,6 +1143,10 @@
 		"A giant tree on &6Venus&r hides a dungeon and two evokers with far too much magic."
 	]
 	quest.5033BC6E7FDAFD55.title: "The Super Evokers"
+	quest.504686482AAC384C.quest_desc: [
+		"Catches rain while it falls. Fill a bottle or a canteen from it: rain water is clean."
+	]
+	quest.504686482AAC384C.title: "&eRain Collector"
 	quest.50616255945C85E5.quest_desc: [
 		"An &6MV Capacitor&r stores a million Flux to smooth out your supply."
 		"&bBuilding one unlocks Applied Energistics.&r"
@@ -1083,6 +1188,10 @@
 		"Pair it with turrets to shoot them down."
 	]
 	quest.5257E1A40043AE46.title: "Radar"
+	quest.52BC9BDEAA4859DB.quest_desc: [
+		"Skeletons don't walk the Stone Age. Animals sometimes drop a bone."
+	]
+	quest.52BC9BDEAA4859DB.title: "Bones"
 	quest.52E48D04D83510F0.quest_desc: [
 		"A router with modules moves items for you: send, pull, break, place."
 	]
@@ -1096,12 +1205,18 @@
 		"The &6Alloy Smelter&r melts up to three ingredients together into EnderIO's alloys. Give it a capacitor and power."
 	]
 	quest.531F3F2FC645F7BA.title: "Alloy Smelter"
+	quest.5338DFB7CFF70C42.quest_desc: [
+		"Plant fiber over a stick in your inventory grid makes two &6Unlit Fiber Torches&r. Place one, hold a fire stick in each hand and &ehold right-click&r on it to light it."
+		"It's dimmer than a real torch and burns out after about 20 minutes, even in your pack if you pick it up."
+		"Light it again the same way."
+	]
+	quest.5338DFB7CFF70C42.title: "Fiber Torch"
 	quest.53F5163F7C0560D1.quest_desc: [
 		"A &6Flux Plug&r takes power in and a &6Flux Point&r sends it out. Put them on the same network and power travels with no cables."
 	]
 	quest.53F5163F7C0560D1.title: "Wireless Power"
 	quest.542D26F6792CB64B.quest_desc: [
-		"A flint blade on a stick: a &6Flint Knife&r. Grass only gives plant fiber when you cut it with the knife."
+		"The flint blade on a stick: a &6Flint Knife&r. Grass only gives plant fiber when you cut it with the knife."
 	]
 	quest.542D26F6792CB64B.title: "Flint Knife"
 	quest.5462634B12CD81D7.quest_desc: [
@@ -1122,8 +1237,7 @@
 	]
 	quest.5533F87A1B8D2200.title: "Blueprints"
 	quest.554F5680D8397707.quest_desc: [
-		"Twist three Plant Fiber together in your inventory grid. You'll need several over time:"
-		"one for the hatchet, two for the lashed frame."
+		"Twist three Plant Fiber together in your inventory grid."
 	]
 	quest.554F5680D8397707.title: "Plant String"
 	quest.557A198BC7F6BD9C.quest_desc: [
@@ -1135,7 +1249,7 @@
 	]
 	quest.55B1AA5881CBCB34.title: "Resonance"
 	quest.55E729A806941248.quest_desc: [
-		"One piece of every age around a &6Nether Star&r: a crafting table, a bronze block, a Twilight Key, a Steam Core, a Precision Mechanism, an HV Capacitor, a Plutonium Pellet and a space helmet."
+		"One piece of every age around a &6Nether Star&r: a Bloomery, a bronze block, a Twilight Key, a Steam Core, a Precision Mechanism, an HV Capacitor, a Plutonium Pellet and a space helmet."
 		"Everything you've built led here. Bind it once all five cores are forged."
 	]
 	quest.55E729A806941248.title: "Emblem of the Ages"
@@ -1159,7 +1273,7 @@
 	]
 	quest.56411370CA2EBD54.title: "Modern Warfare"
 	quest.56708E868D0689D5.quest_desc: [
-		"Two shards pressed together, one above the other: a &6Flint Blade&r. It becomes your knife, and the crafting table needs another one later."
+		"Two shards, one above the other, in your inventory grid: a &6Flint Blade&r."
 	]
 	quest.56708E868D0689D5.title: "Flint Blade"
 	quest.56CF6DEC8E195DF1.quest_desc: [
@@ -1203,6 +1317,17 @@
 		"put a Blaze Burner under the basin (catch a blaze in an empty burner)."
 	]
 	quest.59525741C75275C1.title: "Mixing"
+	quest.5970ACFAE86D7CBC.quest_desc: [
+		"&5Hard, plus injuries&r: each part of your body has its own health."
+		"A hurt leg slows you down; bandages and plasters help."
+		"Monsters are tougher still, and now and then an &5Elite&r shows up."
+		"Quests pay &5150%&r of their XP."
+		"Its quests are in &eStaying Alive&r, under Side Paths."
+		""
+		"Click the check mark to switch. You can switch once an hour, not in a fight."
+		"A quest pays XP at the difficulty you were on when you finished it."
+	]
+	quest.5970ACFAE86D7CBC.title: "&5Brutal"
 	quest.59740C9D6098D2C2.quest_desc: [
 		"&bCreate: Octo Arms&r: a backtank with four tentacles. Wear it and &6double jump&r: it climbs floors, walls and ceilings, and grips airships too. It runs on the backtank's air."
 	]
@@ -1215,11 +1340,21 @@
 		"&bEnd's Delight&r cooks with the End: chorus pies and tea, shulker, endermite and dragon dishes."
 	]
 	quest.5AA542EED3D569C7.title: "End Cooking"
+	quest.5AAD19894BE4B57F.quest_desc: [
+		"Your &ewater bar&r sits beside your food. Let it run dry and you start to hurt."
+		"Drink by sneaking and right-clicking water with an empty hand, or fill a canteen."
+		"River and lake water can make you sick. Rain and purified water are clean."
+	]
+	quest.5AAD19894BE4B57F.title: "&eThirst"
 	quest.5BDAFE3FC9A83E4A.quest_desc: [
 		"Deepslate laid on the altar becomes &cTabula Rasa&r, a blank slate (1,000 Essentia Vitae each)."
 		"Each Blank Rune needs one."
 	]
 	quest.5BDAFE3FC9A83E4A.title: "Tabula Rasa"
+	quest.5C66EFD861152929.quest_desc: [
+		"More drinks again."
+	]
+	quest.5C66EFD861152929.title: "&eIron Canteen"
 	quest.5CCCAB0EFCF4E0B1.quest_desc: [
 		"Mob Grinding Utils: a &6saw&r handles the mobs, an &6absorption hopper&r collects drops and XP."
 	]
@@ -1244,6 +1379,20 @@
 		"&bMrCrayfish's Refurbished Furniture&r: kitchens, fridges, lamps and mailboxes, and most of it works."
 	]
 	quest.5E4CF369679DBF15.title: "Working Furniture"
+	quest.5E973014F0BDD457.quest_desc: [
+		"Put the developed film in the Lightroom with &6paper&r and &6black dye&r, pick a frame and print it."
+	]
+	quest.5E973014F0BDD457.title: "Your First Photo"
+	quest.5EB34E6A592564C4.quest_desc: [
+		"Keep your &ewater bar&r up: drink from water or a canteen."
+		"No temperature. Everyone starts here."
+		"Quests pay their full XP."
+		"Its quests are in &eStaying Alive&r, under Side Paths."
+		""
+		"Click the check mark to switch. You can switch once an hour, not in a fight."
+		"A quest pays XP at the difficulty you were on when you finished it."
+	]
+	quest.5EB34E6A592564C4.title: "&eNormal"
 	quest.5EEA5490D386A7FB.quest_desc: [
 		"The &6Electrolytic Separator&r splits water into hydrogen and oxygen. Gases move through pressurized tubes and wait in tanks."
 	]
@@ -1254,10 +1403,11 @@
 	]
 	quest.5F1DB08B6900810B.title: "The Mechanical Press"
 	quest.5F632E941C0027D2.quest_desc: [
-		"Sticks, flint and a log make a campfire: your fire pit."
-		"It cooks food."
+		"Sticks, flint and three logs on the stump make a &6Campfire&r. It's placed &eunlit&r."
+		"Hold a fire stick in each hand and &ehold right-click&r on it for three seconds to light it."
+		"A new fire is small. &eRight-click it with sticks, planks or logs&r and the flames grow; they shrink as it burns down. Rain puts it out."
 	]
-	quest.5F632E941C0027D2.title: "Fire Pit"
+	quest.5F632E941C0027D2.title: "Campfire"
 	quest.5FBD45EDD37645E3.quest_desc: [
 		"Copper wire coils strung between &6LV connectors&r carry power around your base."
 	]
@@ -1271,6 +1421,10 @@
 		"Three wait inside every ocean monument."
 	]
 	quest.6053F38D05ABAF41.title: "Elder Guardian"
+	quest.60B2BA9291FC41BB.quest_desc: [
+		"Right-click clay into the kiln over a &elit&r campfire (sneak: the whole stack), up to four, and wait. Take the bricks out with an empty hand. You need four for the Bloomery."
+	]
+	quest.60B2BA9291FC41BB.title: "Fired Bricks"
 	quest.60DF8D63B0203BF2.quest_desc: [
 		"Plant on rich soil and watch everything grow faster."
 	]
@@ -1296,6 +1450,17 @@
 		"A copper backtank and diving helmet let you breathe underwater for a long time."
 	]
 	quest.633660D1F594DC54.title: "Deep Diving"
+	quest.637E4F714C79BB04.quest_desc: [
+		"&cThirst and temperature&r: dress for the cold and the heat."
+		"Food runs out faster, monsters hit harder, and health only comes back with full water."
+		"Monsters near you are tougher, and dirty water makes you sick."
+		"Quests pay &c125%&r of their XP."
+		"Its quests are in &eStaying Alive&r, under Side Paths."
+		""
+		"Click the check mark to switch. You can switch once an hour, not in a fight."
+		"A quest pays XP at the difficulty you were on when you finished it."
+	]
+	quest.637E4F714C79BB04.title: "&cHard"
 	quest.63A9B23D011E80A5.quest_desc: [
 		"The &6Slicer&r cuts Farmer's Delight ingredients with a knife on its own."
 	]
@@ -1344,10 +1509,19 @@
 		"Wood or stone will do for now. You need it to gather stone and ore."
 	]
 	quest.683C2E3FBC62C2DC.title: "A Proper Pick"
+	quest.684100529764FD82.quest_desc: [
+		"Shot film has to be developed before it can be printed. Put the film in a crafting grid with a &6water bottle&r."
+		"A Create &6Spout&r filled with water develops it too."
+	]
+	quest.684100529764FD82.title: "Develop the Film"
 	quest.685C4F7903E3626A.quest_desc: [
 		"Make a &6gun&r at the Gun Smith Table, and the ammo it takes. A target shows how well you aim."
 	]
 	quest.685C4F7903E3626A.title: "Locked and Loaded"
+	quest.6871DB177FD04B10.quest_desc: [
+		"Four leather make a &ecanteen&r. Right-click water to fill it: it holds several drinks."
+	]
+	quest.6871DB177FD04B10.title: "&eLeather Canteen"
 	quest.688726381D6C0029.quest_desc: [
 		"Fission leaves &6nuclear waste&r, and only that waste spun in an Isotopic Centrifuge makes &6plutonium&r. Turn it into pellets in a Pressurized Reaction Chamber."
 		"&6Bring four Plutonium Pellets.&r Each one means the reactor ran steadily for a good while."
@@ -1371,6 +1545,11 @@
 		"Place a &6Water Wheel&r in flowing water and it turns forever. Chain several on one shaft for more capacity."
 	]
 	quest.690DCC28045AC3D6.title: "Water Wheels"
+	quest.6925D31A2FA441C1.quest_desc: [
+		"Bones and sticks on the stump make a &6Bone Pickaxe&r, a &6Bone Axe&r and a &6Bone Shovel&r."
+		"The pickaxe mines stone, and all three outlast flint. JEI shows the shapes."
+	]
+	quest.6925D31A2FA441C1.title: "Bone Tools"
 	quest.69E6DB5B2705E4BD.quest_desc: [
 		"Five planet cores, the Emblem of the Ages, an Antimatter Pellet and two ultimate control circuits."
 		"Forge the &6Heart of the Ages&r and the whole server hears about it."
@@ -1392,6 +1571,10 @@
 		"Cooks on top like a campfire and heats a cooking pot or skillet set on it."
 	]
 	quest.6AC55FB896959F9B.title: "The Stove"
+	quest.6ADDB3A59A037043.quest_desc: [
+		"Clay around a rock on the stump makes an &6Unfired Clay Kiln&r. Set it on your lit campfire: after about 30 seconds it's fired and turns dark. Then it fires clay into bricks, and gravel into flint."
+	]
+	quest.6ADDB3A59A037043.title: "Clay Kiln"
 	quest.6B99E0D523774B47.quest_desc: [
 		"Waits in the &6Burning Arena&r in the Nether."
 		"The Explorer's Compass can point you to it."
@@ -1439,14 +1622,30 @@
 	]
 	quest.6DDDAA99605A3B92.title: "Hypertubes"
 	quest.6E29A846AE9AFEC7.quest_desc: [
-		"Planks can't be made in your inventory in the Stone Age. &eHold left-click&r on the chopping block with the hatchet: each log you carry splits into &6four planks&r."
+		"Right-click a log onto the chopping block, then &ehold left-click&r on it with the hatchet: &6four planks&r."
+		"Hold logs in your &eoff-hand&r and the next one goes on by itself, log after log."
+		"Four planks make your first crafting table once Age I opens."
 	]
 	quest.6E29A846AE9AFEC7.title: "Hard-won Planks"
+	quest.6EA32BC5D85CF210.quest_desc: [
+		"Four planks in your inventory grid make a &6Crafting Table&r: every recipe, and no rock needed."
+		"Your stump can now make anything a crafting table can too, if you'd rather keep striking."
+	]
+	quest.6EA32BC5D85CF210.title: "Your First Crafting Table"
 	quest.6F5E85AEED0EBB89.quest_desc: [
 		"A house is more than four walls: roofs and windows, furniture that works, music in the evening."
 		"None of it is needed. All of it is yours."
 	]
 	quest.6F5E85AEED0EBB89.title: "Hearth and Home"
+	quest.6FC1786683ADC20A.quest_desc: [
+		"Two &6copper ingots&r and an &6amethyst shard&r from a geode make a &6spyglass&r."
+		"[\"Carry it, or wear it in its slot in the \",{\"text\":\"Curios\",\"color\":\"gold\"},\" menu (\",{\"keybind\":\"key.curios.open.desc\",\"color\":\"gold\"},\"), and hold \",{\"keybind\":\"justzoom.keybinds.keybind.zoom\",\"color\":\"gold\"},\" to zoom. No spyglass, no zoom.\"]"
+	]
+	quest.6FC1786683ADC20A.title: "Spyglass"
+	quest.705AB8A75FC9CE94.quest_desc: [
+		"Warms or cools the room around it. Feed it coal or charcoal to heat, ice or snow to cool."
+	]
+	quest.705AB8A75FC9CE94.title: "&cThermoregulator"
 	quest.70A0F4C528E6174D.quest_desc: [
 		"The &6Storage Network Root&r is the heart of a network. It needs cables, Nether Quartz and a diamond."
 		"Use only one Root per network."
@@ -1461,10 +1660,19 @@
 		"Create Deco adds catwalks, lamps, windows and bricks for a proper factory look."
 	]
 	quest.70E3E7A5CCDB4540.title: "Industrial Style"
+	quest.7166D2BD5C97E731.quest_desc: [
+		"Down and alone? Hold a &5defibrillator&r and use it for 3 seconds to get back up."
+		"It gets a downed friend up too."
+	]
+	quest.7166D2BD5C97E731.title: "&5Second Wind"
 	quest.71A88BB3D076A9D5.quest_desc: [
 		"Through the stronghold's portal. &bYUNG's Better End Island&r rebuilt the dragon's island."
 	]
 	quest.71A88BB3D076A9D5.title: "The End"
+	quest.72FA20166A8CA474.quest_desc: [
+		"The biggest canteen: a netherite upgrade on a diamond one, at the smithing table."
+	]
+	quest.72FA20166A8CA474.title: "&eNetherite Canteen"
 	quest.73398E466A7CC094.quest_desc: [
 		"Rules the &6Acropolis&r."
 		"The Explorer's Compass can point you to it."
@@ -1475,7 +1683,7 @@
 	]
 	quest.7340247403A09ACF.title: "The Cooking Table"
 	quest.73D7F43C7F6D53E4.quest_desc: [
-		"Logs burn into charcoal in the Bloomery. It's your fuel until coal unlocks."
+		"Logs burn into charcoal in the Bloomery or your kiln. It's your fuel until coal unlocks."
 	]
 	quest.73D7F43C7F6D53E4.title: "Charcoal"
 	quest.73EB4C31B41BF3D6.quest_desc: [
@@ -1515,6 +1723,10 @@
 		"&bTowns and Towers&r: villages in new styles for each land, and outposts to match."
 	]
 	quest.75F1939052E2EB21.title: "New Towns"
+	quest.769D6F4ADDF15166.quest_desc: [
+		"Pain slows you down. &5Painkillers&r ease it; &5morphine&r stops it for a while and heals."
+	]
+	quest.769D6F4ADDF15166.title: "&5Pain Relief"
 	quest.7701B6ABC167BE2A.quest_desc: [
 		"Industrial Foregoing: a &6Fluid Extractor&r on a tree draws out latex."
 	]
@@ -1527,15 +1739,19 @@
 		"One copper ingot and one tin ingot make two &6Bronze Blend&r."
 	]
 	quest.77A3752ACA62E98B.title: "Bronze Blend"
-	quest.78AC367F331A41FD.quest_desc: [
-		"Four clay blocks and four cobblestone make a &6Bloomery&r. It's expensive: build one, not five."
-		"Place it like a furnace. Feed it ore and charcoal, and wait."
+	quest.77F9BF682CCE3D2B.quest_desc: [
+		"The &6Lightroom&r prints photographs from developed film. Build one from planks, an iron trapdoor and a redstone torch."
 	]
-	quest.78AC367F331A41FD.title: "The Bloomery"
+	quest.77F9BF682CCE3D2B.title: "The Lightroom"
 	quest.78B3FFB280118321.quest_desc: [
 		"The first source of rotation: hold right-click on a &6Hand Crank&r. Connect it with a shaft and watch the machine on the other end move."
 	]
 	quest.78B3FFB280118321.title: "Turn It Yourself"
+	quest.79BCAFD7D38B5AED.quest_desc: [
+		"Cameras need film. &6Black and White Film&r takes iron, bone meal, dried kelp and gunpowder."
+		"Sneak and use the camera to load the film, then use it to look through the viewfinder and take your shots."
+	]
+	quest.79BCAFD7D38B5AED.title: "Black and White"
 	quest.7A1355ADB514C085.quest_desc: [
 		"Harvested magebloom spins into fiber. You'll need a lot of it."
 	]
@@ -1583,6 +1799,7 @@
 		"Needs a template for the head (see Tool Templates)."
 	]
 	quest.7FDA7FE6E81E2238.title: "Bronze Pickaxe"
+	reward.16339EC2A128CD17.title: "Age I: Bronze"
 	reward.1B9B5E65DAAF282D.title: "Age VI: Advanced Tech"
 	reward.235386DC32B53299.title: "Age III: The Twilight"
 	reward.244A138B2554AEFE.title: "Age II: Medieval and Ritual"
@@ -1593,7 +1810,6 @@
 	reward.6DA33A2523F8D2F7.title: "Applied Energistics unlocked"
 	reward.7207743E8B9A76D3.title: "Age VII: Space"
 	reward.755F0EB4F6B0334F.title: "Create Aeronautics unlocked"
-	reward.7E8593DB6F0A0319.title: "Age I: Bronze"
 	task.03FB66314D765DAA.title: "Defeat The Leviathan"
 	task.056D5E91AD0299BA.title: "Find a dungeon"
 	task.06CE3DAB18EAF64D.title: "Defeat Ignis"
@@ -1630,6 +1846,7 @@
 	task.38BC3B0224CD2A0A.title: "Find a Nether fortress"
 	task.3AB65B50833DB9A5.title: "Enter the Otherside"
 	task.3B6FE89CFD72CC65.title: "Defeat Ancient Remnant"
+	task.3FA14161B39E8F1A.title: "Brutal"
 	task.424D70284D6181EE.title: "Defeat the Super Lunarian"
 	task.444FDFE40A8B91A2.title: "Reach Age IV"
 	task.448DC1DFCF080CCA.title: "Any Artifact"
@@ -1643,6 +1860,7 @@
 	task.53CEC5EA29703D72.title: "Any Macaw's Block"
 	task.53E0DD757AE3B717.title: "Any Sleeping Bag"
 	task.53FCF8E5B0EBCB09.title: "Any Pickaxe"
+	task.54B07BA9E78D218A.title: "Normal, Hard or Brutal"
 	task.56FC4A3DCC692C68.title: "Reach Age I"
 	task.580431FB361B467A.title: "Find a floating island"
 	task.58BCAD8EF7C99B16.title: "Enter the Twilight Forest"
@@ -1656,12 +1874,15 @@
 	task.686EB1717D4D4B89.title: "Land on Glacio"
 	task.6A9A37653FD4B863.title: "Any Uranium Ingot"
 	task.6B9F4EEBF568C940.title: "Find a town"
+	task.6EA9172E71E20828.title: "Craft Fiber Torches"
 	task.6FBE15179EDA41D2.title: "Any Jetpack (start with Wood)"
 	task.71212A5951C5FF7A.title: "Fully charged HV Capacitor"
+	task.72705B70077AC5A1.title: "Hard or Brutal"
 	task.73560D74BA913956.title: "Defeat the Super Mogler"
 	task.74910642D14B5378.title: "Defeat Ender Guardian"
 	task.78B4EE7B9FA34642.title: "Any Tin Ingot"
 	task.7A78212F6AF569BE.title: "Defeat Elder Guardian"
+	task.7B908173F9D4CE3F.title: "Craft a Campfire"
 	task.7BF4BC83C865B059.title: "Any Refurbished Furniture"
 	task.7D5C860BCE290CC2.title: "Land on the Moon"
 }

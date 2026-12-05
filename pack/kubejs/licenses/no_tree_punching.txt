@@ -1,4 +1,4 @@
-flint_shard, flint_knife, flint_blade (edited), flint_hatchet, plant_fibre and plant_string textures are from No Tree Punching by AlcatrazEscapee (https://github.com/alcatrazEscapee/no-tree-punching), used under the MIT License:
+flint_shard, flint_knife, flint_blade (edited), flint_hatchet, plant_fibre, plant_string and rock textures are from No Tree Punching by AlcatrazEscapee (https://github.com/alcatrazEscapee/no-tree-punching), used under the MIT License:
 
 MIT License
 
