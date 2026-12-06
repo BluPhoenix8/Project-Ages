@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "ars_nouveau:blasting_potion", "required": false},
+    {"id": "ars_nouveau:blasting_potion_long", "required": false},
+    {"id": "ars_nouveau:blasting_potion_strong", "required": false}
+  ]
+}

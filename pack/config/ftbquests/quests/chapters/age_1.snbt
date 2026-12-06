@@ -13,7 +13,9 @@
 			y: 0.0d
 			dependencies: [
 				"18AE88860BAD28E4"
+				"218FC4831710956D"
 			]
+			dependency_requirement: "one_completed"
 			shape: "gear"
 			tasks: [
 				{
@@ -596,6 +598,13 @@
 					id: "1F097B3404BAD6A6"
 					type: "item"
 					item: { count: 1, id: "structurize:sceptergold" }
+				}
+				{
+					id: "54D2C201E2ABA0DA"
+					type: "advancement"
+					advancement: "minecolonies:minecolonies/place_townhall"
+					criterion: ""
+					icon: { id: "minecolonies:blockhuttownhall" }
 				}
 			]
 			rewards: [

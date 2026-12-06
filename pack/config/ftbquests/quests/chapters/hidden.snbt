@@ -1,0 +1,28 @@
+{
+	id: "110F2A9F093EBC48"
+	group: ""
+	order_index: 99
+	filename: "hidden"
+	icon: { id: "minecraft:barrier" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "218FC4831710956D"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "4759AB0159241FF8"
+					type: "gamestage"
+					stage: "age_1"
+					icon: { id: "minecraft:blast_furnace" }
+				}
+			]
+			rewards: [ ]
+		}
+	]
+	quest_links: [ ]
+	always_invisible: true
+}

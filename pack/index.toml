@@ -94,7 +94,7 @@ hash = "3530c8f0c77c3be8f9fec782a69672c11e2aafe23b82f07419fe364ac62d0e2f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/age_1.snbt"
-hash = "90cf45037e7cbea8e309873e5ec670be2c37a217b53e84a8245acd6227761840"
+hash = "795561c318e9a1683e5c991d62fc4d3c8891ad4640cb30559412744797383188"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/age_2.snbt"
@@ -127,6 +127,10 @@ hash = "8bc747c89858df70b746933f9c0efcda0797d89cf73bf94be948bbc844192f93"
 [[files]]
 file = "config/ftbquests/quests/chapters/age_7_space.snbt"
 hash = "3cc0444f571f3572eea83a91a3a5f047934637d993a60903ce60b425430d9499"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hidden.snbt"
+hash = "dffaef1eb71a8fc8c469dbb76f454f078d1ebbffb449404a029ecfdbbf8d682e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_automation.snbt"
@@ -170,7 +174,7 @@ hash = "de71df2bd6386ce6a9100cd6aaea1f3c2e0c7d4610d5d522e2a58029d667c3b1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7c8b41da3cf1fd48a469ac048b5406b8aea5d684e431be1bf074289a4eda4a1b"
+hash = "b6384f47ee0641b74c46af14f9537d8dca0ac10281ba77caed752cb57bd12fe2"
 
 [[files]]
 file = "config/immersivepetroleum-server.toml"
@@ -178,7 +182,7 @@ hash = "5c3bf9ddd83d8a8ac27b87a2050eba366cb4e73908cdf9c434ef01cbfbf20526"
 
 [[files]]
 file = "config/ingamebugreports-client.toml"
-hash = "00f3e46bdd4f293bc0b5ebb13705d55bfa7d7a2fcddc9965b06fc9b13ed38813"
+hash = "9fc3a5eae700c95ccd85d89a964054ddb742e1515dd48d9233f7e703af857ab0"
 
 [[files]]
 file = "config/jei/jei-client.ini"
@@ -1125,6 +1129,18 @@ file = "kubejs/data/robs_floating_islands/worldgen/placed_feature/tundra_feature
 hash = "f9da0bb6229568a8343d503a50df68ff81b5e70b35be69ac1405f03a5b26f92a"
 
 [[files]]
+file = "kubejs/data/supplementaries/tags/potion/quiver_blacklist.json"
+hash = "a966c895b59b8c03312b1aaa36e65b53e0e628f8719eba88b8eeba1a07848e21"
+
+[[files]]
+file = "kubejs/data/supplementaries/tags/potion/tipped_spikes_blacklist.json"
+hash = "a966c895b59b8c03312b1aaa36e65b53e0e628f8719eba88b8eeba1a07848e21"
+
+[[files]]
+file = "kubejs/data/supplementaries/tags/potion/tipped_spikes_finite_blacklist.json"
+hash = "a966c895b59b8c03312b1aaa36e65b53e0e628f8719eba88b8eeba1a07848e21"
+
+[[files]]
 file = "kubejs/data/terralith/function/toast.mcfunction"
 hash = "de9716d9ad62902757c71780c7bdc12c32c0f09c17c35366b41e5314615bf967"
 
@@ -1310,7 +1326,7 @@ hash = "be71bee640112a7c1f27c4a902a7fa1f4afd6ad2be5a17a2970ae0797b2347f8"
 
 [[files]]
 file = "kubejs/startup_scripts/00_pack_settings.js"
-hash = "fccd93567d33e34495794551c28bc43fed794a24677f26c43bd5077b790494ec"
+hash = "97c75f50ebce65878549df76e2a5e6109bc68885df0eb34bde54ff89356f17df"
 
 [[files]]
 file = "kubejs/startup_scripts/01_progression.js"
@@ -1322,7 +1338,7 @@ hash = "2d2b102f33abf4d8807cdc6c63cc07babd779562f0a6249d1c8bd181e94dc03f"
 
 [[files]]
 file = "kubejs/startup_scripts/03_quest_kits.js"
-hash = "76ad94db94bd4fe1b33cb73578808edaec64ac1acfa7fe658ca2f20e203aec85"
+hash = "3e10a0c935d13d52a41d4cbc475dd4a2a8210f85ac69489d5c667c045c33da93"
 
 [[files]]
 file = "kubejs/startup_scripts/04_hidden_ores.js"
@@ -2466,7 +2482,7 @@ metafile = true
 
 [[files]]
 file = "mods/project-ages-crafting-age-locks.pw.toml"
-hash = "3583dbe2d85d6c258ef59e94a0117c2311358de44eeb936b511809a63750bfd8"
+hash = "0d42886efde46c726db98506f150ce146755c62a2036554c8c94c4ccc9a2f290"
 metafile = true
 
 [[files]]

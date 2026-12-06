@@ -45,6 +45,7 @@ global.QUEST_KITS = {
     "1x handcrafted:oak_chair",
     "1x minecolonies:supplycampdeployer",
     "1x structurize:sceptergold",
+    "advancement:minecolonies:minecolonies/place_townhall",
     "1x minecraft:spyglass"
   ],
   "age_2": [

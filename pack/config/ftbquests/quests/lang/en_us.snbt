@@ -3,6 +3,10 @@
 		"Storage, routers, farms and more machines."
 	]
 	chapter.0CA0FCFCACF0B81F.title: "Automation and Storage"
+	chapter.110F2A9F093EBC48.chapter_subtitle: [
+		"Helper quests nobody sees."
+	]
+	chapter.110F2A9F093EBC48.title: "Hidden"
 	chapter.1773A49080AF0485.chapter_subtitle: [
 		"Guns, missiles and a bunker. All optional."
 	]
@@ -331,7 +335,7 @@
 	]
 	quest.15E62144E3D66E63.title: "The Stronghold"
 	quest.15F7BB5D6F975762.quest_desc: [
-		"MineColonies lets you found a town that colonists build and run. Craft a &6Supply Camp&r and a &6Build Tool&r, place the camp, then build the Town Hall from its chest."
+		"MineColonies lets you found a town that colonists build and run. Craft a &6Supply Camp&r and a &6Build Tool&r and place the camp. Take the &6Town Hall&r from its chest and place it with the Build Tool: that founds your colony."
 	]
 	quest.15F7BB5D6F975762.title: "Found a Colony"
 	quest.164B04FC2C80A341.quest_desc: [
@@ -567,6 +571,10 @@
 		"Its casing is built from calorite. One &6Antimatter Pellet&r goes into the Heart, with the five cores."
 	]
 	quest.20BE51A1CC11930B.title: "Antimatter"
+	quest.218FC4831710956D.quest_desc: [
+		"Opens Age I for worlds from before 0.9.0, whose Stone Age ended differently."
+	]
+	quest.218FC4831710956D.title: "Already in Age I"
 	quest.21C7A1BB2840AE86.quest_desc: [
 		"Islands drift above the land. Some carry camps, shrines or ruins; some only trees."
 	]
@@ -1588,6 +1596,7 @@
 	quest.6BFBC3D0FB2D1743.quest_desc: [
 		"Forge a sword with a &6bronze head&r. Other materials won't count toward the Bronze Age."
 		"Needs a template for the head (see Tool Templates)."
+		"Comes with a &6shield&r for your off hand. It shows only while you block."
 	]
 	quest.6BFBC3D0FB2D1743.title: "Bronze Sword"
 	quest.6C10167A2D8B85E9.quest_desc: [
@@ -1851,6 +1860,7 @@
 	task.444FDFE40A8B91A2.title: "Reach Age IV"
 	task.448DC1DFCF080CCA.title: "Any Artifact"
 	task.46EB50382E2C94BC.title: "Any Supplementaries Squared Block"
+	task.4759AB0159241FF8.title: "Reach Age I: Bronze"
 	task.481E0561C52932FD.title: "Land on Venus"
 	task.4975D380C6C8E128.title: "Reach Age VI"
 	task.4DFD706D0359B361.title: "Defeat Netherite Monstrosity"
@@ -1861,6 +1871,7 @@
 	task.53E0DD757AE3B717.title: "Any Sleeping Bag"
 	task.53FCF8E5B0EBCB09.title: "Any Pickaxe"
 	task.54B07BA9E78D218A.title: "Normal, Hard or Brutal"
+	task.54D2C201E2ABA0DA.title: "Place your Town Hall"
 	task.56FC4A3DCC692C68.title: "Reach Age I"
 	task.580431FB361B467A.title: "Find a floating island"
 	task.58BCAD8EF7C99B16.title: "Enter the Twilight Forest"
