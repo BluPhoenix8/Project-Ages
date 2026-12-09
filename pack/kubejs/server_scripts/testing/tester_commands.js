@@ -11,6 +11,7 @@
 //                               for quests that ask you to get there; kits link to it in chat
 //   /pa find <structure>        go to the dimension a quest's structure is in and locate the nearest one
 //   /pa status [players]        show which ages a player has
+//   /pa ores, /pa plants        hidden ores, and the world reveal's hidden plants next to the plants they look like
 //   /pa dump                    write recipe + progression data for tools/scripts/audit.py
 //
 // Ages are 0-7. Combine with vanilla `/tick sprint 6000` to fast-forward crops and machines.
@@ -75,6 +76,53 @@ function paOreWall(player) {
     player.server.runCommandSilent(`execute in ${dim} run setblock ${bx - fx} ${y} ${bz - fz} minecraft:oak_wall_sign[facing=${back}]{front_text:{messages:['${JSON.stringify(text)}','""','""','""']}} replace`)
   })
   return rows.length
+}
+
+// /pa plants: the world reveal's hidden plants (stages/world_reveal.js) in a row in front of you, each with the plant it
+// looks like right behind it, on its own ground. Until a player's age opens them the front row should look just like
+// the back row (0.9.2: Frostii3604 on live 0.9.1 saw hidden cocoons, shrubs and wild crops as solid squares with
+// Sodium). One plant per stand-in; solid stand-ins (stone, logs, planks) always looked right, seagrass needs water and
+// a two-block plant can't stand alone, so they're left out. Leaves are kept from decaying.
+function paPlantGarden(player) {
+  var level = player.level
+  var STEPS = [[0, 1], [-1, 0], [0, -1], [1, 0]], NAMES = ['south', 'west', 'north', 'east']
+  var d = Math.max(0, NAMES.indexOf(String(player.facing)))
+  var fx = STEPS[d][0], fz = STEPS[d][1], rx = STEPS[(d + 1) % 4][0], rz = STEPS[(d + 1) % 4][1]
+  var bx = Math.floor(player.getX()) + fx * 3, by = Math.floor(player.getY()), bz = Math.floor(player.getZ()) + fz * 3
+  var pairs = []
+  PA_DISGUISES.forEach(dg => {
+    var looks = Block.getBlock(dg[1]).defaultBlockState()
+    if (looks.canOcclude() || !looks.getFluidState().isEmpty()) return
+    var hidden = dg[0].filter(id => String(Block.getId(Block.getBlock(id))) == id
+      && String(Block.getBlock(id).defaultBlockState()).indexOf('half=') < 0)[0]
+    if (hidden) pairs.push([hidden, dg[1], dg[2]])
+  })
+  var dim = String(level.dimension)
+  var run = cmd => player.server.runCommandSilent(`execute in ${dim} run ${cmd}`)
+  var place = (x, y, z, id) => {
+    var keep = String(Block.getBlock(id).defaultBlockState()).indexOf('persistent=') >= 0 ? '[persistent=true]' : ''
+    run(`setblock ${x} ${y} ${z} ${id}${keep} replace`)
+  }
+  var ground = looks => looks == 'minecraft:dead_bush' ? 'minecraft:sand' : looks.indexOf('mushroom') >= 0 ? 'minecraft:podzol' : 'minecraft:grass_block'
+  pairs.forEach((pr, i) => {
+    var x = bx + rx * (i + 1), z = bz + rz * (i + 1)
+    for (var row = 0; row < 2; row++) {   // the hidden one nearer you, the plant it looks like behind it
+      var px = x + fx * row, pz = z + fz * row
+      var g = ground(pr[1])
+      if (g == 'minecraft:sand') run(`setblock ${px} ${by - 2} ${pz} minecraft:sandstone replace`)   // sand over air would fall
+      run(`setblock ${px} ${by - 1} ${pz} ${g} replace`)
+      run(`fill ${px} ${by + 1} ${pz} ${px} ${by + 2} ${pz} minecraft:air replace`)
+      place(px, by, pz, row == 0 ? pr[0] : pr[1])
+    }
+  })
+  // a sign at the start of each row, facing you
+  var rot = [8, 12, 0, 4][d]
+  var sign = (x, z, a, b) => run(`setblock ${x} ${by} ${z} minecraft:oak_sign[rotation=${rot}]{front_text:{messages:['${JSON.stringify(a)}','${JSON.stringify(b)}','""','""']}} replace`)
+  run(`setblock ${bx} ${by - 1} ${bz} minecraft:grass_block replace`)
+  run(`setblock ${bx + fx} ${by - 1} ${bz + fz} minecraft:grass_block replace`)
+  sign(bx, bz, 'Hidden until', 'their age')
+  sign(bx + fx, bz + fz, 'What they', 'look like')
+  return pairs
 }
 
 function paLevel(server, dimId) {
@@ -497,6 +545,11 @@ ServerEvents.commandRegistry(event => {
       reply(ctx, Text.green(`Built ${global.HIDDEN_ORES.length} hidden ores in ${rows} rows in front of you. Try /pa age 0 to 6.`))
       return 1
     })))
+    .then(Commands.literal('plants').executes(ctx => guarded(ctx, () => {
+      const n = paPlantGarden(ctx.source.playerOrException).length
+      reply(ctx, Text.green(`Built ${n} hidden plants, each in front of the plant it looks like. Before Age I they match; /pa age 5 shows them as themselves.`))
+      return 1
+    })))
     .then(Commands.literal('go').then(Commands.argument('place', Arguments.STRING.create(event))
       .suggests((ctx, builder) => { Object.keys(PA_PLACES).forEach(k => builder.suggest(k)); return builder.buildFuture() })
       .executes(ctx => guarded(ctx, () => {
@@ -554,7 +607,7 @@ ServerEvents.commandRegistry(event => {
       }))))
     // Difficulty tiers (stages/tiers.js) at once, without the hour's wait or the danger check: for testing.
     .then(Commands.literal('tier').then(Commands.argument('tier', Arguments.STRING.create(event))
-      .suggests((ctx, builder) => { ['easy', 'normal', 'hard', 'brutal'].forEach(k => builder.suggest(k)); return builder.buildFuture() })
+      .suggests((ctx, builder) => { ['easy', 'normal', 'hard', 'brutal', 'custom'].forEach(k => builder.suggest(k)); return builder.buildFuture() })
       .executes(ctx => guarded(ctx, () => {
         var key = String(Arguments.STRING.getResult(ctx, 'tier'))
         if (key == 'brutal') key = 'hardcore'
@@ -564,7 +617,7 @@ ServerEvents.commandRegistry(event => {
         paSetTier(player, key)
         player.persistentData.putBoolean('pa_tier_picked', true)
         player.persistentData.remove('pa_tier_since')
-        player.tell(paTierLine(key))
+        player.tell(paTierLine(key, key == 'custom' ? paCustomOf(player) : null))
         return 1
       }))))
     .then(Commands.literal('kit').then(forAge(doKit)))

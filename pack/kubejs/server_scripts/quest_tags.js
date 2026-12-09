@@ -13,4 +13,7 @@ ServerEvents.tags('item', event => {
   event.add('projectages:quest/artifacts', /^artifacts:/) // found, not made: all of them
   add('projectages:quest/sleeping_bags', /^comforts:sleeping_bag_/) // 0.6.0
   add('projectages:quest/suppsquared', /^suppsquared:/) // 0.6.0
+  // Found a Colony: a Supply Camp or a Supply Ship both start a colony (owner, 2026-12-08: "There's also a supply
+  // ship that people could use if they wanted to use that instead. So, maybe be a little bit more inclusive").
+  event.add('projectages:quest/colony_starters', ['minecolonies:supplycampdeployer', 'minecolonies:supplychestdeployer'])
 })

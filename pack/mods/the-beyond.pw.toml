@@ -1,13 +1,13 @@
 name = "The Beyond"
-filename = "the_beyond-1.0.1.jar"
+filename = "the_beyond-1.0.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8b6dba68ae4cfb32e364daef3df4023ff56db495"
+hash = "7607410d4eff1df05f1754dbb425ed73633b3b61"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9274055
+file-id = 10096320
 project-id = 658435

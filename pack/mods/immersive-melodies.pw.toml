@@ -1,13 +1,13 @@
 name = "Immersive Melodies"
-filename = "immersive_melodies-neoforge-0.8.5-1.21.1.jar"
+filename = "immersive_melodies-neoforge-0.8.6-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "dfd9542e45b88bdeec1e54a47f38032d822434d0"
+hash = "96d18828fa90ee94d7befcd688d496dc3662896f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9866555
+file-id = 10061556
 project-id = 904471

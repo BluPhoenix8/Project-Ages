@@ -254,6 +254,7 @@ global.QUEST_KITS = {
     "1x netherdepthsupgrade:lava_fishing_rod"
   ],
   "side_staying_alive": [
+    "stage:first_boil",
     "1x toughasnails:rain_collector",
     "1x toughasnails:water_purifier",
     "1x toughasnails:empty_leather_canteen",

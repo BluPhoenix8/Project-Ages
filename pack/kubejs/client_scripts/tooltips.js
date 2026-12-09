@@ -75,7 +75,8 @@ ItemEvents.modifyTooltips(event => {
   event.add('kubejs:plant_fibre', Text.gray('Cut grass or ferns with a Flint Knife to gather.'))
   event.add('kubejs:flint_hatchet', Text.gray('Chops logs. Fragile: carry spare flint.'))
   event.add('minecraft:gravel', Text.gray('Dig it by hand: sometimes it gives flint.'))
-  event.add('minecraft:campfire', Text.gray('Cooks food. Fire sticks light it.'))
+  event.add('minecraft:campfire', Text.gray('Cooks food, boils water. Fire sticks light it.'))
+  // 0.9.2: every drink's water, and "boil it" on river and swamp water, are in Project Ages: Core (client.DrinkTooltips).
   event.add('fairylights:skull_light', Text.gray('Craft it with a dye to colour it.'))
   // Ballistix can't launch from an assembled airship (the missile stays in the ship's own space).
   ;['ballistix:launcherplatformtier1', 'ballistix:launcherplatformtier2', 'ballistix:launcherplatformtier3', 'ballistix:vls']

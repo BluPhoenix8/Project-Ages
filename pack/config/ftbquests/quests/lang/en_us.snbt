@@ -87,6 +87,7 @@
 	image.41F28F8039C12291.title: "&eNormal"
 	image.46E963BD65FA071C.title: "&5Injuries"
 	image.4968D80B7EA44B55.title: "&cTemperature"
+	image.59DE63C1A14E4B6E.title: "&bCustom"
 	image.5A22E25E79218139.title: "&aEasy"
 	quest.00290FCD9C3AD19F.quest_desc: [
 		"Built from magebloom, it's the ritual workbench. Set it on an &5Arcane Core&r, surround it with &5Arcane Pedestals&r, and it combines what's on the pedestals with the item in its hands."
@@ -216,6 +217,7 @@
 	quest.0AE3E371D3C64E69.quest_desc: [
 		"A &ewater purifier&r cleans river and lake water. Put in a bottle or a canteen of water and a filter:"
 		"grass, paper, gravel, sand or charcoal. Purified water also makes juice."
+		"Its water is &efiltered&r: a drink of it gives one drop more water than boiled water. A canteen keeps what it held."
 	]
 	quest.0AE3E371D3C64E69.title: "&eClean Water"
 	quest.0B488AF2372EEEB2.quest_desc: [
@@ -335,7 +337,7 @@
 	]
 	quest.15E62144E3D66E63.title: "The Stronghold"
 	quest.15F7BB5D6F975762.quest_desc: [
-		"MineColonies lets you found a town that colonists build and run. Craft a &6Supply Camp&r and a &6Build Tool&r and place the camp. Take the &6Town Hall&r from its chest and place it with the Build Tool: that founds your colony."
+		"MineColonies lets you found a town that colonists build and run. Craft a &6Supply Camp&r (or a &6Supply Ship&r, to start on the water) and a &6Build Tool&r and place it. Take the &6Town Hall&r from its chest and place it with the Build Tool: that founds your colony."
 	]
 	quest.15F7BB5D6F975762.title: "Found a Colony"
 	quest.164B04FC2C80A341.quest_desc: [
@@ -533,7 +535,7 @@
 	]
 	quest.1E3CF1A91B0BE20C.title: "Refined"
 	quest.1EF35E10000B41F4.quest_desc: [
-		"&cHard&r and &5Brutal&r feel the weather. Snow, ice, nights and high places chill you; deserts, the Nether and lava heat you up. Too cold or too hot and you start to hurt."
+		"&cHard&r and &5Brutal&r feel the weather. Snow, ice, nights and high places chill you; deserts, the Nether and lava heat you up, and right next to &clava&r you overheat fast. Too cold or too hot and you start to hurt."
 		"A fire, a campfire or a lantern warms you. Dress for where you're going."
 	]
 	quest.1EF35E10000B41F4.title: "&cTemperature"
@@ -901,6 +903,15 @@
 		"Three clay make a bucket. Fire it in your kiln or a furnace: it carries water and milk, but lava cracks it."
 	]
 	quest.3B8991FAC0908683.title: "Clay Bucket"
+	quest.3BEFC84EBE47E0DD.quest_desc: [
+		"&bYour own mix&r: switch water, temperature, a tougher world and injuries on or off."
+		"Each adds quest XP to Easy's &b80%&r: water &b+20%&r, temperature &b+15%&r, a tougher world &b+10%&r, injuries &b+25%&r. All four pay &b150%&r, without Brutal's Elites."
+		"Its quests are in &eStaying Alive&r, under Side Paths."
+		""
+		"Click the check mark to pick your switches. You can change once an hour, not in a fight."
+		"A quest pays XP at the difficulty you were on when you finished it."
+	]
+	quest.3BEFC84EBE47E0DD.title: "&bCustom"
 	quest.3C3E90E26F21202A.quest_desc: [
 		"A &6Bone Club&r hits hard and slow; a &6Bone Spear&r is quicker. Both are made on the stump."
 	]
@@ -1351,7 +1362,9 @@
 	quest.5AAD19894BE4B57F.quest_desc: [
 		"Your &ewater bar&r sits beside your food. Let it run dry and you start to hurt."
 		"Drink by sneaking and right-clicking water with an empty hand, or fill a canteen."
-		"River and lake water can make you sick. Rain and purified water are clean."
+		"River and lake water can make you sick: boil it first. Rain and purified water are clean, and so is water in caves and on mountain peaks; swamp water is dirty."
+		"Teas, juices, ciders and milk quench thirst too: a tooltip says how much. Heat makes you thirsty faster."
+		"[\"Drink the rain: look up and hold \",{\"keybind\":\"key.sneak\",\"color\":\"yellow\"},\" while you press \",{\"keybind\":\"key.use\",\"color\":\"yellow\"},\".\"]"
 	]
 	quest.5AAD19894BE4B57F.title: "&eThirst"
 	quest.5BDAFE3FC9A83E4A.quest_desc: [
@@ -1375,6 +1388,11 @@
 		"A &6Chemical Injection Chamber&r with hydrogen chloride gets four shards from each ore."
 	]
 	quest.5D111D846D996CC1.title: "Quadruple Your Ore"
+	quest.5D751BA8BFCCEBF1.quest_desc: [
+		"Boiling makes river and lake water safe, and all it needs is a fire. A furnace boils bottles too."
+		"[\"Hold a canteen or bottle of water and press \",{\"keybind\":\"key.use\",\"color\":\"yellow\"},\" on a lit campfire: 20 seconds later it comes off clean.\"]"
+	]
+	quest.5D751BA8BFCCEBF1.title: "&eBoil Water"
 	quest.5D8BC9702BBC578E.quest_desc: [
 		"Uranium ore sits deep underground. Handle it with care: Mekanism tracks radiation."
 	]
@@ -1460,7 +1478,7 @@
 	quest.633660D1F594DC54.title: "Deep Diving"
 	quest.637E4F714C79BB04.quest_desc: [
 		"&cThirst and temperature&r: dress for the cold and the heat."
-		"Food runs out faster, monsters hit harder, and health only comes back with full water."
+		"Food and water run out faster, monsters hit harder, and health only comes back with full water."
 		"Monsters near you are tougher, and dirty water makes you sick."
 		"Quests pay &c125%&r of their XP."
 		"Its quests are in &eStaying Alive&r, under Side Paths."
@@ -1826,6 +1844,7 @@
 	task.0812F53C230E212A.title: "Find a mineshaft"
 	task.088C398ACF57F6B0.title: "Forge all five bronze tools"
 	task.08BC837913029E60.title: "Pickaxe with a bronze head"
+	task.08E0C688A0482A72.title: "Supply Camp or Supply Ship"
 	task.10B2073A36B0AFAD.title: "Land on Mars"
 	task.10D00AF8914DF848.title: "Find a jungle temple"
 	task.1285BBE70D9A5E54.title: "Defeat the Super Golem"
@@ -1855,7 +1874,8 @@
 	task.38BC3B0224CD2A0A.title: "Find a Nether fortress"
 	task.3AB65B50833DB9A5.title: "Enter the Otherside"
 	task.3B6FE89CFD72CC65.title: "Defeat Ancient Remnant"
-	task.3FA14161B39E8F1A.title: "Brutal"
+	task.3B76BE0C0645C11B.title: "Put water on a lit campfire"
+	task.3FA14161B39E8F1A.title: "Brutal, or Custom with injuries"
 	task.424D70284D6181EE.title: "Defeat the Super Lunarian"
 	task.444FDFE40A8B91A2.title: "Reach Age IV"
 	task.448DC1DFCF080CCA.title: "Any Artifact"
@@ -1870,7 +1890,7 @@
 	task.53CEC5EA29703D72.title: "Any Macaw's Block"
 	task.53E0DD757AE3B717.title: "Any Sleeping Bag"
 	task.53FCF8E5B0EBCB09.title: "Any Pickaxe"
-	task.54B07BA9E78D218A.title: "Normal, Hard or Brutal"
+	task.54B07BA9E78D218A.title: "Normal, Hard, Brutal or Custom with water"
 	task.54D2C201E2ABA0DA.title: "Place your Town Hall"
 	task.56FC4A3DCC692C68.title: "Reach Age I"
 	task.580431FB361B467A.title: "Find a floating island"
@@ -1888,7 +1908,7 @@
 	task.6EA9172E71E20828.title: "Craft Fiber Torches"
 	task.6FBE15179EDA41D2.title: "Any Jetpack (start with Wood)"
 	task.71212A5951C5FF7A.title: "Fully charged HV Capacitor"
-	task.72705B70077AC5A1.title: "Hard or Brutal"
+	task.72705B70077AC5A1.title: "Hard, Brutal or Custom with temperature"
 	task.73560D74BA913956.title: "Defeat the Super Mogler"
 	task.74910642D14B5378.title: "Defeat Ender Guardian"
 	task.78B4EE7B9FA34642.title: "Any Tin Ingot"

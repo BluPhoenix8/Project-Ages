@@ -1,13 +1,13 @@
 name = "Punchy! - First person animations"
-filename = "punchy-3.2b-neoforge-1.21.1.jar"
+filename = "punchy-3.2c-neoforge-1.21.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "a334fcb563a4a6a283305669ba5c9e8fbc7f6764"
+hash = "531ec97da41bab8212ba3dbae4525bfea9e908be"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9575845
+file-id = 10142462
 project-id = 1374153

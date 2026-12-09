@@ -592,7 +592,8 @@
 				{
 					id: "08E0C688A0482A72"
 					type: "item"
-					item: { count: 1, id: "minecolonies:supplycampdeployer" }
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/colony_starters)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "minecolonies:supplycampdeployer" }
 				}
 				{
 					id: "1F097B3404BAD6A6"

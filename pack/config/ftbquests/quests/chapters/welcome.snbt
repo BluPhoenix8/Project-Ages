@@ -33,7 +33,7 @@
 		}
 		{
 			id: "06EA7CFBE3828E05"
-			x: -2.7d
+			x: -3.6d
 			y: 2.2d
 			shape: "diamond"
 			tasks: [
@@ -61,7 +61,7 @@
 		}
 		{
 			id: "5EB34E6A592564C4"
-			x: -0.9d
+			x: -1.8d
 			y: 2.2d
 			shape: "diamond"
 			tasks: [
@@ -89,7 +89,7 @@
 		}
 		{
 			id: "637E4F714C79BB04"
-			x: 0.9d
+			x: 0.0d
 			y: 2.2d
 			shape: "diamond"
 			tasks: [
@@ -117,7 +117,7 @@
 		}
 		{
 			id: "5970ACFAE86D7CBC"
-			x: 2.7d
+			x: 1.8d
 			y: 2.2d
 			shape: "diamond"
 			tasks: [
@@ -140,6 +140,34 @@
 			can_repeat: true
 			icon: {
 				id: "firstaid:bandage"
+			}
+			disable_toast: true
+		}
+		{
+			id: "3BEFC84EBE47E0DD"
+			x: 3.6d
+			y: 2.2d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "26E4A55873E91159"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1EDB34546B30E848"
+					type: "command"
+					command: "/tier custom"
+					elevate_perms: false
+					silent: true
+					auto: "invisible"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			icon: {
+				id: "pneumaticcraft:compressed_iron_gear"
 			}
 			disable_toast: true
 		}
@@ -166,7 +194,7 @@
 		}
 		{
 			id: "5A22E25E79218139"
-			x: -2.7d
+			x: -3.6d
 			y: 2.95d
 			width: 1.7d
 			height: 0.3d
@@ -184,7 +212,7 @@
 		}
 		{
 			id: "41F28F8039C12291"
-			x: -0.9d
+			x: -1.8d
 			y: 2.95d
 			width: 1.7d
 			height: 0.3d
@@ -202,7 +230,7 @@
 		}
 		{
 			id: "2CB0F5F7EA8AF31C"
-			x: 0.9d
+			x: 0.0d
 			y: 2.95d
 			width: 1.7d
 			height: 0.3d
@@ -220,7 +248,25 @@
 		}
 		{
 			id: "337CB0793171CEC4"
-			x: 2.7d
+			x: 1.8d
+			y: 2.95d
+			width: 1.7d
+			height: 0.3d
+			rotation: 0.0d
+			image: "projectages:textures/quest/blank.png"
+			order: 0
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "59DE63C1A14E4B6E"
+			x: 3.6d
 			y: 2.95d
 			width: 1.7d
 			height: 0.3d

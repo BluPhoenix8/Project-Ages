@@ -74,6 +74,21 @@ ServerEvents.recipes(event => {
   // Bronze: one copper and one tin make two bronze blend; the Bloomery turns blend into bronze.
   event.shapeless('2x kubejs:bronze_blend', ['#c:ingots/copper', '#c:ingots/tin']).id('kubejs:age1/bronze_blend')
   event.blasting('mekanism:ingot_bronze', 'kubejs:bronze_blend').xp(0.3).id('kubejs:age1/bronze_ingot')
+  // A Silent Gear bronze ingot found anyway turns into the pack's (see the tags below).
+  event.shapeless('mekanism:ingot_bronze', ['silentgear:bronze_ingot']).id('kubejs:age1/silentgear_bronze')
+})
+
+// Silent Gear's own bronze ingot has no recipe (Silent Gear adds the item, never a way to make it), so it was a
+// bronze nobody could make. The pack's bronze is Mekanism's, and Silent Gear's bronze tools take it (their material
+// reads #c:ingots/bronze). Its ingot leaves the bronze tag and JEI (owner, 2026-12-08: "go ahead and hide the
+// silent gear bronze ingot entirely"; JEI showed it in every 'any bronze' slot, Mekanism's block recipe looked like
+// 8 of it around 1 Mekanism ingot).
+ServerEvents.tags('item', event => {
+  event.remove('c:ingots/bronze', 'silentgear:bronze_ingot')
+})
+
+RecipeViewerEvents.removeEntriesCompletely('item', event => {
+  event.remove('silentgear:bronze_ingot')
 })
 
 // ---------------------------------------------------------------- the gate
