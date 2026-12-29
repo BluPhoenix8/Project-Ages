@@ -80,6 +80,22 @@ ServerEvents.recipes(event => {
   }).id('kubejs:age7/sps_casing')
 })
 
+// The dungeons save every boss with 250 health, but these three spawn with their kind's normal health (20, 26 and
+// 40): Ad Astra's mobs don't keep the saved number. Only a boss that is still short of it is set and healed, so a hurt
+// boss doesn't heal when its area loads again, and bosses already standing in a world get it, too.
+const SPACE_BOSS_HEALTH = 250
+;['ad_astra:corrupted_lunarian', 'ad_astra:martian_raptor', 'ad_astra:zombified_mogler'].forEach(type => {
+  EntityEvents.spawned(type, event => {
+    const entity = event.entity
+    const table = entity.getLootTable()
+    const boss = table ? SPACE_BOSSES[String(table.location())] : null
+    if (!boss || String(entity.level.dimension) != `ad_astra:${boss.planet}`) return
+    if (entity.getAttributeBaseValue('minecraft:generic.max_health') >= SPACE_BOSS_HEALTH) return
+    entity.setMaxHealth(SPACE_BOSS_HEALTH)
+    entity.setHealth(entity.getMaxHealth())
+  })
+})
+
 EntityEvents.death(event => {
   const entity = event.entity
   const dim = String(entity.level.dimension)

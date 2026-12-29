@@ -33,6 +33,7 @@ const $PaChopList = Java.loadClass('java.util.List')
 const $PaChopRegistry = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 const $PaChopRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
 const $PaChopBlock = Java.loadClass('net.minecraft.world.level.block.Block')
+const $PaChopAges = Java.loadClass('net.cobaltforge.projectages.craftlocks.MachineAgeLocks')
 // A chop takes as long as mining a block this hard: about 3 seconds with a flint hatchet.
 const PA_CHOP_EFFORT = 4
 // Chops in progress: "<player id>|<block position>" -> progress, crack stage, last tick.
@@ -60,6 +61,8 @@ function paChopPlanks(level, logId) {
   logId = String(logId)
   if (logId in paChopPlankCache) return paChopPlankCache[logId]
   var plank = null
+  // Asked for nobody: plank recipes open at Age I, and a player's own clicks leave out what their age hasn't yet.
+  var before = $PaChopAges.enter(null)
   try {
     var input = $PaChopInput.of(1, 1, $PaChopList.of(Item.of(logId)))
     var found = level.getServer().getRecipeManager().getRecipesFor($PaChopRecipeType.CRAFTING, input, level)
@@ -70,6 +73,8 @@ function paChopPlanks(level, logId) {
   } catch (e) {
     console.error(`Chopping block: no plank lookup for ${logId}: ${e}`)
     return null
+  } finally {
+    $PaChopAges.leave(before)
   }
   paChopPlankCache[logId] = plank
   return plank
@@ -123,6 +128,8 @@ function paChopFinish(player, level, pos) {
 function paChopTick(event, player) {
   var at = event.getPosition()
   if (!at.isPresent()) return
+  // A Silent Gear axe without a cutting material has no speed at all (NaN): that must not stop the server.
+  if (!(event.getOriginalSpeed() > 0)) return
   var pos = at.get()
   var server = player.getServer()
   var now = server.getTickCount()

@@ -1,12 +1,12 @@
 name = "Project Ages"
 author = "BluPhoenix8"
-version = "0.9.3"
+version = "0.9.3.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e0b4ece65f9ea3f8e31c31f08c1a9eacad2406949b0b248ed858f097fcdedd32"
+hash = "3b8a8e503dfaeaa4410c5d47b08ef553308a48c509fe644f96b11eb238f6524c"
 
 [versions]
 minecraft = "1.21.1"

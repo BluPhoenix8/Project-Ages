@@ -194,7 +194,7 @@ hash = "5c3bf9ddd83d8a8ac27b87a2050eba366cb4e73908cdf9c434ef01cbfbf20526"
 
 [[files]]
 file = "config/ingamebugreports-client.toml"
-hash = "92a8ab04d13d206bf756de96c4db97dee36d7083c3e61c6ac17843e1b052a420"
+hash = "3b5d96304cbad57eea4f2954f6935f1021a503e8db20e6a880a5b13b0bf5bc3e"
 
 [[files]]
 file = "config/jei/jei-client.ini"
@@ -1234,7 +1234,7 @@ hash = "a6ef4c5e1130069c9679018e4c0c2e49b97d8ee7e609db3abe9a4e9d3eeeccca"
 
 [[files]]
 file = "kubejs/server_scripts/age7.js"
-hash = "b5c7d4aa194e1b64b8f9750ed5020e0a4f0066d182c870b52ceeb83349538d39"
+hash = "fd0c709a24638ad14a23990b7a8ab3a36a8ac2cfa32584ab4fa4841a64145d5f"
 
 [[files]]
 file = "kubejs/server_scripts/age_links.js"
@@ -1402,7 +1402,7 @@ hash = "be71bee640112a7c1f27c4a902a7fa1f4afd6ad2be5a17a2970ae0797b2347f8"
 
 [[files]]
 file = "kubejs/startup_scripts/00_pack_settings.js"
-hash = "5e20ca5dfff188f14267ed892c13e30f3283ef7ea93b2578a6f54692e64cb748"
+hash = "035743a794b18a6f29864a66218c5151a26adc1424e5b88568360b9a14a57c2b"
 
 [[files]]
 file = "kubejs/startup_scripts/01_progression.js"
@@ -1458,7 +1458,7 @@ hash = "b54af7523ec89983320491001e1b0d46c3a3bb28dabaa95acfd4aa68f6818802"
 
 [[files]]
 file = "kubejs/startup_scripts/chopping_block.js"
-hash = "af0f5ef4dbc30191c2e6298133a39a9581f21781d760eac18e4b606f167a6a22"
+hash = "c91c0a120f889b77fec3018c3e207b5bcdeb6b9f965e85b0bf0a407c163ae5fc"
 
 [[files]]
 file = "kubejs/startup_scripts/horse_powered_removed.js"
