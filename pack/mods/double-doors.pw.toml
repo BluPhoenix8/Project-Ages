@@ -1,13 +1,13 @@
 name = "Double Doors"
-filename = "doubledoors-1.21.1-7.5.jar"
+filename = "doubledoors-1.21.1-7.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f9606649ffaca37ef3e8432b9fa29e314ebe0eb8"
+hash = "23dec7ba8dadfc9fe4a8960584cb1d21c7099b67"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9255519
+file-id = 10510822
 project-id = 348831

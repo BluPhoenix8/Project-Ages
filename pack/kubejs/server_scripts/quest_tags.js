@@ -16,4 +16,21 @@ ServerEvents.tags('item', event => {
   // Found a Colony: a Supply Camp or a Supply Ship both start a colony (owner, 2026-12-08: "There's also a supply
   // ship that people could use if they wanted to use that instead. So, maybe be a little bit more inclusive").
   event.add('projectages:quest/colony_starters', ['minecolonies:supplycampdeployer', 'minecolonies:supplychestdeployer'])
+  // Chisels & Bits (0.9.3, Hearth and Home): any of Age II's chisels counts.
+  event.add('projectages:quest/metal_chisels', /^chiselsandbits:chisel_(iron|gold|diamond)$/)
+  // Star Worm Equestrian (0.9.3, chapter "In the Saddle"): any style or color counts.
+  const horse = {
+    bridles: /^swem:(western|english|adventure)_bridle(_|$)/,
+    blankets: /^swem:(western|english|adventure)_blanket(_|$)/,
+    saddles: /^swem:(western|english|adventure)_saddle(_|$)/,
+    girth_straps: /^swem:(western|english|adventure)_girth_strap(_|$)/,
+    breast_collars: /^swem:(western|english|adventure)_breast_collar(_|$)/,
+    leg_wraps: /^swem:(western|english|adventure)_leg_wraps(_|$)/,
+    saddle_bags: /^swem:saddle_bag_/,
+    halters: /^swcore:halter_/,
+    water: /^swcore:trough_water_(full|half|quarter)$/,
+    feed: /^swcore:trough_feed_(full|half|quarter)$/,
+    stalls: /^swem:([a-z_]+_stall_(horse|care)|pop_up_stall_[a-z_]+)$/
+  }
+  Object.keys(horse).forEach(k => event.add('projectages:quest/horse_' + k, horse[k]))
 })

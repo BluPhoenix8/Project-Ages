@@ -1,0 +1,57 @@
+# || =========== [Server Admin] =========== ||
+[server_admin]
+	# || Enable Coat Cycling (via lapis lazuli and redstone)?
+	# || On a horse with genetics, one use rerolls its genetics for good, so its coat can never be gotten back.
+	# || Turn this off on multiplayer servers, and on any server with an economy.
+	allowCoatCycling = true
+	# || Can Secret Coats be obtained via Secret Items? (Default = True = Yes)
+	# || Do not enable if the server is multiplayer and has an economy.
+	allowSecretCoats = true
+	# || List of coats ids that should not be obtainable
+	# || Example: ["swem:salamarty_arishant_cytris", "swem:mr_ed", "swem:joey_this_esme", "swem:delta_malli"]
+	blacklistedCoatIds = []
+	# || Should the perks provided by the Amethyst Armor (excluding Amethyst Riding Boots) be disabled?
+	disableAmethystPerks = false
+	# || Should winged horses fly without the requirement of Amethyst Horse Armor?
+	wingedHorseFly = false
+
+# || =========== [Riding Gear] =========== ||
+[riding_gear]
+	# || How much lifesteal should the Netherite+ Riding Boots give, as a percentage of damage dealt?
+	# Default: 5
+	# Range: 0 ~ 100
+	lifesteal = 5
+
+# || =========== [NPC Riders] =========== ||
+[npc_riders]
+	# || How close (in blocks) a horse ridden by an NPC (Recruits, MCA, etc.) gets to its
+	# || follow target before it stops and drops back to a walk.
+	# Default: 5.0
+	# Range: 1.0 ~ 64.0
+	npcRiderStopDistance = 5.0
+	# || At or under this distance (in blocks) an NPC-ridden horse follows at a canter.
+	# Default: 12.0
+	# Range: 2.0 ~ 128.0
+	npcRiderCanterDistance = 12.0
+	# || At or over this distance (in blocks) an NPC-ridden horse follows at an extended canter.
+	# || Between the canter and extended-canter distances the horse keeps whatever gait it is in.
+	# Default: 24.0
+	# Range: 4.0 ~ 256.0
+	npcRiderExtCanterDistance = 24.0
+
+# || =========== [Tack Dependencies] =========== ||
+[tack_dependencies]
+	# || Is the Bridle slot required before equipping a Blanket? (Default = True = Yes)
+	needBridle = true
+	# || Is the Blanket slot required before equipping a Saddle? (Default = True = Yes)
+	needBlanket = true
+	# || Is the Saddle slot required before equipping the Girth Strap,  Breast Collar, and/or Saddlebag? (Default = True = Yes)
+	needSaddle = true
+	# || The Rider and Saddle should fall off if there is no Girth Strap equipped. (Default = True = Yes)
+	needGirthStrap = true
+	# || Are all Tack slots required before equipping Horse Armor? (Default = True = Yes)
+	needAll = false
+	# || The Bridle is needed to steer the horse. (If disabled, you would still need a saddle). (Default = True = Yes)
+	needBridleToSteer = true
+	# || Does a horse need a Driving Harness on to be hitched to a cart? (Default = True = Yes)
+	needHarnessToHitch = true

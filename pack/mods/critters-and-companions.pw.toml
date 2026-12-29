@@ -1,13 +1,13 @@
 name = "Critters and Companions"
-filename = "crittersandcompanions-neoforge-1.21.1-2.7.0.jar"
+filename = "crittersandcompanions-neoforge-1.21.1-2.7.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "957286bd79fd0b735c2e9619a249dde77292ca06"
+hash = "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8646976
+file-id = 10169585
 project-id = 574913

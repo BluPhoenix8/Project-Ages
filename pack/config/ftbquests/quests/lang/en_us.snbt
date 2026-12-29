@@ -27,6 +27,10 @@
 		"Clay, charcoal, copper and tin."
 	]
 	chapter.21FEC47023D8512C.title: "Age I: Bronze"
+	chapter.25E88DA7455284DD.chapter_subtitle: [
+		"Tame a wild horse, dress it, ride it, and one day fly."
+	]
+	chapter.25E88DA7455284DD.title: "In the Saddle"
 	chapter.276685463B1D51B3.chapter_subtitle: [
 		"Build it, furnish it, live in it."
 	]
@@ -99,7 +103,7 @@
 	]
 	quest.00CD799A2EF4BDAB.title: "Big Cannons"
 	quest.00E80F8DFD9200CA.quest_desc: [
-		"Two logs and a stroke of the hatchet make a &6Chopping Block&r: a low stump for splitting logs into planks."
+		"Craft two logs with your Flint Hatchet to make a &6Chopping Block&r. You keep the hatchet. Right-click a log onto the block, then hold left-click with the hatchet to split it into four planks."
 	]
 	quest.00E80F8DFD9200CA.title: "Chopping Block"
 	quest.00F0620F17C43775.quest_desc: [
@@ -167,7 +171,7 @@
 	]
 	quest.05C8F4674A7AA7A4.title: "Fissile Fuel"
 	quest.060D38B6E73D256D.quest_desc: [
-		"&bSupplementaries Squared&r: gold candle holders, item shelves, plaques, metal frames and wattle and daub, to finish a room."
+		"&bSupplementaries Squared&r: item shelves, plaques, colored sacks and wattle and daub, to finish a room."
 	]
 	quest.060D38B6E73D256D.title: "More Odds and Ends"
 	quest.06B5182BA8ADB216.quest_desc: [
@@ -268,6 +272,10 @@
 		"Load a &6powder charge&r and then a &6solid shot&r. Stand well back."
 	]
 	quest.1183D1D2517406B1.title: "Ammunition"
+	quest.118F9B9BD1B87CDE.quest_desc: [
+		"Add a &6breast collar&r and &6leg wraps&r, in any style. Mix Western, English and Adventure tack however you like."
+	]
+	quest.118F9B9BD1B87CDE.title: "The Full Set"
 	quest.12A9639E703E4913.quest_desc: [
 		"You have bronze and you're stable. Now the world shows something stranger: &5magic&r."
 		""
@@ -287,6 +295,16 @@
 		"Liveroot + raw iron + a gold nugget make Raw Ironwood; smelt it into ingots."
 	]
 	quest.12BC96441D1CC7EE.title: "Ironwood"
+	quest.12F1F072AEE6AF1A.quest_desc: [
+		"Bigger horses with their own coats roam the wild. Here's how to tame, ride and care for one."
+		"Your old horses, donkeys and mules stay just as they are."
+	]
+	quest.12F1F072AEE6AF1A.title: "In the Saddle"
+	quest.12F39BAB40766096.quest_desc: [
+		"Your horse gets thirsty. A &6water trough&r near its stall lets it drink by itself, and rain fills one left outside."
+		"Too thirsty or hungry, and it won't run."
+	]
+	quest.12F39BAB40766096.title: "Water First"
 	quest.12F95B5AD4D2F5A4.quest_desc: [
 		"Copper and zinc mixed in a &6heated&r basin. Zinc ore sits deep underground."
 		"&bMaking brass unlocks Create Aeronautics: airships.&r"
@@ -539,6 +557,10 @@
 		"A fire, a campfire or a lantern warms you. Dress for where you're going."
 	]
 	quest.1EF35E10000B41F4.title: "&cTemperature"
+	quest.1F2ED9CED4965A36.quest_desc: [
+		"Chisels wear out. One of &6iron&r, &6gold&r or &6diamond&r is made the same way as the stone one."
+	]
+	quest.1F2ED9CED4965A36.title: "A Better Chisel"
 	quest.1F315BA02428BAD0.quest_desc: [
 		"Compact Machines fit a whole room inside one block. The Personal Shrinking Device takes you in."
 	]
@@ -626,6 +648,11 @@
 		"&b[Let's Do] Farm and Charm&r: feeding troughs, water sprinklers, scarecrows and carts, and Farmhouse cooking. It shares Farmer's Delight's tomatoes, onions and bacon."
 	]
 	quest.24961FD202E322A0.title: "Feeding Time"
+	quest.24DD77C5D1E5BACE.quest_desc: [
+		"[\"Horses get dirty. Hold a brush and press \",{\"keybind\":\"key.use\",\"color\":\"yellow\"},\" on yours to clean it.\"]"
+		"A clean, fed horse with daylight and company is a happy one."
+	]
+	quest.24DD77C5D1E5BACE.title: "Clean and Shiny"
 	quest.2577AA63A9366708.quest_desc: [
 		"Finds any biome by name. Pick one and follow the needle. Its compass needs iron (Age II)."
 	]
@@ -639,10 +666,6 @@
 		"Plant it. It grows slowly, so plant as many as you find."
 	]
 	quest.25BBEB1E305FD0AC.title: "Magebloom"
-	quest.2616D2D6A8C17641.quest_desc: [
-		"&bUntitled Duck Mod&r: ducks and geese along rivers and swamps. They swim, lay eggs and drop feathers."
-	]
-	quest.2616D2D6A8C17641.title: "Ducks and Geese"
 	quest.2644B3458F4AA0C2.quest_desc: [
 		"Copper ore is common near the surface. Smelt the raw copper in the Bloomery."
 	]
@@ -812,6 +835,16 @@
 		"Aquaculture adds new fish, rods and lures. Make an &6iron fishing rod&r and try the rivers and the sea."
 	]
 	quest.32DA4CCC37AC74D3.title: "Gone Fishing"
+	quest.32E67401C3F84683.quest_desc: [
+		"[\"A horse is dressed in order: bridle, blanket, saddle, girth strap. Hold each and press \",{\"keybind\":\"key.use\",\"color\":\"yellow\"},\" on your horse.\"]"
+		"Without a bridle you can't steer. Leather strips come from leather and shears."
+	]
+	quest.32E67401C3F84683.title: "Bridle and Blanket"
+	quest.32FBFF732A112CBD.quest_desc: [
+		"Horse armor is made in steps: leather, then cloth, then &6iron&r."
+		"[\"It fits over any tack, but not over a pasture blanket. Press \",{\"keybind\":\"key.use\",\"color\":\"yellow\"},\" on your horse with it, then put it in the armor slot.\"]"
+	]
+	quest.32FBFF732A112CBD.title: "Warhorse"
 	quest.331BD17E920F4494.quest_desc: [
 		"Hold it at night to find rock crystals underground and places rich in starlight."
 	]
@@ -828,6 +861,10 @@
 		"Astral Sorcery's own crafting table. It draws on starlight, so build it under the night sky."
 	]
 	quest.3386493D005C30BF.title: "Starlit Crafting"
+	quest.3390DB51C8BD468C.quest_desc: [
+		"[\"A saddlebag goes on after the saddle. \",{\"keybind\":\"key.swem.horse.toggle_saddlebag_and_bedroll\",\"color\":\"yellow\"},\" opens it while you ride.\"]"
+	]
+	quest.3390DB51C8BD468C.title: "Room for More"
 	quest.33B6F34E45982F91.quest_desc: [
 		"Venus's metal: the Tier 4 rocket, Mekanism's fusion reactor and its SPS."
 	]
@@ -844,6 +881,18 @@
 		"You've walked every path of magic in the pack."
 	]
 	quest.350E6447630D3B45.title: "Master of Magic"
+	quest.356032B607D142BA.quest_desc: [
+		"Carve any block into any shape. A &6Stone Chisel&r is a stick with stone beside it."
+		"[\"Chisel in hand, press \",{\"keybind\":\"key.attack\",\"color\":\"yellow\"},\" on a block to take bits off. Press \",{\"keybind\":\"mod.chiselsandbits.keys.key.modded-tool.open\",\"color\":\"yellow\"},\" to pick the size and shape of each cut.\"]"
+		"Blocks your age can't use yet can't be carved, and a chisel of a later age won't carve."
+	]
+	quest.356032B607D142BA.title: "Bit by Bit"
+	quest.3F63584BD5D1297E.quest_desc: [
+		"Carving fills your bag with bits. A &6Chiseled Bit Bag&r, eight wool around one bit, keeps them together in one slot."
+		"[\"Hold some bits and press \",{\"keybind\":\"key.use\",\"color\":\"yellow\"},\" to add them, on the same block or anywhere else.\"]"
+		"[\"Went wrong? Chisel in hand, \",{\"keybind\":\"mod.chiselsandbits.keys.key.undo\",\"color\":\"yellow\"},\" takes back the last cut and \",{\"keybind\":\"mod.chiselsandbits.keys.key.redo\",\"color\":\"yellow\"},\" does it again. The wheel has buttons for both.\"]"
+	]
+	quest.3F63584BD5D1297E.title: "A Bag of Bits"
 	quest.358C756C8E3BD71D.quest_desc: [
 		"Dig a shaft and put a &6launch platform&r at the bottom: your missiles fire straight out of the bunker."
 	]
@@ -881,6 +930,10 @@
 		"The Explorer's Compass can point you to it."
 	]
 	quest.37EF283438BDEB5A.title: "Ancient Remnant"
+	quest.382B10B5F0925319.quest_desc: [
+		"The &6Netherite Chisel&r outlasts them all. It needs a &6blaze rod&r for its handle."
+	]
+	quest.382B10B5F0925319.title: "The Last Chisel"
 	quest.39ACC6265DD10557.quest_desc: [
 		"A &6Keycard Reader&r only lets in players holding the right keycard."
 		"Hand keycards to the people you trust."
@@ -939,6 +992,11 @@
 		"Develop your colour film, then print it in the Lightroom with paper and &6cyan&r, &6magenta&r, &6yellow&r and &6black&r dye."
 	]
 	quest.3E18915A38B0245D.title: "Colour Prints"
+	quest.3E49288526E12ADC.quest_desc: [
+		"[\"Find a wild horse and press \",{\"keybind\":\"key.use\",\"color\":\"yellow\"},\" with an empty hand to climb on. It will throw you off.\"]"
+		"Keep climbing back on. Each try calms it a little, until it's yours."
+	]
+	quest.3E49288526E12ADC.title: "Hold On Tight"
 	quest.3ECBA1E5B11EACF1.quest_desc: [
 		"Occultism opens alongside the machines: summon spirits to work for you. Start with the &6Dictionary of Spirits&r."
 	]
@@ -975,6 +1033,10 @@
 		"Its manual shows every block and how to craft it."
 	]
 	quest.41D473FED057C77B.title: "SecurityCraft"
+	quest.4239E8079AB4FA1C.quest_desc: [
+		"The &6Saddlery Bench&r makes tack in the style and colors you pick, one piece at a time."
+	]
+	quest.4239E8079AB4FA1C.title: "Made to Order"
 	quest.42FCF3A242C80752.quest_desc: [
 		"Fry food on a stove, or swing it as a surprisingly good weapon."
 	]
@@ -1003,18 +1065,13 @@
 	]
 	quest.4513081C156D3FB2.title: "Fairy Lights"
 	quest.459E5D7DC6E53832.quest_desc: [
-		"&bImmersive Melodies&r: lutes, flutes, pianos, bagpipes and more. Play a song alone or with friends."
+		"&bImmersive Melodies&r: lutes, flutes, bagpipes, tiny drums and more. Play a song alone or with friends."
 	]
 	quest.459E5D7DC6E53832.title: "Evening Music"
 	quest.459FEC1B90299340.quest_desc: [
 		"The &6Building Gadget&r places whole walls and floors at once. Great for big bases."
 	]
 	quest.459FEC1B90299340.title: "Building Gadgets"
-	quest.4627D12F69FE6516.quest_desc: [
-		"&bCritters and Companions&r: otters, ferrets, koi, dragonflies and more. Fish a &6Clam&r from a river:"
-		"otters open them for pearls."
-	]
-	quest.4627D12F69FE6516.title: "Small Friends"
 	quest.4646E4F32366F663.quest_desc: [
 		"Forge new spell scrolls from ink, paper and a focus item."
 	]
@@ -1072,6 +1129,14 @@
 		"Cook it in the pot. Stews fill you up and keep you going."
 	]
 	quest.492BE1FD4C477A3D.title: "Beef Stew"
+	quest.496DE3DF766B1B3C.quest_desc: [
+		"Only &dShining Amethyst Horse Armor&r lets your horse fly, with any saddle."
+		"Put &6eight amethyst shards&r around iron horse armor, then &6eight Shining Amethyst Shards&r around that. The other upgrades only make it tougher."
+		"A growing amethyst cluster sometimes turns into a shining one. Break it for the shards."
+		"[{\"keybind\":\"key.swem.horse.toggle_flight\",\"color\":\"yellow\"},\" starts and stops flying, \",{\"keybind\":\"key.swem.horse.rise_flight\",\"color\":\"yellow\"},\" goes up and \",{\"keybind\":\"key.swem.horse.dive_flight\",\"color\":\"yellow\"},\" goes down.\"]"
+	]
+	quest.496DE3DF766B1B3C.title: "Wings"
+	task.4437507EEB0F22DA.title: "Shining Amethyst Horse Armor"
 	quest.49F6992056638ABD.quest_desc: [
 		"Infuses metals with carbon, redstone and more. It's the start of nearly everything in Mekanism."
 		"It's powered up with an &6HV Capacitor&r from Age V."
@@ -1142,6 +1207,11 @@
 		"Loot chests are per player (Lootr), so everyone gets their own pull. If you die, your items wait in a corpse where you fell; press &6J&r for your death history."
 	]
 	quest.4CE6B6172A4042B2.title: "Survival and Exploration"
+	quest.4DA626EC1C000A11.quest_desc: [
+		"[\"While you ride, \",{\"keybind\":\"key.swem.horse.increment\",\"color\":\"yellow\"},\" goes faster and \",{\"keybind\":\"key.swem.horse.decrement\",\"color\":\"yellow\"},\" goes slower: walk, trot, canter and up to a gallop.\"]"
+		"It keeps its pace over a short stop, until you slow it down or get off. Riding trains it, so it gets faster over time."
+	]
+	quest.4DA626EC1C000A11.title: "Pick Up the Pace"
 	quest.4E0881C4F5EF91F0.quest_desc: [
 		"Guardians patrol it, and elder guardians wait inside."
 	]
@@ -1459,6 +1529,10 @@
 		"&bCreate: Aeroworks&r: a &6Gyroscope&r keeps a ship level on its own, and a &6Joystick&r steers it."
 	]
 	quest.61183A8636843EBC.title: "Cockpit Controls"
+	quest.615C4EC7FF1DDC44.quest_desc: [
+		"A &6halter&r is for leading and tending your horse on the ground, without the riding gear."
+	]
+	quest.615C4EC7FF1DDC44.title: "Easy Does It"
 	quest.623002A61B25A528.quest_desc: [
 		"Closest to the sun, and as hot as Venus: same suit. A Tier 3 rocket or a navigator gets you there."
 	]
@@ -1491,6 +1565,11 @@
 		"The &6Slicer&r cuts Farmer's Delight ingredients with a knife on its own."
 	]
 	quest.63A9B23D011E80A5.title: "Slice and Dice"
+	quest.63C0A853E34A7408.quest_desc: [
+		"The saddle goes on the blanket, and the &6girth strap&r holds it there."
+		"Don't ride without the strap: the saddle falls off, and so do you."
+	]
+	quest.63C0A853E34A7408.title: "Saddle Up"
 	quest.63C7DC77423D81C7.quest_desc: [
 		"The &6Jet Suit&r flies. Toggle its flight with &6Alt+F&r."
 	]
@@ -1621,6 +1700,11 @@
 		"A &6Purification Chamber&r uses oxygen to make three clumps from each ore."
 	]
 	quest.6C10167A2D8B85E9.title: "Triple Your Ore"
+	quest.6C37A7B448678627.quest_desc: [
+		"Build it a stable with a &6stall door&r, or set up a &6pop-up stall&r."
+		"[{\"keybind\":\"key.swcore.my_animals\",\"color\":\"yellow\"},\" lists your animals, if you lose track of one.\"]"
+	]
+	quest.6C37A7B448678627.title: "A Stable Home"
 	quest.6D2DB8891387ABAF.quest_desc: [
 		"&bSerene Seasons&r: the year runs from spring to winter. A &6Calendar&r shows the season and the day."
 	]
@@ -1696,6 +1780,11 @@
 		"Through the stronghold's portal. &bYUNG's Better End Island&r rebuilt the dragon's island."
 	]
 	quest.71A88BB3D076A9D5.title: "The End"
+	quest.72CAD3509B0E3F0A.quest_desc: [
+		"Break grass for &6alfalfa seeds&r. Feed bushels by hand, or put bales in a &6feed trough&r."
+		"No wheat or hay bales: they upset a horse. Apples and carrots are treats."
+	]
+	quest.72CAD3509B0E3F0A.title: "Dinner Time"
 	quest.72FA20166A8CA474.quest_desc: [
 		"The biggest canteen: a netherite upgrade on a diamond one, at the smithing table."
 	]
@@ -1848,15 +1937,18 @@
 	task.10B2073A36B0AFAD.title: "Land on Mars"
 	task.10D00AF8914DF848.title: "Find a jungle temple"
 	task.1285BBE70D9A5E54.title: "Defeat the Super Golem"
+	task.14CE03C60FB8520F.title: "Any girth strap"
 	task.156272A62EB40500.title: "Find an ocean monument"
 	task.159B6CCC3DD1EEF4.title: "Any gun"
 	task.19CDC5B8DDCB22FE.title: "Sword with a bronze head"
 	task.1B95A5BBAFBD81A1.title: "Wear a full netherite space suit"
 	task.1D2E67D17005699F.title: "Defeat The Warden"
+	task.1FFF6C2464D89B3E.title: "Ride a tamed horse"
 	task.21113EA7249AC2D4.title: "Find a witch hut"
 	task.231E6A6483540431.title: "Unlock the Frontier tier"
 	task.239675D2E5EECF80.title: "Defeat The Harbinger"
 	task.254FFC11A4B4525F.title: "Shovel with a bronze head"
+	task.26058B8E8DE9B990.title: "Any breast collar"
 	task.2817199CA7389D96.title: "Any Instrument"
 	task.28E5EE7F9B6641E4.title: "Place a launch pad in orbit"
 	task.2BBD19E88ECDC53F.title: "Axe with a bronze head"
@@ -1864,6 +1956,7 @@
 	task.2CC915EDB1D27D9C.title: "Find a desert temple"
 	task.2E2E960A9AE431A6.title: "Reach Age II"
 	task.308DB6FDE9758872.title: "Reach Age V"
+	task.3394441E7E82A0C3.title: "Any saddle"
 	task.343C5C7B56559774.title: "Find the stronghold"
 	task.346F6F8C5AAC7996.title: "Any Planks"
 	task.36B66E6885705802.title: "Find a garden in the End"
@@ -1892,18 +1985,24 @@
 	task.53FCF8E5B0EBCB09.title: "Any Pickaxe"
 	task.54B07BA9E78D218A.title: "Normal, Hard, Brutal or Custom with water"
 	task.54D2C201E2ABA0DA.title: "Place your Town Hall"
+	task.56DAFB9E56491C2A.title: "Any leg wraps"
 	task.56FC4A3DCC692C68.title: "Reach Age I"
+	task.57B16DA6D098DB3C.title: "Any blanket"
 	task.580431FB361B467A.title: "Find a floating island"
 	task.58BCAD8EF7C99B16.title: "Enter the Twilight Forest"
 	task.5AED99D762237D41.title: "Defeat The Wither"
 	task.5D44E0D7110717A6.title: "Defeat Maledictus"
+	task.5E4EF1A63E0A41BB.title: "Any stall"
 	task.5F7223BDEAC8F2AD.title: "Hoe with a bronze head"
 	task.61B6764F8F781B8A.title: "Defeat Scylla"
 	task.6286E19660E4140B.title: "Reach Age III"
 	task.6402FED711557A02.title: "Build a base off-world"
+	task.658ADC736AFAF441.title: "Any halter"
 	task.65A886FAED9D2C40.title: "Enter the Aether"
 	task.686EB1717D4D4B89.title: "Land on Glacio"
+	task.69EDB8EA5053074F.title: "Any feed trough"
 	task.6A9A37653FD4B863.title: "Any Uranium Ingot"
+	task.6B94BFE8C66441D4.title: "Any bridle"
 	task.6B9F4EEBF568C940.title: "Find a town"
 	task.6EA9172E71E20828.title: "Craft Fiber Torches"
 	task.6FBE15179EDA41D2.title: "Any Jetpack (start with Wood)"
@@ -1911,6 +2010,8 @@
 	task.72705B70077AC5A1.title: "Hard, Brutal or Custom with temperature"
 	task.73560D74BA913956.title: "Defeat the Super Mogler"
 	task.74910642D14B5378.title: "Defeat Ender Guardian"
+	task.7685E2D67276A5B9.title: "Any water trough"
+	task.76BF7A6086ADA4B1.title: "Any saddlebag"
 	task.78B4EE7B9FA34642.title: "Any Tin Ingot"
 	task.7A78212F6AF569BE.title: "Defeat Elder Guardian"
 	task.7B908173F9D4CE3F.title: "Craft a Campfire"

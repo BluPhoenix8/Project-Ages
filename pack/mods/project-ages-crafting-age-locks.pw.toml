@@ -1,13 +1,13 @@
 name = "Project Ages: Core"
-filename = "projectages-core-2.1.5.jar"
+filename = "projectages-core-2.1.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a238fe5eb73ea5f7149bd78ace54c899cff64664"
+hash = "14ecfc48b1a0d71fc58e0c6cf6dcd39df47d15c8"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10154234
+file-id = 10697507
 project-id = 1792911

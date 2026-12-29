@@ -130,4 +130,21 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'fairylights:skull_light' })
   event.shaped('4x fairylights:skull_light', [' I ', 'I I', ' B '],
     { I: 'minecraft:iron_ingot', B: 'minecraft:bone' }).id('kubejs:clash/skull_light')
+
+  // Star Worm Equestrian (0.9.3). Its stall doors (any bars over planks) = Macaw's stable doors (iron bars over
+  // planks): the stall doors want the mod's own friendly bars now. Its iron coin = the Aether's iron ring above
+  // (gold nugget in the middle now), its feed bars = Ballistix's launcher support (a nugget in the middle), and its
+  // separators came out empty like the skull light (a stick and a dye): planks instead of the stick.
+  ;['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'bamboo'].forEach(wood => {
+    swap([`swem:${wood}_stall_horse`], `2x swem:${wood}_stall_horse`, ['BB', '##', '##'],
+      { B: ['swcore:light_friendly_bars', 'swcore:medium_friendly_bars', 'swcore:dark_friendly_bars'], '#': `minecraft:${wood}_planks` }, `${wood}_stall_horse`)
+  })
+  swap(['minecraft:iron_ingot_to_coin'], '4x swem:coin_iron', [' # ', '#n#', ' # '],
+    { '#': 'minecraft:iron_ingot', n: 'minecraft:gold_nugget' }, 'coin_iron')
+  swap(['swcore:feed_bars'], '16x swcore:feed_bars', ['I I', 'InI', 'I I'],
+    { I: 'minecraft:iron_ingot', n: 'minecraft:iron_nugget' }, 'feed_bars')
+  ;['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black'].forEach(c => {
+    swap([`swcore:separator_${c}`], `8x swcore:separator_${c}`, ['ndn', ' # ', 'n n'],
+      { n: 'minecraft:iron_nugget', d: `#c:dyes/${c}`, '#': '#minecraft:planks' }, `separator_${c}`)
+  })
 })

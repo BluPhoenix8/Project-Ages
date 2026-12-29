@@ -1,13 +1,13 @@
 name = "Simple Magnets"
-filename = "simplemagnets-1.1.12c-neoforge-mc1.21.jar"
+filename = "simplemagnets-1.1.13-neoforge-mc1.21.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "abba7efcee3ae31bd3512147053279422e866ebf"
+hash = "91f0e12e158a58231e6367dd78edf89c3df909b3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6316527
+file-id = 10328379
 project-id = 394140

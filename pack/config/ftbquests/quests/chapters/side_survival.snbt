@@ -58,6 +58,9 @@
 				}
 			]
 			hide_until_deps_visible: true
+			tags: [
+				"pa_age_2"
+			]
 		}
 		{
 			id: "6DD8CE5566CE6173"
@@ -93,6 +96,9 @@
 				}
 			]
 			hide_until_deps_visible: true
+			tags: [
+				"pa_age_2"
+			]
 		}
 		{
 			id: "4F8A6742D298C4E3"
@@ -408,7 +414,7 @@
 				{
 					id: "0510AEDE41F919AF"
 					type: "item"
-					item: { count: 8, id: "minecraft:ender_pearl" }
+					item: { count: 8, id: "minecraft:emerald" }
 				}
 			]
 			hide_until_deps_visible: true
@@ -589,7 +595,7 @@
 				{
 					id: "77C74E3E9D612E5B"
 					type: "item"
-					item: { count: 1, id: "minecraft:recovery_compass" }
+					item: { count: 2, id: "minecraft:golden_apple" }
 				}
 			]
 			hide_until_deps_visible: true
@@ -682,6 +688,9 @@
 				}
 			]
 			hide_until_deps_visible: true
+			tags: [
+				"pa_age_5"
+			]
 		}
 	]
 	quest_links: [ ]

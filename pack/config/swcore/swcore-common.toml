@@ -1,0 +1,61 @@
+# || =========== [Troughs, Feeders and Water] =========== ||
+[troughs_and_water]
+	# || How far, in blocks, does a hungry animal look for feeders and troughs?
+	# Default: 12
+	# Range: 1 ~ 64
+	feeder-range = 12
+	# || How far, in blocks, does a thirsty animal look for water?
+	# Default: 15
+	# Range: 1 ~ 64
+	water-range = 15
+	# || Do Spigots and the Hose need a Block o' Water nearby to work? (Default = True = Yes)
+	need-block-o-water = true
+	# || Should rain fill water troughs left out in the open? (Default = True = Yes)
+	trough-rain = true
+	# || Should algae slowly grow in water troughs? A fish in the trough eats it. (Default = True = Yes)
+	trough-algae = true
+	# || Should water troughs freeze over in the cold unless they're heated? (Default = True = Yes)
+	trough-freezing = true
+
+# || =========== [Trodden Ground] =========== ||
+[trodden_ground]
+	# || Should ground frequently traveled wear down into paths and mud? (Default = True = Yes)
+	trodden-enabled = false
+	# || How fast does walked-on ground wear down?
+	# || (1 = normal, 2 = twice as fast, 0.5 = half as fast, 0 = never)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	trodden-mud-rate = 1.0
+
+# || =========== [Herding] =========== ||
+[herding]
+	# || How strongly does a player on foot with a lasso push animals away when herding?
+	# || (1 = animals keep their normal personal space away, 2 = twice as far, 0 = not at all)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	herding-on-foot-weight = 1.0
+	# || How much stronger does herding get for each weight step a mount is heavier than a player?
+	# || Lighter mounts herd that much weaker for each step down.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	herding-mount-weight-step = 0.5
+
+# || =========== [Carts] =========== ||
+[carts]
+	# || Which animals can pull carts? Entity ids like minecraft:horse, or #tags. They must also be Heavy or Heavier.
+	# || #swcore:pulls_carts holds vanilla horses, donkeys and mules, plus the animals each mod adds to it.
+	# || (Default = #swcore:pulls_carts)
+	cart-animals = ["#swcore:pulls_carts"]
+
+# || =========== [Items and Blocks] =========== ||
+[items_and_blocks]
+	# || Should the Mercy Blade be enabled? It puts a friendly animal down with one painless hit. (Default = True = Yes)
+	# || If off, it can't be crafted and does nothing special.
+	enable-mercy-blade = true
+	# || Does renaming a name tag in the Cantazarite Anvil cost no XP? (Default = True = Yes)
+	free-anvil-renames = true
+
+# || =========== [World Generation] =========== ||
+[world_generation]
+	# || Do standard vanilla trees grow taller by default for more enjoyable riding? (Default = True = Yes)
+	taller-trees = true

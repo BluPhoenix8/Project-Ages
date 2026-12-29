@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "riding": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "swem:horse",
+                "nbt": "{Tame:1b}"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

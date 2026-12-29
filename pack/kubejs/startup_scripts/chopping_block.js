@@ -174,7 +174,7 @@ NativeEvents.onEvent($PaChopBreakSpeed, event => {
   if (!id.startsWith('kubejs:chopping_block')) return
   var player = event.getEntity()
   if (player.isCreative()) return
-  var axe = player.getMainHandItem().hasTag('minecraft:axes')
+  var axe = player.getMainHandItem().hasTag('projectages:cuts_logs')
   if (id == 'kubejs:chopping_block') {
     if (!axe) return
     event.setNewSpeed(0)
@@ -228,7 +228,7 @@ NativeEvents.onEvent($PaChopLeftClick, event => {
   if (!player.getServer() || player.isCreative() || String(event.getAction()) != 'START') return
   var id = paChopBlockId(event.getLevel().getBlockState(event.getPos()))
   if (!id.startsWith('kubejs:chopping_block')) return
-  var axe = player.getMainHandItem().hasTag('minecraft:axes')
+  var axe = player.getMainHandItem().hasTag('projectages:cuts_logs')
   if (id == 'kubejs:chopping_block' && axe && !paChopNextLog(player, event.getLevel())) {
     player.setStatusMessage(Text.gold('You need logs to chop.'))
   } else if (id != 'kubejs:chopping_block' && !axe) {

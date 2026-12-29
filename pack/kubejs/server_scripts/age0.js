@@ -150,7 +150,7 @@ const PA_GRASSES = ['minecraft:short_grass', 'minecraft:tall_grass', 'minecraft:
 // startup_scripts/age0_logs.js stops logs from cracking at all without one; this
 // shows the hint when you start hitting, and is a backstop if a break slips through.
 function needsAxe(player, block) {
-  return player && !player.isCreative() && block.hasTag('minecraft:logs') && !player.mainHandItem.hasTag('minecraft:axes')
+  return player && !player.isCreative() && block.hasTag('minecraft:logs') && !player.mainHandItem.hasTag('projectages:cuts_logs')
 }
 
 BlockEvents.leftClicked(event => {

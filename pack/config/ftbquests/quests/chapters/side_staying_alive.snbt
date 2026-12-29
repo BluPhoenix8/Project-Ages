@@ -78,6 +78,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_thirst"
+				"pa_age_1"
 			]
 		}
 		{
@@ -110,6 +111,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_thirst"
+				"pa_age_1"
 			]
 		}
 		{
@@ -142,6 +144,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_thirst"
+				"pa_age_1"
 			]
 		}
 		{
@@ -169,6 +172,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_thirst"
+				"pa_age_1"
 			]
 		}
 		{
@@ -196,6 +200,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_thirst"
+				"pa_age_2"
 			]
 		}
 		{
@@ -223,6 +228,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_thirst"
+				"pa_age_2"
 			]
 		}
 		{
@@ -250,6 +256,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_thirst"
+				"pa_age_5"
 			]
 		}
 		{
@@ -316,6 +323,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_temperature"
+				"pa_age_1"
 			]
 		}
 		{
@@ -363,6 +371,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_temperature"
+				"pa_age_1"
 			]
 		}
 		{
@@ -400,6 +409,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_temperature"
+				"pa_age_1"
 			]
 		}
 		{
@@ -432,6 +442,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_temperature"
+				"pa_age_2"
 			]
 		}
 		{
@@ -464,6 +475,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_temperature"
+				"pa_age_2"
 			]
 		}
 		{
@@ -520,6 +532,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_injuries"
+				"pa_age_1"
 			]
 		}
 		{
@@ -588,6 +601,7 @@
 			hide_until_deps_visible: true
 			tags: [
 				"pa_row_injuries"
+				"pa_age_2"
 			]
 		}
 	]

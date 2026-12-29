@@ -1,0 +1,26 @@
+# || =========== [Shining Amethyst] =========== ||
+[amethyst]
+	# || What is the spawn chance (%) for Shining Amethyst?
+	# Default: 50
+	# Range: 0 ~ 100
+	amethystSpawnChance = 50
+
+# || =========== [Obtaining] =========== ||
+[obtaining]
+	# || How is Amethyst Weapons and Armor (Player) obtained?
+	# || 1 = Survival Crafting, 2 = Creative Menu, 3 = /give
+	# Default: 1
+	# Range: 1 ~ 3
+	obtainAmethystGear = 1
+	# || How are Equestrian Shop Coins obtained?
+	# || 1 = Survival Crafting, 2 = Creative Menu, 3 = /give
+	# Default: 1
+	# Range: 1 ~ 3
+	obtainCoins = 1
+	# || How are XC Jump Eggs obtained?
+	# || 1 = Survival Crafting, 2 = Creative Menu, 3 = /give
+	# Default: 1
+	# Range: 1 ~ 3
+	obtainJumps = 1
+	# || Should EQ Coins be exchangeable with SWEconM Thyms?
+	sweconmExchange = false

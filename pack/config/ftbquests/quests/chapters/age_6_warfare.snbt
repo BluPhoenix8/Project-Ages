@@ -29,6 +29,9 @@
 				}
 			]
 			hide_until_deps_complete: true
+			tags: [
+				"pa_age_6"
+			]
 		}
 		{
 			id: "2466039F9C6B467D"

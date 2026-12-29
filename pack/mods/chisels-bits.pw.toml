@@ -1,0 +1,13 @@
+name = "Chisels & Bits - For Forge"
+filename = "chisels-and-bits-neoforge-21.1.43.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "05b2e4185975eadd40c80f5deb02570be90fb39a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10354853
+project-id = 231095

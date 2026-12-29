@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "has_it": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

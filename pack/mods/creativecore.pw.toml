@@ -1,13 +1,13 @@
 name = "CreativeCore"
-filename = "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
+filename = "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "52d236cd4c7756544578e1a1e439f088a0d3837c"
+hash = "55c1844b44b0e9aebffddee811429d1d06db2778"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9949478
+file-id = 10385702
 project-id = 257814

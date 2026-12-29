@@ -1,0 +1,50 @@
+# || =========== [Breeding] =========== ||
+[breeding]
+	# || How can players get Infertility Potions?
+	# || (1 = brewing, 2 = creative menu only, 3 = /give only)
+	# Default: 1
+	# Range: 1 ~ 3
+	obtain-infertility-potions = 1
+	# || How can players get Breeding Tokens?
+	# || (1 = crafting, 2 = creative menu only, 3 = /give only)
+	# Default: 3
+	# Range: 1 ~ 3
+	obtain-breeding-tokens = 3
+
+# || =========== [Items and Blocks] =========== ||
+[items_and_blocks]
+	# || How can players get Health Boosters?
+	# || (1 = brewing, 2 = creative menu only, 3 = /give only)
+	# Default: 1
+	# Range: 1 ~ 3
+	obtain-boosters = 1
+	# || How can players get Rosettes?
+	# || (1 = crafting, 2 = creative menu only, 3 = /give only)
+	# Default: 1
+	# Range: 1 ~ 3
+	obtain-rosettes = 1
+	# || How can players get Two-Tailed Ribbons?
+	# || (1 = crafting, 2 = creative menu only, 3 = /give only)
+	# Default: 2
+	# Range: 1 ~ 3
+	obtain-two-tailed-ribbons = 2
+	# || How can players get Three-Tailed Ribbons?
+	# || (1 = crafting, 2 = creative menu only, 3 = /give only)
+	# Default: 2
+	# Range: 1 ~ 3
+	obtain-three-tailed-ribbons = 2
+	# || How can players get Champion and Reserve Champion Ribbons?
+	# || (1 = crafting, 2 = creative menu only, 3 = /give only)
+	# Default: 2
+	# Range: 1 ~ 3
+	obtain-champion-ribbons = 2
+	# || How can players get Plaques?
+	# || (1 = crafting, 2 = creative menu only, 3 = /give only)
+	# Default: 2
+	# Range: 1 ~ 3
+	obtain-plaques = 2
+	# || How can players get Trophies?
+	# || (1 = crafting, 2 = creative menu only, 3 = /give only)
+	# Default: 2
+	# Range: 1 ~ 3
+	obtain-trophies = 2

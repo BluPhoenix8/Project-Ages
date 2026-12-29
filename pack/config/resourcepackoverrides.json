@@ -7,7 +7,7 @@
     "mod/continuity:resourcepacks/glass_pane_culling_fix": {
       "required": true
     },
-    "file/Fluid-Foolish-1.0.1.zip": {
+    "file/Fluid-Foolish-1.0.2.zip": {
       "required": true
     }
   }

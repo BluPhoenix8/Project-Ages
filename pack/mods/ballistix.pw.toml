@@ -1,13 +1,13 @@
 name = "Ballistix"
-filename = "ballistix-1.21.1-1.2.3.jar"
+filename = "ballistix-1.21.1-1.3.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "080619a8cc9063ece9fcb38412111965bdb666ca"
+hash = "b863b8f45e0103578b9852330ad437322f677990"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9259921
+file-id = 10203113
 project-id = 443915

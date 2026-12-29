@@ -1,0 +1,467 @@
+{
+	id: "25E88DA7455284DD"
+	group: "28A71FCDDD170189"
+	order_index: 8
+	filename: "side_horses"
+	icon: { id: "swem:western_saddle_brown" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "12F1F072AEE6AF1A"
+			x: -6.6d
+			y: 0.0d
+			dependencies: [
+				"12A9639E703E4913"
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1E14C20D38985353"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7A13EC975D8284C2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2EEE54455E102C15"
+					type: "item"
+					item: { count: 4, id: "minecraft:apple" }
+				}
+			]
+			hide_until_deps_complete: true
+		}
+		{
+			id: "3E49288526E12ADC"
+			x: -4.4d
+			y: 0.0d
+			dependencies: [
+				"12F1F072AEE6AF1A"
+			]
+			tasks: [
+				{
+					id: "1FFF6C2464D89B3E"
+					type: "advancement"
+					advancement: "projectages:quest/horse_tamed"
+					criterion: ""
+					icon: { id: "minecraft:saddle" }
+				}
+			]
+			rewards: [
+				{
+					id: "13BCED8D1769B8FA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7A531BA38243A69F"
+					type: "item"
+					item: { count: 1, id: "minecraft:lead" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "32E67401C3F84683"
+			x: -2.2d
+			y: 0.0d
+			dependencies: [
+				"3E49288526E12ADC"
+			]
+			tasks: [
+				{
+					id: "6B94BFE8C66441D4"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_bridles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swem:western_bridle_brown" }
+				}
+				{
+					id: "57B16DA6D098DB3C"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_blankets)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swem:western_blanket_brown" }
+				}
+			]
+			rewards: [
+				{
+					id: "65D15F8BB8D7EC4E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2B4B45023C132159"
+					type: "item"
+					item: { count: 4, id: "minecraft:leather" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "63C0A853E34A7408"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"32E67401C3F84683"
+			]
+			tasks: [
+				{
+					id: "3394441E7E82A0C3"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_saddles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swem:western_saddle_brown" }
+				}
+				{
+					id: "14CE03C60FB8520F"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_girth_straps)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swem:western_girth_strap_brown" }
+				}
+			]
+			rewards: [
+				{
+					id: "4FE063F0E457653B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4C3157BB63A8AB14"
+					type: "item"
+					item: { count: 4, id: "minecraft:carrot" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "4DA626EC1C000A11"
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"63C0A853E34A7408"
+			]
+			tasks: [
+				{
+					id: "62CB3D34C243AF2F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "58B5726D9BFB2848"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4C7DBA60A7C95747"
+					type: "item"
+					item: { count: 8, id: "minecraft:apple" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "615C4EC7FF1DDC44"
+			x: -4.4d
+			y: -2.2d
+			dependencies: [
+				"3E49288526E12ADC"
+			]
+			tasks: [
+				{
+					id: "658ADC736AFAF441"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_halters)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swcore:halter_brown" }
+				}
+			]
+			rewards: [
+				{
+					id: "6442EE5BAD48237A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "257A489926EA9411"
+					type: "item"
+					item: { count: 4, id: "minecraft:carrot" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "4239E8079AB4FA1C"
+			x: -2.2d
+			y: -2.2d
+			dependencies: [
+				"32E67401C3F84683"
+			]
+			tasks: [
+				{
+					id: "468539ABB1C73B62"
+					type: "item"
+					item: { count: 1, id: "swem:saddlery_bench" }
+				}
+			]
+			rewards: [
+				{
+					id: "2B5E51E970CEFD1D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "45806AEF169CAF30"
+					type: "item"
+					item: { count: 4, id: "minecraft:leather" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "3390DB51C8BD468C"
+			x: 0.0d
+			y: -2.2d
+			dependencies: [
+				"63C0A853E34A7408"
+			]
+			tasks: [
+				{
+					id: "76BF7A6086ADA4B1"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_saddle_bags)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swem:saddle_bag_brown" }
+				}
+			]
+			rewards: [
+				{
+					id: "1E10288B21A8DA54"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "15C405FF05300265"
+					type: "item"
+					item: { count: 2, id: "minecraft:leather" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "12F39BAB40766096"
+			x: -4.4d
+			y: 2.2d
+			dependencies: [
+				"3E49288526E12ADC"
+			]
+			tasks: [
+				{
+					id: "7685E2D67276A5B9"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_water)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swcore:trough_water_full" }
+				}
+			]
+			rewards: [
+				{
+					id: "4B131984E725AF38"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "29F47095CDCE6CB1"
+					type: "item"
+					item: { count: 4, id: "minecraft:dried_kelp" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "72CAD3509B0E3F0A"
+			x: -6.6d
+			y: 2.2d
+			dependencies: [
+				"12F39BAB40766096"
+			]
+			tasks: [
+				{
+					id: "69EDB8EA5053074F"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_feed)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swcore:trough_feed_full" }
+				}
+				{
+					id: "53EBBA578C1B397C"
+					type: "item"
+					item: { count: 1, id: "swcore:alfalfa_bushel" }
+				}
+			]
+			rewards: [
+				{
+					id: "2BBA92CEBDAE8978"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "29846244B03C1E17"
+					type: "item"
+					item: { count: 4, id: "swcore:alfalfa_seeds" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "24DD77C5D1E5BACE"
+			x: -2.2d
+			y: 2.2d
+			dependencies: [
+				"12F39BAB40766096"
+			]
+			tasks: [
+				{
+					id: "4C364B8C6684F7DF"
+					type: "item"
+					item: { count: 1, id: "swcore:brush" }
+				}
+			]
+			rewards: [
+				{
+					id: "3EF52C6DA9A2A321"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "53EB79535DB5B6DA"
+					type: "item"
+					item: { count: 4, id: "swem:sugar_cube" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6C37A7B448678627"
+			x: 0.0d
+			y: 2.2d
+			dependencies: [
+				"24DD77C5D1E5BACE"
+			]
+			tasks: [
+				{
+					id: "5E4EF1A63E0A41BB"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_stalls)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swem:oak_stall_horse" }
+				}
+			]
+			rewards: [
+				{
+					id: "60E39E9EE00F2615"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2ED129D26F2003ED"
+					type: "item"
+					item: { count: 2, id: "minecraft:lantern" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "118F9B9BD1B87CDE"
+			x: 2.2d
+			y: -2.2d
+			dependencies: [
+				"63C0A853E34A7408"
+			]
+			tasks: [
+				{
+					id: "26058B8E8DE9B990"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_breast_collars)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swem:western_breast_collar_brown" }
+				}
+				{
+					id: "56DAFB9E56491C2A"
+					type: "item"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(projectages:quest/horse_leg_wraps)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					icon: { id: "swem:western_leg_wraps_brown" }
+				}
+			]
+			rewards: [
+				{
+					id: "5518D44A3F5DF4F6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "197E9E430F8496C9"
+					type: "item"
+					item: { count: 4, id: "minecraft:iron_ingot" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "32FBFF732A112CBD"
+			x: 4.4d
+			y: -2.2d
+			dependencies: [
+				"118F9B9BD1B87CDE"
+			]
+			tasks: [
+				{
+					id: "5954678DEE6ECB1D"
+					type: "item"
+					item: { count: 1, id: "swem:horse_armor_iron" }
+				}
+			]
+			rewards: [
+				{
+					id: "53602AE6FB74DB36"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3852DD8FF1A372D1"
+					type: "item"
+					item: { count: 4, id: "minecraft:iron_ingot" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "496DE3DF766B1B3C"
+			x: 6.6d
+			y: -2.2d
+			dependencies: [
+				"32FBFF732A112CBD"
+				"1AE31C4C068B627B"
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "4437507EEB0F22DA"
+					type: "advancement"
+					advancement: "projectages:quest/shining_armor"
+					criterion: ""
+					icon: { components: { "swem:armor_upgrades": ["amethyst"] }, count: 1, id: "swem:horse_armor_amethyst_standard" }
+				}
+			]
+			rewards: [
+				{
+					id: "100F99C1BC20E851"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2053A3F962004905"
+					type: "item"
+					item: { count: 8, id: "minecraft:amethyst_shard" }
+				}
+			]
+			hide_until_deps_visible: true
+		}
+	]
+}

@@ -1,0 +1,93 @@
+# || =========== [Animal Needs] =========== ||
+[animal_needs]
+	# || Do animals need food? If off, they never get hungry. (Default = True = Yes)
+	need-food = true
+	# || Do animals need water? If off, they never get thirsty. (Default = True = Yes)
+	need-water = true
+	# || Should water be easy? Animals that can walk to water close by count as having had their water for the day,
+	# || without needing to drink. (Default = False = No)
+	easy-water = false
+	# || Do animals need daylight? If on, animals kept in the dark all day get unhappy. (Default = True = Yes)
+	need-sunlight = true
+	# || Do animals need friends? If on, animals left alone get lonely. (Default = True = Yes)
+	need-friends = true
+	# || Do animals need to be kept clean? If on, dirty animals get unhappy. (Default = True = Yes)
+	need-cleanliness = true
+	# || Can claimed animals only be handled by their owner, the owner's friends and staff? (Default = True = Yes)
+	ownership = true
+	# || Should owned animals that eat, poop now and then? (Default = False = No)
+	poop-enabled = false
+	# || How many minutes does a poop pile stay on the ground before it disappears? Counted in game time.
+	# || (20 = one Minecraft day, 0 = never disappears)
+	# Default: 20
+	# Range: > 0
+	poop-despawn = 20
+	# || Should owned animals that eat, pee now and then? (Default = False = No)
+	pee-enabled = false
+
+# || =========== [Breeding] =========== ||
+[breeding]
+	# || Should animals breed by themselves after eating Rose Feed from a trough? (Default = True = Yes)
+	natural-breeding = true
+	# || Should animals sometimes fall in love by themselves, with no feed, and go looking for a mate? (Default = False = No)
+	random-love = false
+	# || Should animals in love stay in love until they breed? (Default = False = No)
+	permanent-love = false
+	# || Do animals need a Breeding Token to breed? (Default = False = No)
+	# || If on, feeding love feed by hand no longer makes them fall in love.
+	breeding-tokens = false
+	# || Should mothers carry their young for a while before giving birth? (Default = True = Yes)
+	# || If off, the young are born right away. Eggs still take their time to hatch.
+	gestation = true
+	# || Should each female only give birth as many times as her Fertility allows? (Default = True = Yes)
+	births-cap = true
+	# || Can a Gender Potion make an infertile animal fertile again? (Default = True = Yes)
+	refertile-by-potion = true
+
+# || =========== [Daily Care] =========== ||
+[daily_care]
+	# || Should an animal's care day follow the real clock instead of Minecraft days? (Default = False = No)
+	# || If on, needs like food and water are counted once a real day, starting at the care hour below.
+	care-real-time = false
+	# || At what hour of the real day does a new care day start? Only used when the real clock is on.
+	# || (0 = midnight, 12 = noon, 18 = 6pm)
+	# Default: 12
+	# Range: 0 ~ 23
+	care-hour = 12
+
+# || =========== [Items and Blocks] =========== ||
+[items_and_blocks]
+	# || How many minutes do the Health Booster's extra hearts last? 600 is about 30 Minecraft days.
+	# Default: 600
+	# Range: > 1
+	health-booster-time = 600
+
+# || =========== [Server Admin] =========== ||
+[server_admin]
+	# || Natural spawning in the wild: VANILLA_ONLY, SWE-M_ONLY, BOTH
+	wild-spawns = "BOTH"
+	# || Lock a stat ladder to one rung on this server, over what the breed would have. Each line is one of:
+	# || "<ladder>=<rung>" for every animal, "<species> <ladder>=<rung>" for one species, or "<species> <breed> <ladder>=<rung>" for one breed.
+	# || Example: ["swcore:gestation_length=2", "swem:horse swem:legacy swcore:fertility=7"] Takes effect on world load or /reload.
+	ladder-overrides = []
+	# || When an owned animal falls out of the world and is saved back to its Home, do its riders come with it?
+	# || (Default = False = No)
+	void-rescue-riders = false
+
+# || =========== [Training] =========== ||
+[training]
+	# || How much experience is required for the animal to reach maximum Speed leveling?
+	# || Default = 13500, Recommended for Multiplayer Server = 135000
+	# Default: 13500
+	# Range: > 1
+	training-speed-xp = 13500
+	# || How much experience is required for the animal to reach maximum Jump leveling?
+	# || Default = 13500, Recommended for Multiplayer Server = 135000
+	# Default: 13500
+	# Range: > 1
+	training-jump-xp = 13500
+	# || How much experience is required for the animal to reach maximum Health leveling?
+	# || Default = 13500, Recommended for Multiplayer Server = 135000
+	# Default: 13500
+	# Range: > 1
+	training-health-xp = 13500

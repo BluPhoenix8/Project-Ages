@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#minecraft:axes",
+    { "id": "silentgear:saw", "required": false },
+    { "id": "silentgear:paxel", "required": false },
+    { "id": "silentgear:mattock", "required": false }
+  ]
+}

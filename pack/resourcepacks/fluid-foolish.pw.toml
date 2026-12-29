@@ -1,13 +1,13 @@
 name = "Fluid & Foolish"
-filename = "Fluid-Foolish-1.0.1.zip"
+filename = "Fluid-Foolish-1.0.2.zip"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "45a52f5456bc56686e1587dcc182c3e4601baec8"
+hash = "018b1a144010ba1fe6f99591f87d9681274d4665"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9401398
+file-id = 10579453
 project-id = 1717758

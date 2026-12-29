@@ -218,5 +218,6 @@ global.HIDDEN_ORES = [
   ['silentgear:blackstone_crimson_iron_ore', 'age_2', 'minecraft:blackstone'],
   ['silentgear:bort_ore', 'age_1', 'minecraft:stone'],
   ['silentgear:crimson_iron_ore', 'age_2', 'minecraft:netherrack'],
-  ['silentgear:deepslate_bort_ore', 'age_1', 'minecraft:deepslate']
+  ['silentgear:deepslate_bort_ore', 'age_1', 'minecraft:deepslate'],
+  ['swcore:cantazarite_ore', 'age_2', 'minecraft:stone']
 ]

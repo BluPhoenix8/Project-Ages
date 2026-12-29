@@ -1,0 +1,13 @@
+name = "Star Worm Equestrian"
+filename = "swem_neoforge_1.21.1_7.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2c15741671b1d4ff0c69fd3732d9f055ce37e2a5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10451054
+project-id = 582697

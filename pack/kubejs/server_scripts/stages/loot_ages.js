@@ -45,9 +45,35 @@ function paLootSwap(holder, age, stack) {
   return Item.empty
 }
 
+// 0.9.3: the same rule for every other way loot reaches a player: brushing suspicious sand and gravel, fishing, trial
+// chamber vaults, a cat's or a village's gifts, piglin bartering, and mods' own loot (Alexsmobs' transmutation table).
+// Before, a trial vault gave diamonds and iron gear in the Stone Age. Mob drops and block drops are Core's
+// (MobDropAges, PlantDropAges), and quest and command rewards are left alone.
+// Who gets the loot: the player in the loot (brushing, vaults), the fisher, a cat's owner, else the nearest player.
+function paLootPlayer(ctx) {
+  var e = ctx.getParamOrNull($PaLootParams.THIS_ENTITY)
+  if (e && e.isPlayer()) return e
+  try { if (e && e.getPlayerOwner && e.getPlayerOwner()) return e.getPlayerOwner() } catch (x) { }
+  try { if (e && e.getOwner && e.getOwner() && e.getOwner().isPlayer()) return e.getOwner() } catch (x) { }
+  var o = ctx.getParamOrNull($PaLootParams.ORIGIN)
+  if (!o) return null
+  var p = ctx.getLevel().getNearestPlayer(o.x(), o.y(), o.z(), 16.0, false)
+  return p ? p : null
+}
+
+// Blocks whose drops are a grab bag rather than the block itself (Critters and Companions' silk cocoon dropped iron
+// nuggets, coal and ender pearls at Age I). Ores and plants are Core's.
+var PA_LOOT_GRAB_BAG_BLOCKS = ['crittersandcompanions:blocks/silk_cocoon']
+
 LootJS.modifiers(event => {
-  event.addTableModifier(LootType.CHEST).customAction((ctx, loot) => {
-    var player = ctx.getParamOrNull($PaLootParams.THIS_ENTITY)
+  paLootByAge(event.addTableModifier(LootType.CHEST, LootType.ARCHAEOLOGY, LootType.FISHING, LootType.VAULT,
+    LootType.GIFT, LootType.PIGLIN_BARTER, LootType.BLOCK_USE, LootType.UNKNOWN, LootType.GENERIC))
+  PA_LOOT_GRAB_BAG_BLOCKS.forEach(t => paLootByAge(event.addTableModifier(t)))
+})
+
+function paLootByAge(modifier) {
+  modifier.customAction((ctx, loot) => {
+    var player = paLootPlayer(ctx)
     if (!player || !player.isPlayer()) return
     var holder = $PaLootHolder.serverAndPlayer(player)
     var age = paLootAge(player)
@@ -58,4 +84,4 @@ LootJS.modifiers(event => {
       return paLootSwap(holder, age, stack)
     })
   })
-})
+}

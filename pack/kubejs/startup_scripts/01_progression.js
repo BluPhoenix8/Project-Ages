@@ -22,6 +22,7 @@ global.MOD_GATES = {
     'handcrafted', // furniture
     'aquaculture', // fishing: rods, lures, new fish
     'rechiseled', // chiseled block variants
+    'chiselsandbits', // Chisels & Bits: carve blocks bit by bit (0.9.3, owner); beside Rechiseled, metal chisels in LATE_ITEMS
     'crafting_on_a_stick', // portable crafting table etc.: never in the Stone Age
     'mcwbridges', 'mcwstairs', 'mcwfences', 'mcwdoors', 'mcwwindows', 'mcwroofs', 'mcwfurnitures', // Macaw's
     'meadow', // [Let's Do] Meadow: ranch life, cow breeds, milking, cheese (0.6.0)
@@ -47,6 +48,7 @@ global.MOD_GATES = {
     'domum_ornamentum'
   ],
   age_2: [
+    'swem', 'swcore', // Star Worm Equestrian: horse tack, stables, feed (0.9.3, owner); nearly all of it is made with iron
     'refurbished_furniture', // MrCrayfish's working furniture: its workbench needs iron and redstone (0.9.0 review: 9 of 460 makeable at Age I)
     'ars_nouveau',
     'astralsorcery', // the other Age 2 path; official 1.21.1 port (Sept 2026)
@@ -298,6 +300,13 @@ global.LATE_ITEMS = {
     'minecraft:netherite_helmet', 'minecraft:netherite_chestplate', 'minecraft:netherite_leggings', 'minecraft:netherite_boots',
     // Netherite things found in chests (0.7.4): the lodestone and the netherite kitchen knives.
     'minecraft:lodestone', 'farmersdelight:netherite_knife', 'kaleidoscope_cookery:netherite_kitchen_knife',
+    'chiselsandbits:chisel_netherite',
+    // Star Worm Equestrian's amethyst set (0.9.3): the same tools and armour take netherite upgrades, and the horse
+    // armour and the flying cart fly, like the jetpacks of this age.
+    'swem:helmet_amethyst', 'swem:chestplate_amethyst', 'swem:leggings_amethyst', 'swem:boots_riding_amethyst',
+    'swem:sword_amethyst', 'swem:pickaxe_amethyst', 'swem:axe_amethyst', 'swem:shovel_amethyst', 'swem:scythe_amethyst',
+    'swem:bow_amethyst', 'swem:shield_amethyst', 'swem:horse_armor_amethyst_standard', 'swem:feather_flight',
+    'swem:roadster_flying', 'swem:coin_netherite',
     // Horse Powered's generator makes Forge Energy, which the pack opens in Age V (0.9.0).
     'horsepowered:generator',
     // Exposure's colour film (owner, 2026-12-03: black and white in Age IV, colour in Age V). The chromatic sheet
@@ -345,6 +354,8 @@ global.LATE_ITEMS = {
     'meadow:alpine_diamond_ore',
     'minecraft:diamond_pickaxe', 'minecraft:diamond_axe', 'minecraft:diamond_shovel', 'minecraft:diamond_hoe', 'minecraft:diamond_sword',
     'minecraft:diamond_helmet', 'minecraft:diamond_chestplate', 'minecraft:diamond_leggings', 'minecraft:diamond_boots',
+    // Chisels & Bits: the stone chisel is Age I's, the others open with their metal (0.9.3).
+    'chiselsandbits:chisel_iron', 'chiselsandbits:chisel_gold', 'chiselsandbits:chisel_diamond',
     'silentgear:crimson_iron_ore', 'silentgear:blackstone_crimson_iron_ore', 'silentgear:raw_crimson_iron',
     'silentgear:raw_crimson_iron_block', 'silentgear:crimson_iron_ingot', 'silentgear:crimson_iron_nugget',
     'silentgear:crimson_iron_block', 'silentgear:crimson_iron_dust',
@@ -361,7 +372,10 @@ global.RECIPE_GATES = {
   // TaCZ's gunpowder (flint, two sugar, three charcoal: all Stone Age) would make TNT easy from
   // the start. It opens with the guns it's meant for.
   // Horse Powered grinds one flint into gunpowder: the same early TNT, so it waits too (0.9.0).
-  age_6: ['tacz:gunpowder', 'horsepowered:grinding/flint_to_gunpowder']
+  age_6: ['tacz:gunpowder', 'horsepowered:grinding/flint_to_gunpowder'],
+  // Supplementaries' suspicious gravel and sand (gravel or sand and any one item in the grid) worked in the
+  // Stone Age, where JEI never showed them (MrVampir177's report, 0.9.2). They open with the brush, at Age I.
+  age_1: ['supplementaries:sus_gravel', 'supplementaries:sus_sand']
 }
 
 // Key items that must be obtainable using only what is unlocked at each age.

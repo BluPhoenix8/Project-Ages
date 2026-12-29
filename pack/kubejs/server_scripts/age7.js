@@ -31,17 +31,20 @@ const BASE_PARTS = [
 const SPACE_BASE_STAGE = 'space_base'
 
 // Space Exploration chapter: each planet's dungeon boss (Ad Astra: More Structures) and an
-// orbital space station. Bosses are named mobs; everyone near the kill gets the stage.
+// orbital space station. Everyone near the kill gets the stage. A boss is known by the loot table
+// its dungeon gives it, on its own planet: a name tag can't fake that (its name could be), and a
+// boss someone renamed still counts.
 const SPACE_BOSSES = {
-  'Super Lunarian': 'space_boss_moon',
-  'Super Raptor': 'space_boss_mars',
-  'Super Evoker': 'space_boss_venus',
-  'Super Mogler': 'space_boss_mercury',
-  'Super Golem': 'space_boss_glacio'
+  'ad_astra_more_structures:entities/moon_boss': { planet: 'moon', stage: 'space_boss_moon' },
+  'ad_astra_more_structures:entities/mars_boss': { planet: 'mars', stage: 'space_boss_mars' },
+  'ad_astra_more_structures:entities/venus_boss': { planet: 'venus', stage: 'space_boss_venus' },
+  'ad_astra_more_structures:entities/mercury_boss': { planet: 'mercury', stage: 'space_boss_mercury' },
+  'ad_astra_more_structures:entities/glacio_boss': { planet: 'glacio', stage: 'space_boss_glacio' }
 }
+const SPACE_BOSS_RANGE = 48
 const SPACE_STATION_STAGE = 'space_station'
 // Everything this file can give a player, so `/pa age` can start them over.
-const SPACE_STAGES = [SPACE_BASE_STAGE, SPACE_STATION_STAGE].concat(Object.keys(SPACE_BOSSES).map(k => SPACE_BOSSES[k]))
+const SPACE_STAGES = [SPACE_BASE_STAGE, SPACE_STATION_STAGE].concat(Object.keys(SPACE_BOSSES).map(k => SPACE_BOSSES[k].stage))
 
 ServerEvents.recipes(event => {
   // Mars: the MekaSuit and Meka-Tool are plated in ostrum instead of HDPE.
@@ -79,23 +82,32 @@ ServerEvents.recipes(event => {
 
 EntityEvents.death(event => {
   const entity = event.entity
-  const name = entity.customName
-  const stage = name ? SPACE_BOSSES[String(name.getString())] : null
-  if (!stage) return
   const dim = String(entity.level.dimension)
+  if (!dim.startsWith('ad_astra:') || !entity.isLiving() || entity.isPlayer()) return
+  const table = entity.getLootTable()
+  const boss = table ? SPACE_BOSSES[String(table.location())] : null
+  if (!boss || dim != `ad_astra:${boss.planet}`) return
+  const stage = boss.stage
   // Everyone in the fight gets the planet's sigil (every kill, so a lost sigil can be
   // won again); the boss stage only counts once.
-  const finale = global.PLANET_FINALE.find(f => f.boss == String(name.getString()))
+  const finale = global.PLANET_FINALE.find(f => f.planet == boss.planet)
+  // Plain numbers: distanceTo(entity) is ambiguous to KubeJS and threw on every kill, so no sigil ever
+  // dropped (bosses.js had the same bug, fixed 2026-11-07).
+  const ex = entity.getX(), ey = entity.getY(), ez = entity.getZ()
+  let credited = 0
   event.server.players.forEach(p => {
-    if (String(p.level.dimension) != dim || p.distanceTo(entity) > 48) return
+    const dx = p.getX() - ex, dy = p.getY() - ey, dz = p.getZ() - ez
+    if (String(p.level.dimension) != dim || dx * dx + dy * dy + dz * dz > SPACE_BOSS_RANGE * SPACE_BOSS_RANGE) return
+    credited++
     if (finale) {
       p.give(Item.of(`kubejs:${finale.sigil}`))
       p.tell(Text.lightPurple(`You claimed the ${finale.sigilName}.`))
     }
     if (p.stages.has(stage)) return
     p.stages.add(stage)
-    p.tell(Text.gold(`${name.getString()} defeated!`))
+    p.tell(Text.gold(`${finale ? finale.boss : entity.displayName.getString()} defeated!`))
   })
+  console.info(`Space boss of ${boss.planet} died; ${credited} player(s) credited`)
 })
 
 // The finale: five planet cores and the Emblem of the Ages make the Heart of the Ages.
