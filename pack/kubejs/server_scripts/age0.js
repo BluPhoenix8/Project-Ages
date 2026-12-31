@@ -93,6 +93,9 @@ LootJS.modifiers(event => {
   // is for). Leaves give sticks, not fibre.
   event.addBlockModifier(['minecraft:short_grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern'])
     .matchMainHand('kubejs:flint_knife')
+    // Grass on water is the top of a hidden wild rice (stages/world_reveal.js), which gives nothing.
+    .matchCustomCondition({ condition: 'minecraft:inverted', term: { condition: 'minecraft:location_check', offsetY: -1,
+      predicate: { fluid: { fluids: '#minecraft:water' } } } })
     .randomChance(0.6)
     .addLoot('kubejs:plant_fibre')
 
@@ -122,11 +125,46 @@ LootJS.modifiers(event => {
     .addLoot('minecraft:flint')
 })
 
-// Knapping flint: right-click stone holding flint to strike off shards. Often it shatters.
+// Knapping flint: right-click stone holding flint to strike off shards. Often it shatters. The loose rocks on the
+// ground work too, and so does what only looks like stone to this player until its age (Meadow's limestone, a hidden
+// ore: stages/world_reveal.js, stages/mod_gates.js), since 0.9.3.2: a player's flint did nothing on "Rock".
+const $PaKnapLocks = Java.loadClass('com.alessandro.astages.engine.ARestrictionManager')
+const $PaKnapHolder = Java.loadClass('com.alessandro.astages.api.holder.AHolder')
+const $PaKnapStone = Java.loadClass('net.minecraft.tags.BlockTags').BASE_STONE_OVERWORLD
+const $PaKnapCobble = Java.loadClass('net.minecraft.world.level.block.Blocks').COBBLESTONE
+const paKnapped = {} // player -> the tick of their last strike: the same click must bring no other message
+
+function paJustStruck(player) {
+  const struck = paKnapped[String(player.uuid)]
+  return struck !== undefined && Math.abs(player.server.tickCount - struck) < 5
+}
+
+function paKnapsState(state) {
+  return state['is(net.minecraft.tags.TagKey)']($PaKnapStone) || state.getBlock() == $PaKnapCobble
+}
+
+function paKnaps(player, block) {
+  if (block.id == 'kubejs:loose_rock' || paKnapsState(block.blockState)) return true
+  return paKnapsState($PaKnapLocks.ORE_INSTANCE.getReplacement($PaKnapHolder.serverAndPlayer(player), block.blockState))
+}
+
+// Flint on a block that can't be used. The game only gets here when the click did nothing else (no chest opened, no
+// door moved), and only the Stone Age needs it. A torch or shield in the other hand means the click was for that.
+ItemEvents.rightClicked('minecraft:flint', event => {
+  const { player } = event
+  if (String(event.hand) !== 'MAIN_HAND' || AStages.playerHasStage(player, AGE_1)) return
+  if (player.isCrouching() || !player.offHandItem.isEmpty()) return
+  if (paJustStruck(player)) return
+  const block = event.target.block
+  if (!block || block.entity || paIsCraftingTable(block) || paKnaps(player, block)) return
+  player.setStatusMessage(Text.gray('Flint needs stone, cobblestone or a rock.'))
+})
+
 BlockEvents.rightClicked(event => {
   const { player, block, item } = event
   if (String(event.hand) !== 'MAIN_HAND' || item.id !== 'minecraft:flint') return
-  if (!block.hasTag('minecraft:base_stone_overworld') && block.id !== 'minecraft:cobblestone') return
+  if (!paKnaps(player, block)) return
+  paKnapped[String(player.uuid)] = event.server.tickCount
   if (!player.isCreative()) item.shrink(1)
   if (Math.random() < 0.75) { // 75% (0.8.0, owner; was 60%)
     player.give('2x kubejs:flint_shard')
@@ -227,7 +265,8 @@ BlockEvents.broken(event => {
       player.setStatusMessage(Text.red("You can't break this yet."))
       event.cancel()
     }
-    if (!player.isCreative() && player.mainHandItem.id == 'kubejs:flint_knife' && PA_GRASSES.indexOf(String(block.id)) >= 0) {
+    if (!player.isCreative() && player.mainHandItem.id == 'kubejs:flint_knife' && PA_GRASSES.indexOf(String(block.id)) >= 0
+      && block.down.blockState.getFluidState().isEmpty()) { // not a hidden wild rice (grass on water)
       player.damageHeldItem($PaHand.MAIN_HAND, 1)
     }
   }

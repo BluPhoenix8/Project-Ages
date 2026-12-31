@@ -113,6 +113,7 @@ var PA_DISGUISES = [
   // Age VI: Mekanism's salt.
   [['mekanism:block_salt'], 'minecraft:sand', 'age_6'],
 ]
+var PA_DRY_LOOKS = Block.getBlock('minecraft:short_grass')
 var paDisguised = 0
 PA_DISGUISES.forEach(d => {
   var looks = Block.getBlock(d[1])
@@ -124,6 +125,16 @@ PA_DISGUISES.forEach(d => {
       .affectPlayerActions()
       .setChanged()
     paDisguised++
+    // A stand-in that holds water (seagrass) only fits the states that do. Wild rice's upper half stands in dry air: as
+    // seagrass, Sodium drew water of no height there and the game crashed next to a slab or a path (ShadowsEternal,
+    // 0.9.3.1). Dry states look like short grass (air can't be broken; age0.js: no fibre from grass on water). A rule
+    // for one exact state comes before matchAllBlockStates.
+    if (looks.defaultBlockState().getFluidState().isEmpty()) return
+    var dry = 0
+    block.getStateDefinition().getPossibleStates().forEach(state => {
+      if (!state.getFluidState().isEmpty()) return
+      AStages.addRestrictionForOre(`reveal/${d[2]}/${id.replace(':', '/')}/dry_${dry++}`, d[2], state, PA_DRY_LOOKS.defaultBlockState())
+    })
   })
 })
 console.info(`World reveal: ${paDisguised} disguised blocks (tables: ${PA_TABLES.join(', ')})`)
@@ -229,6 +240,8 @@ function paMachineLockedFor(player, block) {
 
 BlockEvents.rightClicked(event => {
   if (!paLockedMachine(event.player, event.block)) return
+  // A bee nest that looks like stone: flint strikes shards off it (age0.js). The game tries the other hand right after.
+  if (paJustStruck(event.player) || (event.player.mainHandItem.id === 'minecraft:flint' && paKnaps(event.player, event.block))) return
   event.player.setStatusMessage(Text.red("You don't know how to use this yet."))
   event.cancel()
 })

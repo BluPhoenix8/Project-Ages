@@ -1,11 +1,11 @@
-# Host Project Ages 0.9.3.1 on a server host
+# Host Project Ages 0.9.3.2 on a server host
 
 This is for a Minecraft server you rent from a server host (any host that runs Minecraft Java servers).
 It takes about 15 minutes, most of it waiting.
 
 **You need:**
 - A Minecraft Java server plan with at least 8 GB of memory (10 to 12 GB for 5 or more players).
-- The host pack, `Project-Ages-Server-0.9.3.1-for-hosts.zip`: "Download for server hosts" on https://mc.cobaltforge.net, or from https://github.com/BluPhoenix8/Project-Ages/releases/latest
+- The host pack, `Project-Ages-Server-0.9.3.2-for-hosts.zip`: "Download for server hosts" on https://mc.cobaltforge.net, or from https://github.com/BluPhoenix8/Project-Ages/releases/latest
 
 The host pack is small: your server downloads NeoForge and the mods by itself on its first start.
 
@@ -44,7 +44,7 @@ If you forget, the server tells you on its first start, with the same link.
 
 ## 5. Let players in
 
-- Players install **Project Ages 0.9.3.1** from CurseForge, the same version as the server.
+- Players install **Project Ages 0.9.3.2** from CurseForge, the same version as the server.
 - They join with the address your host gives you.
 - Voice chat needs one extra UDP port. Ask your host for one, then put its number on the `port=` line of
   `config/voicechat/voicechat-server.properties` (it appears after the first start) and restart.

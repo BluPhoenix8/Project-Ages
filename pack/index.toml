@@ -194,7 +194,7 @@ hash = "5c3bf9ddd83d8a8ac27b87a2050eba366cb4e73908cdf9c434ef01cbfbf20526"
 
 [[files]]
 file = "config/ingamebugreports-client.toml"
-hash = "3b5d96304cbad57eea4f2954f6935f1021a503e8db20e6a880a5b13b0bf5bc3e"
+hash = "ffdda48c74234b202faadb2625eeec7530fd710027cf7346fef55ce8cc9d24a0"
 
 [[files]]
 file = "config/jei/jei-client.ini"
@@ -1210,7 +1210,7 @@ hash = "fafdf0f24bd8debed51130ce6a838d22215470866fb7485cd52a4ae579711d99"
 
 [[files]]
 file = "kubejs/server_scripts/age0.js"
-hash = "3a2304c0cf2ad399c2bb42e1644819eccf722150a127f8d06fc4382a64bd8124"
+hash = "8edcd0786aa56b970923263b03ded5009f1c9c1c02911affb074b44507caf24a"
 
 [[files]]
 file = "kubejs/server_scripts/age0_fire.js"
@@ -1370,7 +1370,7 @@ hash = "69e0cd3ed7ee5973e11daf1a51193b96915785267716e66e79c83f26b5671095"
 
 [[files]]
 file = "kubejs/server_scripts/stages/world_reveal.js"
-hash = "c991e10114cd8f40513b93439c7de1cd076751d819908f67d1da559dd2c689f6"
+hash = "a5918a1baf43904d201a307099973be1a3b8386ae04acaa849d733b7f57d8879"
 
 [[files]]
 file = "kubejs/server_scripts/testing/crafted_tasks.js"
@@ -1402,7 +1402,7 @@ hash = "be71bee640112a7c1f27c4a902a7fa1f4afd6ad2be5a17a2970ae0797b2347f8"
 
 [[files]]
 file = "kubejs/startup_scripts/00_pack_settings.js"
-hash = "035743a794b18a6f29864a66218c5151a26adc1424e5b88568360b9a14a57c2b"
+hash = "9f88c97947b6d794ea932f09ee27dac96d8bfa3d158f66db54452ccd20ad93bc"
 
 [[files]]
 file = "kubejs/startup_scripts/01_progression.js"
